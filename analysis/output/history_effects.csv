@@ -1,0 +1,771 @@
+series,year,group,term,pct,lo,hi
+citi_bike,0,other,Snow on the ground,-15.57,-19.25,-11.72
+citi_bike,0,other,"Wind, per +1 m/s",-1.01,-1.17,-0.84
+citi_bike,0,precip,Heavy rain,-66.51,-69.33,-63.43
+citi_bike,0,precip,Light rain,-45.27,-46.32,-44.2
+citi_bike,0,precip,Moderate rain,-67.83,-69.55,-66.02
+citi_bike,0,precip,Snowing,-53.19,-56.44,-49.7
+citi_bike,0,temp,32-45F,-27.3,-28.48,-26.1
+citi_bike,0,temp,45-60F,-14.7,-15.58,-13.81
+citi_bike,0,temp,75-85F,7.07,6.31,7.83
+citi_bike,0,temp,85F+,1.44,0.26,2.63
+citi_bike,0,temp,<32F,-40.47,-42.29,-38.6
+citi_bike,2013,other,Snow on the ground,-12.21,-44.59,39.08
+citi_bike,2013,other,"Wind, per +1 m/s",-1.16,-2.01,-0.29
+citi_bike,2013,precip,Heavy rain,-58.83,-74.61,-33.24
+citi_bike,2013,precip,Light rain,-43.47,-48.52,-37.92
+citi_bike,2013,precip,Moderate rain,-67.04,-78.48,-49.53
+citi_bike,2013,precip,Snowing,-56.84,-68.19,-41.44
+citi_bike,2013,temp,32-45F,-15.76,-21.94,-9.1
+citi_bike,2013,temp,45-60F,-6.4,-9.87,-2.79
+citi_bike,2013,temp,75-85F,8.63,4.36,13.07
+citi_bike,2013,temp,85F+,5.14,-2.04,12.85
+citi_bike,2013,temp,<32F,-32.89,-46.91,-15.17
+citi_bike,2014,other,Snow on the ground,-14.81,-34.89,11.46
+citi_bike,2014,other,"Wind, per +1 m/s",-0.85,-1.45,-0.25
+citi_bike,2014,precip,Heavy rain,-80.68,-86.42,-72.51
+citi_bike,2014,precip,Light rain,-52.18,-55.93,-48.11
+citi_bike,2014,precip,Moderate rain,-76.84,-81.37,-71.22
+citi_bike,2014,precip,Snowing,-54.87,-65.24,-41.41
+citi_bike,2014,temp,32-45F,-34.38,-38.87,-29.56
+citi_bike,2014,temp,45-60F,-16.85,-19.87,-13.72
+citi_bike,2014,temp,75-85F,6.19,3.38,9.08
+citi_bike,2014,temp,85F+,1.49,-3.02,6.2
+citi_bike,2014,temp,<32F,-46.83,-52.26,-40.8
+citi_bike,2015,other,Snow on the ground,-13.35,-27.83,4.02
+citi_bike,2015,other,"Wind, per +1 m/s",-0.95,-1.62,-0.29
+citi_bike,2015,precip,Heavy rain,-69.98,-79.16,-56.77
+citi_bike,2015,precip,Light rain,-45.27,-49.87,-40.24
+citi_bike,2015,precip,Moderate rain,-70.04,-78.53,-58.2
+citi_bike,2015,precip,Snowing,-52.91,-62.11,-41.49
+citi_bike,2015,temp,32-45F,-18.68,-24.83,-12.02
+citi_bike,2015,temp,45-60F,-10.94,-14.61,-7.11
+citi_bike,2015,temp,75-85F,10.12,7.47,12.83
+citi_bike,2015,temp,85F+,4.62,0.65,8.75
+citi_bike,2015,temp,<32F,-32.04,-40.33,-22.59
+citi_bike,2016,other,Snow on the ground,-47.14,-65.73,-18.47
+citi_bike,2016,other,"Wind, per +1 m/s",-0.88,-1.47,-0.29
+citi_bike,2016,precip,Heavy rain,-59.93,-70.83,-44.95
+citi_bike,2016,precip,Light rain,-47.65,-51.72,-43.23
+citi_bike,2016,precip,Moderate rain,-72.81,-77.7,-66.85
+citi_bike,2016,precip,Snowing,-54.28,-67.39,-35.91
+citi_bike,2016,temp,32-45F,-24.3,-28.99,-19.3
+citi_bike,2016,temp,45-60F,-15.31,-18.3,-12.22
+citi_bike,2016,temp,75-85F,7.15,4.32,10.04
+citi_bike,2016,temp,85F+,1.02,-2.87,5.07
+citi_bike,2016,temp,<32F,-37.45,-44.21,-29.86
+citi_bike,2017,other,Snow on the ground,-36.3,-48.59,-21.07
+citi_bike,2017,other,"Wind, per +1 m/s",-1.23,-1.92,-0.55
+citi_bike,2017,precip,Heavy rain,-74.08,-82.41,-61.8
+citi_bike,2017,precip,Light rain,-50.44,-54.12,-46.46
+citi_bike,2017,precip,Moderate rain,-73.97,-80.85,-64.62
+citi_bike,2017,precip,Snowing,-61.62,-70.73,-49.66
+citi_bike,2017,temp,32-45F,-28.58,-32.64,-24.27
+citi_bike,2017,temp,45-60F,-14.88,-17.71,-11.96
+citi_bike,2017,temp,75-85F,7.54,4.83,10.32
+citi_bike,2017,temp,85F+,2.41,-1.14,6.08
+citi_bike,2017,temp,<32F,-43.95,-50.73,-36.24
+citi_bike,2018,other,Snow on the ground,-15.44,-24.35,-5.48
+citi_bike,2018,other,"Wind, per +1 m/s",-0.73,-1.6,0.15
+citi_bike,2018,precip,Heavy rain,-59.88,-70.7,-45.07
+citi_bike,2018,precip,Light rain,-43.84,-47.64,-39.76
+citi_bike,2018,precip,Moderate rain,-67.69,-73.02,-61.32
+citi_bike,2018,precip,Snowing,-68.2,-78.56,-52.83
+citi_bike,2018,temp,32-45F,-29.49,-34.26,-24.38
+citi_bike,2018,temp,45-60F,-18.57,-23.02,-13.88
+citi_bike,2018,temp,75-85F,5.76,2.89,8.71
+citi_bike,2018,temp,85F+,-2.02,-6.08,2.21
+citi_bike,2018,temp,<32F,-40.06,-48.14,-30.73
+citi_bike,2019,other,Snow on the ground,-6.47,-14.11,1.84
+citi_bike,2019,other,"Wind, per +1 m/s",-1.21,-1.83,-0.57
+citi_bike,2019,precip,Heavy rain,-70.25,-78.12,-59.55
+citi_bike,2019,precip,Light rain,-45.93,-49.45,-42.17
+citi_bike,2019,precip,Moderate rain,-69.8,-75.29,-63.1
+citi_bike,2019,precip,Snowing,-51.98,-63.21,-37.33
+citi_bike,2019,temp,32-45F,-28.56,-32.36,-24.56
+citi_bike,2019,temp,45-60F,-12.17,-15.41,-8.8
+citi_bike,2019,temp,75-85F,7.67,5.03,10.38
+citi_bike,2019,temp,85F+,0.13,-4.13,4.58
+citi_bike,2019,temp,<32F,-36.76,-42.34,-30.64
+citi_bike,2020,other,Snow on the ground,-22.57,-46.95,13.03
+citi_bike,2020,other,"Wind, per +1 m/s",-1.06,-1.85,-0.26
+citi_bike,2020,precip,Heavy rain,-60.1,-72.57,-41.96
+citi_bike,2020,precip,Light rain,-47.86,-51.94,-43.43
+citi_bike,2020,precip,Moderate rain,-70.68,-76.25,-63.8
+citi_bike,2020,precip,Snowing,-61.61,-74.47,-42.27
+citi_bike,2020,temp,32-45F,-32.88,-38.23,-27.07
+citi_bike,2020,temp,45-60F,-23.85,-28.69,-18.67
+citi_bike,2020,temp,75-85F,7.81,2.47,13.43
+citi_bike,2020,temp,85F+,-2.77,-8.95,3.82
+citi_bike,2020,temp,<32F,-46.92,-55.52,-36.64
+citi_bike,2021,other,Snow on the ground,-7.34,-26.73,17.17
+citi_bike,2021,other,"Wind, per +1 m/s",-0.77,-1.32,-0.21
+citi_bike,2021,precip,Heavy rain,-74.85,-82.06,-64.74
+citi_bike,2021,precip,Light rain,-46.62,-50.57,-42.35
+citi_bike,2021,precip,Moderate rain,-71.16,-75.89,-65.51
+citi_bike,2021,precip,Snowing,-63.82,-75.07,-47.5
+citi_bike,2021,temp,32-45F,-32.16,-36.47,-27.56
+citi_bike,2021,temp,45-60F,-20.31,-23.82,-16.63
+citi_bike,2021,temp,75-85F,4.28,1.4,7.24
+citi_bike,2021,temp,85F+,-0.42,-4.31,3.64
+citi_bike,2021,temp,<32F,-46.1,-51.3,-40.35
+citi_bike,2022,other,Snow on the ground,-32.1,-45.53,-15.36
+citi_bike,2022,other,"Wind, per +1 m/s",-1.56,-2.1,-1.01
+citi_bike,2022,precip,Heavy rain,-49.04,-63.09,-29.63
+citi_bike,2022,precip,Light rain,-46.1,-49.39,-42.6
+citi_bike,2022,precip,Moderate rain,-56.42,-63.17,-48.43
+citi_bike,2022,precip,Snowing,-50.22,-63.11,-32.84
+citi_bike,2022,temp,32-45F,-28.4,-32.07,-24.54
+citi_bike,2022,temp,45-60F,-16.58,-19.69,-13.36
+citi_bike,2022,temp,75-85F,5.43,2.56,8.37
+citi_bike,2022,temp,85F+,-0.81,-5.06,3.63
+citi_bike,2022,temp,<32F,-48.65,-53.6,-43.17
+citi_bike,2023,other,Snow on the ground,-12.02,-29.96,10.53
+citi_bike,2023,other,"Wind, per +1 m/s",-0.8,-1.33,-0.26
+citi_bike,2023,precip,Heavy rain,-70.41,-76.42,-62.88
+citi_bike,2023,precip,Light rain,-44.68,-48.39,-40.71
+citi_bike,2023,precip,Moderate rain,-67.74,-72.31,-62.41
+citi_bike,2023,precip,Snowing,-39.91,-50.96,-26.36
+citi_bike,2023,temp,32-45F,-22.04,-25.86,-18.02
+citi_bike,2023,temp,45-60F,-14.24,-17.25,-11.11
+citi_bike,2023,temp,75-85F,4.99,2.56,7.48
+citi_bike,2023,temp,85F+,2.05,-1.95,6.22
+citi_bike,2023,temp,<32F,-36.23,-45.42,-25.48
+citi_bike,2024,other,Snow on the ground,-25.62,-37.55,-11.42
+citi_bike,2024,other,"Wind, per +1 m/s",-0.81,-1.32,-0.29
+citi_bike,2024,precip,Heavy rain,-71.06,-82.31,-52.67
+citi_bike,2024,precip,Light rain,-39.07,-42.39,-35.54
+citi_bike,2024,precip,Moderate rain,-63.39,-70.14,-55.11
+citi_bike,2024,precip,Snowing,-40.77,-54.87,-22.26
+citi_bike,2024,temp,32-45F,-24.69,-28.49,-20.69
+citi_bike,2024,temp,45-60F,-13.02,-15.71,-10.25
+citi_bike,2024,temp,75-85F,6.36,4.25,8.51
+citi_bike,2024,temp,85F+,1.52,-2.16,5.34
+citi_bike,2024,temp,<32F,-30.49,-37.3,-22.95
+citi_bike,2025,other,Snow on the ground,-13.16,-22.78,-2.35
+citi_bike,2025,other,"Wind, per +1 m/s",-0.85,-1.36,-0.34
+citi_bike,2025,precip,Heavy rain,-54.81,-64.65,-42.24
+citi_bike,2025,precip,Light rain,-41.51,-45.05,-37.74
+citi_bike,2025,precip,Moderate rain,-61.34,-67.58,-53.9
+citi_bike,2025,precip,Snowing,-50.12,-58.03,-40.72
+citi_bike,2025,temp,32-45F,-26.44,-30.6,-22.04
+citi_bike,2025,temp,45-60F,-14.89,-18.11,-11.56
+citi_bike,2025,temp,75-85F,9.88,7.07,12.77
+citi_bike,2025,temp,85F+,3.46,-1.44,8.59
+citi_bike,2025,temp,<32F,-35.94,-40.69,-30.82
+citi_bike,2026,other,Snow on the ground,-19.66,-31.56,-5.68
+citi_bike,2026,other,"Wind, per +1 m/s",-1.34,-1.92,-0.77
+citi_bike,2026,precip,Heavy rain,-71.25,-80.53,-57.55
+citi_bike,2026,precip,Light rain,-45.39,-49.26,-41.22
+citi_bike,2026,precip,Moderate rain,-65.95,-73.1,-56.9
+citi_bike,2026,precip,Snowing,-66.67,-76.66,-52.39
+citi_bike,2026,temp,32-45F,-33.28,-36.96,-29.39
+citi_bike,2026,temp,45-60F,-16.5,-19.49,-13.4
+citi_bike,2026,temp,75-85F,8.42,5.72,11.18
+citi_bike,2026,temp,85F+,6.1,0.17,12.39
+citi_bike,2026,temp,<32F,-51.15,-57.58,-43.74
+green_taxi,0,other,Snow on the ground,-1.84,-4.41,0.79
+green_taxi,0,other,"Wind, per +1 m/s",-0.02,-0.16,0.12
+green_taxi,0,precip,Heavy rain,0.56,-1.47,2.62
+green_taxi,0,precip,Light rain,2.89,2.12,3.67
+green_taxi,0,precip,Moderate rain,5.38,3.87,6.9
+green_taxi,0,precip,Snowing,-11.32,-14.35,-8.19
+green_taxi,0,temp,32-45F,2.48,1.26,3.73
+green_taxi,0,temp,45-60F,0.58,-0.21,1.38
+green_taxi,0,temp,75-85F,-0.71,-1.34,-0.08
+green_taxi,0,temp,85F+,-1.27,-2.39,-0.13
+green_taxi,0,temp,<32F,2.61,0.6,4.66
+green_taxi,2014,other,Snow on the ground,2.78,-10.36,17.86
+green_taxi,2014,other,"Wind, per +1 m/s",0.21,-0.43,0.86
+green_taxi,2014,precip,Heavy rain,10.04,1.5,19.31
+green_taxi,2014,precip,Light rain,9.28,5.85,12.83
+green_taxi,2014,precip,Moderate rain,13.14,6.93,19.72
+green_taxi,2014,precip,Snowing,-13.11,-22.7,-2.33
+green_taxi,2014,temp,32-45F,8.9,2.78,15.39
+green_taxi,2014,temp,45-60F,2.37,-1.42,6.3
+green_taxi,2014,temp,75-85F,-6.87,-9.61,-4.04
+green_taxi,2014,temp,85F+,-8.58,-14.12,-2.68
+green_taxi,2014,temp,<32F,11.24,2.96,20.19
+green_taxi,2015,other,Snow on the ground,3.82,-3.58,11.79
+green_taxi,2015,other,"Wind, per +1 m/s",0.05,-0.56,0.67
+green_taxi,2015,precip,Heavy rain,14.99,6.64,23.99
+green_taxi,2015,precip,Light rain,2.45,-1.08,6.11
+green_taxi,2015,precip,Moderate rain,13.79,7.05,20.97
+green_taxi,2015,precip,Snowing,-11.49,-21.68,0.03
+green_taxi,2015,temp,32-45F,8.07,1.95,14.56
+green_taxi,2015,temp,45-60F,4.38,0.08,8.85
+green_taxi,2015,temp,75-85F,-4.11,-6.88,-1.26
+green_taxi,2015,temp,85F+,-7.01,-10.95,-2.89
+green_taxi,2015,temp,<32F,18.53,7.83,30.28
+green_taxi,2016,other,Snow on the ground,-22.84,-41.37,1.55
+green_taxi,2016,other,"Wind, per +1 m/s",0.11,-0.48,0.71
+green_taxi,2016,precip,Heavy rain,11.37,1.65,22.03
+green_taxi,2016,precip,Light rain,6.55,3.33,9.87
+green_taxi,2016,precip,Moderate rain,10.87,5.84,16.14
+green_taxi,2016,precip,Snowing,-23.04,-38.11,-4.3
+green_taxi,2016,temp,32-45F,6.2,1.02,11.65
+green_taxi,2016,temp,45-60F,1.57,-1.91,5.17
+green_taxi,2016,temp,75-85F,-0.04,-3.05,3.05
+green_taxi,2016,temp,85F+,5.28,-0.26,11.13
+green_taxi,2016,temp,<32F,11.38,3.83,19.5
+green_taxi,2017,other,Snow on the ground,-3.52,-11.17,4.8
+green_taxi,2017,other,"Wind, per +1 m/s",0.04,-0.64,0.71
+green_taxi,2017,precip,Heavy rain,5.22,-8.09,20.46
+green_taxi,2017,precip,Light rain,3.82,0.93,6.8
+green_taxi,2017,precip,Moderate rain,4.05,-5.43,14.48
+green_taxi,2017,precip,Snowing,-17.25,-32.33,1.2
+green_taxi,2017,temp,32-45F,5.02,-0.16,10.46
+green_taxi,2017,temp,45-60F,1.25,-2.26,4.9
+green_taxi,2017,temp,75-85F,0.81,-2.09,3.79
+green_taxi,2017,temp,85F+,-0.9,-5.78,4.25
+green_taxi,2017,temp,<32F,8.29,0.07,17.19
+green_taxi,2018,other,Snow on the ground,-2.16,-11.18,7.78
+green_taxi,2018,other,"Wind, per +1 m/s",0.14,-0.62,0.9
+green_taxi,2018,precip,Heavy rain,-2.46,-7.52,2.87
+green_taxi,2018,precip,Light rain,1.25,-0.86,3.4
+green_taxi,2018,precip,Moderate rain,2.79,-2.03,7.85
+green_taxi,2018,precip,Snowing,-23.86,-37.35,-7.47
+green_taxi,2018,temp,32-45F,-1.3,-5.59,3.18
+green_taxi,2018,temp,45-60F,-1.83,-5.1,1.56
+green_taxi,2018,temp,75-85F,0.76,-1.69,3.27
+green_taxi,2018,temp,85F+,0.11,-3.71,4.08
+green_taxi,2018,temp,<32F,-2.41,-8.63,4.23
+green_taxi,2019,other,Snow on the ground,0.89,-4.97,7.11
+green_taxi,2019,other,"Wind, per +1 m/s",0.05,-0.39,0.5
+green_taxi,2019,precip,Heavy rain,6.71,-1.79,15.94
+green_taxi,2019,precip,Light rain,0.08,-2.24,2.46
+green_taxi,2019,precip,Moderate rain,0.53,-4.08,5.36
+green_taxi,2019,precip,Snowing,-12.35,-17.69,-6.65
+green_taxi,2019,temp,32-45F,1.75,-2.21,5.86
+green_taxi,2019,temp,45-60F,1.29,-1.33,3.99
+green_taxi,2019,temp,75-85F,-0.1,-2.18,2.03
+green_taxi,2019,temp,85F+,-2.95,-6.86,1.12
+green_taxi,2019,temp,<32F,2.91,-3.12,9.31
+green_taxi,2020,other,Snow on the ground,1.05,-12.95,17.3
+green_taxi,2020,other,"Wind, per +1 m/s",0.16,-0.6,0.92
+green_taxi,2020,precip,Heavy rain,-5.03,-15.55,6.79
+green_taxi,2020,precip,Light rain,-0.32,-4.34,3.86
+green_taxi,2020,precip,Moderate rain,8.13,1.31,15.4
+green_taxi,2020,precip,Snowing,-9.08,-25.54,11.02
+green_taxi,2020,temp,32-45F,0.71,-5.47,7.3
+green_taxi,2020,temp,45-60F,-4.13,-8.64,0.61
+green_taxi,2020,temp,75-85F,0.27,-3.23,3.91
+green_taxi,2020,temp,85F+,-3.03,-8.35,2.59
+green_taxi,2020,temp,<32F,-1.26,-11.26,9.88
+green_taxi,2021,other,Snow on the ground,8.2,-7.53,26.62
+green_taxi,2021,other,"Wind, per +1 m/s",-0.38,-0.91,0.15
+green_taxi,2021,precip,Heavy rain,-14.69,-23.19,-5.24
+green_taxi,2021,precip,Light rain,-3.58,-7.57,0.58
+green_taxi,2021,precip,Moderate rain,-5.35,-12.92,2.88
+green_taxi,2021,precip,Snowing,-35.52,-55.46,-6.66
+green_taxi,2021,temp,32-45F,-0.27,-4.97,4.66
+green_taxi,2021,temp,45-60F,-0.76,-3.56,2.12
+green_taxi,2021,temp,75-85F,0.31,-2.34,3.03
+green_taxi,2021,temp,85F+,0.54,-3.58,4.83
+green_taxi,2021,temp,<32F,-5.65,-13.87,3.36
+green_taxi,2022,other,Snow on the ground,-16.62,-28.31,-3.02
+green_taxi,2022,other,"Wind, per +1 m/s",-0.29,-0.79,0.21
+green_taxi,2022,precip,Heavy rain,-7.6,-15.14,0.62
+green_taxi,2022,precip,Light rain,0.0,-2.43,2.5
+green_taxi,2022,precip,Moderate rain,3.12,-0.78,7.16
+green_taxi,2022,precip,Snowing,-10.8,-22.23,2.32
+green_taxi,2022,temp,32-45F,-0.57,-4.26,3.26
+green_taxi,2022,temp,45-60F,-0.0,-2.4,2.45
+green_taxi,2022,temp,75-85F,-1.77,-3.58,0.06
+green_taxi,2022,temp,85F+,-3.99,-6.61,-1.3
+green_taxi,2022,temp,<32F,-2.57,-8.26,3.47
+green_taxi,2023,other,Snow on the ground,-6.36,-16.61,5.15
+green_taxi,2023,other,"Wind, per +1 m/s",-0.12,-0.5,0.26
+green_taxi,2023,precip,Heavy rain,-7.76,-11.26,-4.11
+green_taxi,2023,precip,Light rain,2.54,0.19,4.95
+green_taxi,2023,precip,Moderate rain,1.89,-1.47,5.36
+green_taxi,2023,precip,Snowing,-2.71,-11.03,6.4
+green_taxi,2023,temp,32-45F,4.08,0.58,7.71
+green_taxi,2023,temp,45-60F,-0.21,-2.36,1.99
+green_taxi,2023,temp,75-85F,-1.71,-3.48,0.1
+green_taxi,2023,temp,85F+,-3.81,-7.61,0.13
+green_taxi,2023,temp,<32F,6.63,-2.17,16.23
+green_taxi,2024,other,Snow on the ground,-1.39,-15.34,14.85
+green_taxi,2024,other,"Wind, per +1 m/s",0.24,-0.14,0.62
+green_taxi,2024,precip,Heavy rain,9.46,1.72,17.78
+green_taxi,2024,precip,Light rain,5.71,3.52,7.95
+green_taxi,2024,precip,Moderate rain,15.15,9.03,21.62
+green_taxi,2024,precip,Snowing,-8.96,-20.63,4.42
+green_taxi,2024,temp,32-45F,4.63,1.02,8.38
+green_taxi,2024,temp,45-60F,2.93,0.7,5.2
+green_taxi,2024,temp,75-85F,-0.47,-2.22,1.32
+green_taxi,2024,temp,85F+,2.06,-1.57,5.83
+green_taxi,2024,temp,<32F,8.23,-0.62,17.87
+green_taxi,2025,other,Snow on the ground,-2.49,-7.66,2.98
+green_taxi,2025,other,"Wind, per +1 m/s",-0.04,-0.45,0.36
+green_taxi,2025,precip,Heavy rain,3.6,-4.69,12.62
+green_taxi,2025,precip,Light rain,5.42,2.63,8.29
+green_taxi,2025,precip,Moderate rain,5.14,-0.98,11.63
+green_taxi,2025,precip,Snowing,-7.86,-16.85,2.11
+green_taxi,2025,temp,32-45F,-0.61,-4.24,3.16
+green_taxi,2025,temp,45-60F,-0.41,-2.78,2.01
+green_taxi,2025,temp,75-85F,1.26,-0.83,3.39
+green_taxi,2025,temp,85F+,2.56,-0.85,6.08
+green_taxi,2025,temp,<32F,-0.41,-4.7,4.07
+green_taxi,2026,other,Snow on the ground,-12.65,-23.29,-0.54
+green_taxi,2026,other,"Wind, per +1 m/s",-0.26,-0.79,0.27
+green_taxi,2026,precip,Heavy rain,16.3,6.35,27.18
+green_taxi,2026,precip,Light rain,2.46,-0.66,5.67
+green_taxi,2026,precip,Moderate rain,2.06,-4.23,8.76
+green_taxi,2026,precip,Snowing,-34.77,-55.91,-3.48
+green_taxi,2026,temp,32-45F,1.69,-2.4,5.94
+green_taxi,2026,temp,45-60F,0.32,-2.3,3.0
+green_taxi,2026,temp,75-85F,0.61,-1.32,2.58
+green_taxi,2026,temp,85F+,3.27,-1.66,8.45
+green_taxi,2026,temp,<32F,-7.7,-15.55,0.87
+lyft,0,other,Snow on the ground,-3.47,-6.43,-0.41
+lyft,0,other,"Wind, per +1 m/s",0.07,-0.11,0.26
+lyft,0,precip,Heavy rain,11.25,8.57,14.01
+lyft,0,precip,Light rain,6.58,5.59,7.57
+lyft,0,precip,Moderate rain,13.7,11.91,15.52
+lyft,0,precip,Snowing,-3.32,-6.01,-0.55
+lyft,0,temp,32-45F,3.55,1.83,5.3
+lyft,0,temp,45-60F,1.04,-0.11,2.19
+lyft,0,temp,75-85F,0.91,-0.02,1.85
+lyft,0,temp,85F+,3.5,1.77,5.27
+lyft,0,temp,<32F,6.82,4.23,9.48
+lyft,2019,other,Snow on the ground,-0.29,-6.42,6.25
+lyft,2019,other,"Wind, per +1 m/s",0.09,-0.51,0.7
+lyft,2019,precip,Heavy rain,20.16,11.97,28.95
+lyft,2019,precip,Light rain,7.63,5.28,10.03
+lyft,2019,precip,Moderate rain,15.49,11.4,19.72
+lyft,2019,precip,Snowing,-4.23,-7.88,-0.44
+lyft,2019,temp,32-45F,5.13,-0.26,10.81
+lyft,2019,temp,45-60F,2.44,-0.86,5.85
+lyft,2019,temp,75-85F,-1.49,-4.0,1.08
+lyft,2019,temp,85F+,2.34,-2.55,7.47
+lyft,2019,temp,<32F,10.82,3.03,19.2
+lyft,2020,other,Snow on the ground,21.1,6.71,37.43
+lyft,2020,other,"Wind, per +1 m/s",0.2,-0.47,0.86
+lyft,2020,precip,Heavy rain,19.14,8.43,30.91
+lyft,2020,precip,Light rain,6.23,2.71,9.88
+lyft,2020,precip,Moderate rain,19.1,11.66,27.04
+lyft,2020,precip,Snowing,-3.43,-17.74,13.38
+lyft,2020,temp,32-45F,3.25,-3.28,10.21
+lyft,2020,temp,45-60F,-4.59,-8.68,-0.33
+lyft,2020,temp,75-85F,7.72,4.25,11.3
+lyft,2020,temp,85F+,7.54,1.47,13.96
+lyft,2020,temp,<32F,10.89,1.11,21.6
+lyft,2021,other,Snow on the ground,-4.67,-14.73,6.57
+lyft,2021,other,"Wind, per +1 m/s",0.15,-0.41,0.71
+lyft,2021,precip,Heavy rain,2.12,-5.71,10.6
+lyft,2021,precip,Light rain,1.71,-1.24,4.74
+lyft,2021,precip,Moderate rain,12.26,5.51,19.45
+lyft,2021,precip,Snowing,-14.12,-34.29,12.24
+lyft,2021,temp,32-45F,-1.5,-6.11,3.34
+lyft,2021,temp,45-60F,-2.5,-5.58,0.69
+lyft,2021,temp,75-85F,0.03,-2.88,3.04
+lyft,2021,temp,85F+,3.25,-1.4,8.12
+lyft,2021,temp,<32F,-2.64,-9.41,4.64
+lyft,2022,other,Snow on the ground,-11.51,-22.5,1.05
+lyft,2022,other,"Wind, per +1 m/s",-0.45,-0.96,0.06
+lyft,2022,precip,Heavy rain,2.01,-5.27,9.85
+lyft,2022,precip,Light rain,3.88,1.2,6.63
+lyft,2022,precip,Moderate rain,8.28,3.63,13.14
+lyft,2022,precip,Snowing,1.45,-10.33,14.78
+lyft,2022,temp,32-45F,1.71,-2.83,6.47
+lyft,2022,temp,45-60F,2.21,-1.15,5.69
+lyft,2022,temp,75-85F,-1.08,-3.8,1.72
+lyft,2022,temp,85F+,-0.49,-4.58,3.77
+lyft,2022,temp,<32F,4.64,-1.52,11.18
+lyft,2023,other,Snow on the ground,-7.7,-15.24,0.5
+lyft,2023,other,"Wind, per +1 m/s",0.01,-0.44,0.46
+lyft,2023,precip,Heavy rain,12.32,6.71,18.22
+lyft,2023,precip,Light rain,8.05,5.5,10.66
+lyft,2023,precip,Moderate rain,13.62,9.27,18.15
+lyft,2023,precip,Snowing,-0.09,-7.06,7.4
+lyft,2023,temp,32-45F,0.3,-3.64,4.39
+lyft,2023,temp,45-60F,-1.5,-4.42,1.51
+lyft,2023,temp,75-85F,-0.4,-2.8,2.07
+lyft,2023,temp,85F+,6.34,1.17,11.78
+lyft,2023,temp,<32F,9.53,2.17,17.42
+lyft,2024,other,Snow on the ground,-3.56,-11.73,5.37
+lyft,2024,other,"Wind, per +1 m/s",0.49,0.03,0.95
+lyft,2024,precip,Heavy rain,23.33,9.94,38.34
+lyft,2024,precip,Light rain,10.46,7.8,13.18
+lyft,2024,precip,Moderate rain,25.24,19.51,31.25
+lyft,2024,precip,Snowing,-1.49,-10.77,8.77
+lyft,2024,temp,32-45F,11.47,6.76,16.38
+lyft,2024,temp,45-60F,5.57,2.67,8.55
+lyft,2024,temp,75-85F,-0.1,-2.46,2.31
+lyft,2024,temp,85F+,2.24,-2.34,7.04
+lyft,2024,temp,<32F,18.02,10.63,25.9
+lyft,2025,other,Snow on the ground,-6.99,-12.54,-1.1
+lyft,2025,other,"Wind, per +1 m/s",-0.06,-0.54,0.43
+lyft,2025,precip,Heavy rain,11.52,5.77,17.58
+lyft,2025,precip,Light rain,7.53,5.0,10.12
+lyft,2025,precip,Moderate rain,10.47,6.51,14.59
+lyft,2025,precip,Snowing,-3.34,-10.58,4.48
+lyft,2025,temp,32-45F,2.96,-1.61,7.73
+lyft,2025,temp,45-60F,2.46,-0.85,5.88
+lyft,2025,temp,75-85F,3.42,0.71,6.21
+lyft,2025,temp,85F+,2.54,-1.71,6.98
+lyft,2025,temp,<32F,5.46,-0.35,11.62
+lyft,2026,other,Snow on the ground,-3.65,-16.14,10.72
+lyft,2026,other,"Wind, per +1 m/s",0.16,-0.37,0.69
+lyft,2026,precip,Heavy rain,7.94,0.65,15.76
+lyft,2026,precip,Light rain,3.46,-0.01,7.05
+lyft,2026,precip,Moderate rain,7.7,1.7,14.04
+lyft,2026,precip,Snowing,-20.17,-37.22,1.51
+lyft,2026,temp,32-45F,5.74,0.65,11.09
+lyft,2026,temp,45-60F,1.03,-1.98,4.12
+lyft,2026,temp,75-85F,1.69,-0.53,3.96
+lyft,2026,temp,85F+,9.43,3.36,15.87
+lyft,2026,temp,<32F,-3.36,-11.51,5.54
+other_app,0,other,Snow on the ground,-1.87,-5.64,2.07
+other_app,0,other,"Wind, per +1 m/s",-0.22,-0.53,0.09
+other_app,0,precip,Heavy rain,6.91,2.54,11.46
+other_app,0,precip,Light rain,1.53,0.12,2.97
+other_app,0,precip,Moderate rain,4.17,1.26,7.15
+other_app,0,precip,Snowing,-7.81,-13.55,-1.69
+other_app,0,temp,32-45F,1.23,-1.74,4.29
+other_app,0,temp,45-60F,0.81,-1.05,2.7
+other_app,0,temp,75-85F,-0.2,-1.68,1.3
+other_app,0,temp,85F+,2.76,-0.14,5.75
+other_app,0,temp,<32F,3.14,-1.22,7.69
+other_app,2019,other,Snow on the ground,1.94,-2.97,7.09
+other_app,2019,other,"Wind, per +1 m/s",-0.28,-0.69,0.12
+other_app,2019,precip,Heavy rain,9.71,3.83,15.92
+other_app,2019,precip,Light rain,2.16,0.39,3.97
+other_app,2019,precip,Moderate rain,5.45,2.04,8.99
+other_app,2019,precip,Snowing,-3.86,-10.72,3.53
+other_app,2019,temp,32-45F,2.72,-0.91,6.48
+other_app,2019,temp,45-60F,2.53,0.24,4.87
+other_app,2019,temp,75-85F,-1.38,-3.14,0.42
+other_app,2019,temp,85F+,-0.51,-4.32,3.45
+other_app,2019,temp,<32F,7.7,2.01,13.71
+other_app,2020,other,Snow on the ground,-13.29,-23.43,-1.82
+other_app,2020,other,"Wind, per +1 m/s",-0.19,-0.94,0.56
+other_app,2020,precip,Heavy rain,5.53,-2.1,13.76
+other_app,2020,precip,Light rain,2.45,-0.67,5.67
+other_app,2020,precip,Moderate rain,-1.92,-8.84,5.52
+other_app,2020,precip,Snowing,-18.45,-29.04,-6.28
+other_app,2020,temp,32-45F,1.13,-6.11,8.93
+other_app,2020,temp,45-60F,-5.19,-10.51,0.45
+other_app,2020,temp,75-85F,9.05,4.9,13.37
+other_app,2020,temp,85F+,15.53,8.44,23.09
+other_app,2020,temp,<32F,0.59,-9.35,11.63
+other_app,2021,other,Snow on the ground,-6.12,-13.01,1.31
+other_app,2021,other,"Wind, per +1 m/s",-0.09,-0.74,0.56
+other_app,2021,precip,Heavy rain,-2.33,-13.42,10.17
+other_app,2021,precip,Light rain,-2.21,-5.63,1.34
+other_app,2021,precip,Moderate rain,4.11,-4.29,13.24
+other_app,2021,precip,Snowing,-22.51,-46.06,11.32
+other_app,2021,temp,32-45F,-5.12,-12.1,2.41
+other_app,2021,temp,45-60F,-1.5,-5.32,2.47
+other_app,2021,temp,75-85F,-3.18,-6.65,0.42
+other_app,2021,temp,85F+,0.18,-5.33,6.01
+other_app,2021,temp,<32F,-8.38,-16.92,1.04
+uber,0,other,Snow on the ground,-3.66,-6.49,-0.74
+uber,0,other,"Wind, per +1 m/s",0.12,-0.05,0.29
+uber,0,precip,Heavy rain,18.76,15.44,22.18
+uber,0,precip,Light rain,7.05,6.11,7.99
+uber,0,precip,Moderate rain,15.64,13.73,17.59
+uber,0,precip,Snowing,-2.43,-5.4,0.64
+uber,0,temp,32-45F,3.38,1.77,5.01
+uber,0,temp,45-60F,1.17,0.09,2.26
+uber,0,temp,75-85F,0.5,-0.34,1.35
+uber,0,temp,85F+,3.44,1.93,4.98
+uber,0,temp,<32F,6.09,3.6,8.65
+uber,2019,other,Snow on the ground,-0.69,-7.22,6.3
+uber,2019,other,"Wind, per +1 m/s",0.18,-0.31,0.68
+uber,2019,precip,Heavy rain,26.41,18.17,35.23
+uber,2019,precip,Light rain,7.52,5.42,9.65
+uber,2019,precip,Moderate rain,18.39,13.01,24.02
+uber,2019,precip,Snowing,-3.53,-7.92,1.06
+uber,2019,temp,32-45F,4.3,-0.27,9.08
+uber,2019,temp,45-60F,2.28,-0.55,5.19
+uber,2019,temp,75-85F,-1.69,-3.87,0.54
+uber,2019,temp,85F+,-0.39,-4.48,3.87
+uber,2019,temp,<32F,8.04,1.27,15.26
+uber,2020,other,Snow on the ground,10.33,-2.81,25.24
+uber,2020,other,"Wind, per +1 m/s",0.09,-0.48,0.66
+uber,2020,precip,Heavy rain,17.28,6.3,29.4
+uber,2020,precip,Light rain,6.54,3.47,9.71
+uber,2020,precip,Moderate rain,19.85,13.44,26.61
+uber,2020,precip,Snowing,-5.3,-17.5,8.7
+uber,2020,temp,32-45F,2.79,-2.29,8.14
+uber,2020,temp,45-60F,-3.37,-6.78,0.16
+uber,2020,temp,75-85F,6.24,3.09,9.49
+uber,2020,temp,85F+,4.89,-0.16,10.19
+uber,2020,temp,<32F,10.58,2.81,18.95
+uber,2021,other,Snow on the ground,-10.98,-20.72,-0.04
+uber,2021,other,"Wind, per +1 m/s",-0.04,-0.58,0.5
+uber,2021,precip,Heavy rain,9.85,2.42,17.82
+uber,2021,precip,Light rain,3.08,-0.05,6.32
+uber,2021,precip,Moderate rain,13.11,4.51,22.41
+uber,2021,precip,Snowing,-13.21,-29.46,6.77
+uber,2021,temp,32-45F,-0.82,-5.67,4.29
+uber,2021,temp,45-60F,-1.19,-4.46,2.18
+uber,2021,temp,75-85F,-2.07,-4.87,0.82
+uber,2021,temp,85F+,1.32,-3.64,6.53
+uber,2021,temp,<32F,-0.61,-7.31,6.58
+uber,2022,other,Snow on the ground,-5.12,-12.96,3.42
+uber,2022,other,"Wind, per +1 m/s",-0.35,-0.8,0.09
+uber,2022,precip,Heavy rain,10.46,0.48,21.42
+uber,2022,precip,Light rain,7.29,4.29,10.37
+uber,2022,precip,Moderate rain,14.79,10.18,19.61
+uber,2022,precip,Snowing,3.13,-7.55,15.04
+uber,2022,temp,32-45F,0.78,-3.59,5.34
+uber,2022,temp,45-60F,1.75,-1.45,5.05
+uber,2022,temp,75-85F,-1.23,-3.73,1.33
+uber,2022,temp,85F+,1.99,-1.99,6.13
+uber,2022,temp,<32F,4.54,-1.4,10.85
+uber,2023,other,Snow on the ground,-6.72,-14.77,2.08
+uber,2023,other,"Wind, per +1 m/s",0.24,-0.21,0.69
+uber,2023,precip,Heavy rain,20.79,9.73,32.96
+uber,2023,precip,Light rain,7.77,5.01,10.6
+uber,2023,precip,Moderate rain,14.8,9.34,20.55
+uber,2023,precip,Snowing,0.59,-7.59,9.49
+uber,2023,temp,32-45F,2.05,-2.15,6.44
+uber,2023,temp,45-60F,-0.99,-4.0,2.12
+uber,2023,temp,75-85F,-0.57,-2.85,1.77
+uber,2023,temp,85F+,5.81,1.29,10.52
+uber,2023,temp,<32F,15.42,5.7,26.03
+uber,2024,other,Snow on the ground,-2.57,-10.76,6.37
+uber,2024,other,"Wind, per +1 m/s",0.56,0.15,0.97
+uber,2024,precip,Heavy rain,23.23,12.22,35.32
+uber,2024,precip,Light rain,7.93,5.71,10.2
+uber,2024,precip,Moderate rain,20.0,14.78,25.45
+uber,2024,precip,Snowing,1.59,-8.15,12.36
+uber,2024,temp,32-45F,8.97,4.57,13.55
+uber,2024,temp,45-60F,4.95,2.05,7.93
+uber,2024,temp,75-85F,-0.14,-2.16,1.92
+uber,2024,temp,85F+,1.33,-2.4,5.21
+uber,2024,temp,<32F,16.2,8.88,24.01
+uber,2025,other,Snow on the ground,-4.38,-9.66,1.2
+uber,2025,other,"Wind, per +1 m/s",-0.01,-0.45,0.44
+uber,2025,precip,Heavy rain,17.14,9.6,25.2
+uber,2025,precip,Light rain,8.68,6.43,10.97
+uber,2025,precip,Moderate rain,13.0,9.31,16.81
+uber,2025,precip,Snowing,-1.94,-9.12,5.8
+uber,2025,temp,32-45F,1.22,-2.7,5.31
+uber,2025,temp,45-60F,0.64,-2.05,3.41
+uber,2025,temp,75-85F,2.88,0.71,5.1
+uber,2025,temp,85F+,4.17,0.62,7.85
+uber,2025,temp,<32F,1.0,-4.1,6.38
+uber,2026,other,Snow on the ground,-6.56,-16.98,5.18
+uber,2026,other,"Wind, per +1 m/s",0.22,-0.34,0.78
+uber,2026,precip,Heavy rain,25.5,15.87,35.94
+uber,2026,precip,Light rain,2.74,-0.85,6.45
+uber,2026,precip,Moderate rain,10.77,3.52,18.52
+uber,2026,precip,Snowing,-27.17,-44.21,-4.93
+uber,2026,temp,32-45F,7.21,2.35,12.31
+uber,2026,temp,45-60F,3.07,-0.05,6.28
+uber,2026,temp,75-85F,1.69,-0.58,4.01
+uber,2026,temp,85F+,9.77,4.99,14.77
+uber,2026,temp,<32F,-2.12,-11.14,7.82
+yellow_taxi,0,other,Snow on the ground,-2.0,-3.93,-0.04
+yellow_taxi,0,other,"Wind, per +1 m/s",0.08,-0.04,0.19
+yellow_taxi,0,precip,Heavy rain,-1.8,-3.44,-0.12
+yellow_taxi,0,precip,Light rain,2.07,1.48,2.65
+yellow_taxi,0,precip,Moderate rain,1.48,0.4,2.57
+yellow_taxi,0,precip,Snowing,-7.17,-9.6,-4.67
+yellow_taxi,0,temp,32-45F,3.05,2.06,4.05
+yellow_taxi,0,temp,45-60F,0.8,0.16,1.44
+yellow_taxi,0,temp,75-85F,-0.05,-0.6,0.52
+yellow_taxi,0,temp,85F+,3.06,2.11,4.03
+yellow_taxi,0,temp,<32F,3.88,2.37,5.42
+yellow_taxi,2009,other,Snow on the ground,-5.08,-13.21,3.81
+yellow_taxi,2009,other,"Wind, per +1 m/s",0.52,0.1,0.96
+yellow_taxi,2009,precip,Heavy rain,2.91,-4.86,11.31
+yellow_taxi,2009,precip,Light rain,4.45,2.2,6.74
+yellow_taxi,2009,precip,Moderate rain,2.91,-0.5,6.44
+yellow_taxi,2009,precip,Snowing,-6.8,-14.56,1.66
+yellow_taxi,2009,temp,32-45F,0.4,-3.38,4.33
+yellow_taxi,2009,temp,45-60F,-0.48,-3.22,2.32
+yellow_taxi,2009,temp,75-85F,-2.35,-4.57,-0.07
+yellow_taxi,2009,temp,85F+,-0.24,-4.19,3.88
+yellow_taxi,2009,temp,<32F,3.8,-2.06,10.01
+yellow_taxi,2010,other,Snow on the ground,-1.73,-9.65,6.89
+yellow_taxi,2010,other,"Wind, per +1 m/s",-0.02,-0.65,0.61
+yellow_taxi,2010,precip,Heavy rain,-0.89,-11.21,10.62
+yellow_taxi,2010,precip,Light rain,-0.97,-3.24,1.36
+yellow_taxi,2010,precip,Moderate rain,0.97,-4.74,7.03
+yellow_taxi,2010,precip,Snowing,-23.61,-35.18,-9.96
+yellow_taxi,2010,temp,32-45F,3.58,-0.98,8.35
+yellow_taxi,2010,temp,45-60F,-0.47,-3.26,2.39
+yellow_taxi,2010,temp,75-85F,1.44,-1.6,4.57
+yellow_taxi,2010,temp,85F+,1.0,-3.44,5.64
+yellow_taxi,2010,temp,<32F,-0.8,-7.97,6.94
+yellow_taxi,2011,other,Snow on the ground,-8.23,-14.61,-1.37
+yellow_taxi,2011,other,"Wind, per +1 m/s",-0.15,-0.74,0.45
+yellow_taxi,2011,precip,Heavy rain,-17.42,-32.22,0.6
+yellow_taxi,2011,precip,Light rain,-0.87,-3.45,1.78
+yellow_taxi,2011,precip,Moderate rain,-6.06,-12.82,1.23
+yellow_taxi,2011,precip,Snowing,-1.95,-10.33,7.22
+yellow_taxi,2011,temp,32-45F,6.27,2.28,10.41
+yellow_taxi,2011,temp,45-60F,3.94,1.71,6.21
+yellow_taxi,2011,temp,75-85F,0.24,-2.9,3.48
+yellow_taxi,2011,temp,85F+,2.35,-1.51,6.37
+yellow_taxi,2011,temp,<32F,6.05,0.9,11.47
+yellow_taxi,2012,other,Snow on the ground,-3.45,-10.81,4.51
+yellow_taxi,2012,other,"Wind, per +1 m/s",-0.02,-0.74,0.71
+yellow_taxi,2012,precip,Heavy rain,-10.69,-18.82,-1.75
+yellow_taxi,2012,precip,Light rain,-1.3,-4.17,1.67
+yellow_taxi,2012,precip,Moderate rain,-2.5,-5.78,0.9
+yellow_taxi,2012,precip,Snowing,-2.9,-15.08,11.01
+yellow_taxi,2012,temp,32-45F,4.84,0.65,9.22
+yellow_taxi,2012,temp,45-60F,0.7,-1.68,3.14
+yellow_taxi,2012,temp,75-85F,-0.47,-2.8,1.91
+yellow_taxi,2012,temp,85F+,2.59,-0.6,5.88
+yellow_taxi,2012,temp,<32F,6.08,-0.26,12.82
+yellow_taxi,2013,other,Snow on the ground,-1.26,-7.23,5.1
+yellow_taxi,2013,other,"Wind, per +1 m/s",0.23,-0.12,0.59
+yellow_taxi,2013,precip,Heavy rain,0.46,-6.67,8.14
+yellow_taxi,2013,precip,Light rain,1.06,-1.34,3.51
+yellow_taxi,2013,precip,Moderate rain,2.32,-1.74,6.54
+yellow_taxi,2013,precip,Snowing,-1.77,-8.79,5.8
+yellow_taxi,2013,temp,32-45F,-1.43,-4.85,2.12
+yellow_taxi,2013,temp,45-60F,-2.7,-4.96,-0.39
+yellow_taxi,2013,temp,75-85F,-1.34,-4.15,1.55
+yellow_taxi,2013,temp,85F+,1.02,-3.48,5.73
+yellow_taxi,2013,temp,<32F,-2.1,-6.86,2.89
+yellow_taxi,2014,other,Snow on the ground,2.51,-11.04,18.12
+yellow_taxi,2014,other,"Wind, per +1 m/s",0.05,-0.38,0.48
+yellow_taxi,2014,precip,Heavy rain,-1.24,-5.37,3.07
+yellow_taxi,2014,precip,Light rain,3.69,1.58,5.85
+yellow_taxi,2014,precip,Moderate rain,3.38,-0.55,7.46
+yellow_taxi,2014,precip,Snowing,-12.66,-20.49,-4.07
+yellow_taxi,2014,temp,32-45F,3.2,-0.47,7.01
+yellow_taxi,2014,temp,45-60F,0.85,-1.35,3.09
+yellow_taxi,2014,temp,75-85F,-2.35,-4.31,-0.35
+yellow_taxi,2014,temp,85F+,1.32,-3.26,6.11
+yellow_taxi,2014,temp,<32F,4.18,-0.72,9.33
+yellow_taxi,2015,other,Snow on the ground,6.92,0.15,14.14
+yellow_taxi,2015,other,"Wind, per +1 m/s",0.1,-0.32,0.52
+yellow_taxi,2015,precip,Heavy rain,-4.61,-11.42,2.72
+yellow_taxi,2015,precip,Light rain,0.48,-2.01,3.03
+yellow_taxi,2015,precip,Moderate rain,1.79,-2.5,6.26
+yellow_taxi,2015,precip,Snowing,-13.52,-21.97,-4.17
+yellow_taxi,2015,temp,32-45F,8.72,4.9,12.67
+yellow_taxi,2015,temp,45-60F,4.07,1.64,6.57
+yellow_taxi,2015,temp,75-85F,-1.34,-3.38,0.74
+yellow_taxi,2015,temp,85F+,-1.25,-4.11,1.7
+yellow_taxi,2015,temp,<32F,11.27,4.94,17.99
+yellow_taxi,2016,other,Snow on the ground,-19.88,-36.61,1.27
+yellow_taxi,2016,other,"Wind, per +1 m/s",-0.09,-0.54,0.37
+yellow_taxi,2016,precip,Heavy rain,-3.9,-9.91,2.51
+yellow_taxi,2016,precip,Light rain,2.01,-0.08,4.15
+yellow_taxi,2016,precip,Moderate rain,0.16,-3.73,4.21
+yellow_taxi,2016,precip,Snowing,-20.14,-35.74,-0.74
+yellow_taxi,2016,temp,32-45F,5.33,1.93,8.84
+yellow_taxi,2016,temp,45-60F,1.24,-0.86,3.39
+yellow_taxi,2016,temp,75-85F,-0.45,-2.45,1.59
+yellow_taxi,2016,temp,85F+,2.94,-0.3,6.29
+yellow_taxi,2016,temp,<32F,7.56,2.05,13.36
+yellow_taxi,2017,other,Snow on the ground,-1.72,-7.63,4.56
+yellow_taxi,2017,other,"Wind, per +1 m/s",-0.29,-0.8,0.22
+yellow_taxi,2017,precip,Heavy rain,-3.75,-12.09,5.38
+yellow_taxi,2017,precip,Light rain,2.67,0.48,4.92
+yellow_taxi,2017,precip,Moderate rain,-1.52,-7.62,4.97
+yellow_taxi,2017,precip,Snowing,-10.55,-24.13,5.46
+yellow_taxi,2017,temp,32-45F,3.19,-0.42,6.92
+yellow_taxi,2017,temp,45-60F,2.17,-0.28,4.69
+yellow_taxi,2017,temp,75-85F,-0.04,-2.03,2.0
+yellow_taxi,2017,temp,85F+,0.18,-3.85,4.37
+yellow_taxi,2017,temp,<32F,7.23,1.05,13.8
+yellow_taxi,2018,other,Snow on the ground,-1.21,-8.2,6.31
+yellow_taxi,2018,other,"Wind, per +1 m/s",0.06,-0.5,0.62
+yellow_taxi,2018,precip,Heavy rain,-4.06,-8.01,0.07
+yellow_taxi,2018,precip,Light rain,1.91,0.16,3.69
+yellow_taxi,2018,precip,Moderate rain,0.49,-3.39,4.53
+yellow_taxi,2018,precip,Snowing,-16.17,-26.52,-4.37
+yellow_taxi,2018,temp,32-45F,-0.48,-3.89,3.05
+yellow_taxi,2018,temp,45-60F,-1.48,-4.15,1.26
+yellow_taxi,2018,temp,75-85F,-0.1,-1.97,1.82
+yellow_taxi,2018,temp,85F+,3.12,-0.23,6.58
+yellow_taxi,2018,temp,<32F,-0.16,-5.84,5.87
+yellow_taxi,2019,other,Snow on the ground,1.09,-4.14,6.61
+yellow_taxi,2019,other,"Wind, per +1 m/s",0.08,-0.37,0.54
+yellow_taxi,2019,precip,Heavy rain,1.37,-3.77,6.79
+yellow_taxi,2019,precip,Light rain,3.33,1.4,5.3
+yellow_taxi,2019,precip,Moderate rain,2.46,-0.8,5.82
+yellow_taxi,2019,precip,Snowing,-6.83,-13.56,0.43
+yellow_taxi,2019,temp,32-45F,3.36,-0.61,7.49
+yellow_taxi,2019,temp,45-60F,2.94,0.48,5.46
+yellow_taxi,2019,temp,75-85F,-0.91,-2.71,0.93
+yellow_taxi,2019,temp,85F+,-1.09,-4.84,2.81
+yellow_taxi,2019,temp,<32F,6.67,1.01,12.64
+yellow_taxi,2020,other,Snow on the ground,3.41,-11.35,20.63
+yellow_taxi,2020,other,"Wind, per +1 m/s",0.25,-0.54,1.04
+yellow_taxi,2020,precip,Heavy rain,0.64,-10.14,12.72
+yellow_taxi,2020,precip,Light rain,3.37,-0.27,7.14
+yellow_taxi,2020,precip,Moderate rain,10.78,1.5,20.91
+yellow_taxi,2020,precip,Snowing,-2.05,-19.23,18.77
+yellow_taxi,2020,temp,32-45F,-2.48,-10.57,6.34
+yellow_taxi,2020,temp,45-60F,-9.75,-15.79,-3.28
+yellow_taxi,2020,temp,75-85F,11.6,7.33,16.04
+yellow_taxi,2020,temp,85F+,18.24,10.53,26.48
+yellow_taxi,2020,temp,<32F,-1.58,-12.12,10.23
+yellow_taxi,2021,other,Snow on the ground,-0.58,-14.79,16.01
+yellow_taxi,2021,other,"Wind, per +1 m/s",-0.21,-0.72,0.32
+yellow_taxi,2021,precip,Heavy rain,-8.25,-15.31,-0.61
+yellow_taxi,2021,precip,Light rain,-2.07,-5.53,1.52
+yellow_taxi,2021,precip,Moderate rain,-3.21,-10.05,4.16
+yellow_taxi,2021,precip,Snowing,-24.53,-48.21,9.97
+yellow_taxi,2021,temp,32-45F,-0.67,-5.53,4.44
+yellow_taxi,2021,temp,45-60F,-4.17,-7.38,-0.85
+yellow_taxi,2021,temp,75-85F,1.01,-1.71,3.81
+yellow_taxi,2021,temp,85F+,6.81,1.92,11.93
+yellow_taxi,2021,temp,<32F,-5.91,-14.04,2.98
+yellow_taxi,2022,other,Snow on the ground,-11.69,-21.23,-1.0
+yellow_taxi,2022,other,"Wind, per +1 m/s",-0.42,-0.9,0.06
+yellow_taxi,2022,precip,Heavy rain,-9.42,-15.83,-2.52
+yellow_taxi,2022,precip,Light rain,-2.49,-4.71,-0.21
+yellow_taxi,2022,precip,Moderate rain,-3.53,-6.84,-0.12
+yellow_taxi,2022,precip,Snowing,-8.0,-17.8,2.96
+yellow_taxi,2022,temp,32-45F,0.19,-4.14,4.72
+yellow_taxi,2022,temp,45-60F,0.84,-1.98,3.73
+yellow_taxi,2022,temp,75-85F,-2.74,-6.25,0.89
+yellow_taxi,2022,temp,85F+,-0.72,-4.93,3.68
+yellow_taxi,2022,temp,<32F,-1.81,-8.05,4.86
+yellow_taxi,2023,other,Snow on the ground,-4.13,-15.69,9.0
+yellow_taxi,2023,other,"Wind, per +1 m/s",-0.35,-0.95,0.25
+yellow_taxi,2023,precip,Heavy rain,-8.35,-14.77,-1.44
+yellow_taxi,2023,precip,Light rain,0.58,-3.14,4.45
+yellow_taxi,2023,precip,Moderate rain,-3.54,-9.52,2.84
+yellow_taxi,2023,precip,Snowing,-6.13,-15.89,4.76
+yellow_taxi,2023,temp,32-45F,1.69,-2.72,6.29
+yellow_taxi,2023,temp,45-60F,-2.12,-5.26,1.12
+yellow_taxi,2023,temp,75-85F,-1.1,-3.2,1.05
+yellow_taxi,2023,temp,85F+,3.79,-0.32,8.06
+yellow_taxi,2023,temp,<32F,8.1,0.01,16.85
+yellow_taxi,2024,other,Snow on the ground,-7.08,-17.78,5.02
+yellow_taxi,2024,other,"Wind, per +1 m/s",0.68,0.19,1.18
+yellow_taxi,2024,precip,Heavy rain,17.2,6.79,28.63
+yellow_taxi,2024,precip,Light rain,8.07,5.38,10.83
+yellow_taxi,2024,precip,Moderate rain,15.12,8.58,22.04
+yellow_taxi,2024,precip,Snowing,-3.96,-14.2,7.51
+yellow_taxi,2024,temp,32-45F,9.18,4.26,14.34
+yellow_taxi,2024,temp,45-60F,5.34,1.96,8.83
+yellow_taxi,2024,temp,75-85F,0.05,-2.43,2.59
+yellow_taxi,2024,temp,85F+,8.19,3.45,13.15
+yellow_taxi,2024,temp,<32F,16.81,7.47,26.97
+yellow_taxi,2025,other,Snow on the ground,-2.33,-8.81,4.62
+yellow_taxi,2025,other,"Wind, per +1 m/s",0.44,-0.1,0.99
+yellow_taxi,2025,precip,Heavy rain,12.56,2.56,23.53
+yellow_taxi,2025,precip,Light rain,8.72,5.61,11.92
+yellow_taxi,2025,precip,Moderate rain,9.59,4.27,15.18
+yellow_taxi,2025,precip,Snowing,3.44,-6.51,14.45
+yellow_taxi,2025,temp,32-45F,0.88,-4.06,6.07
+yellow_taxi,2025,temp,45-60F,-0.25,-3.5,3.1
+yellow_taxi,2025,temp,75-85F,4.16,1.51,6.89
+yellow_taxi,2025,temp,85F+,10.21,6.09,14.5
+yellow_taxi,2025,temp,<32F,2.3,-4.01,9.02
+yellow_taxi,2026,other,Snow on the ground,-10.21,-21.5,2.71
+yellow_taxi,2026,other,"Wind, per +1 m/s",0.05,-0.52,0.63
+yellow_taxi,2026,precip,Heavy rain,24.67,9.53,41.91
+yellow_taxi,2026,precip,Light rain,2.72,-1.3,6.9
+yellow_taxi,2026,precip,Moderate rain,8.64,1.42,16.38
+yellow_taxi,2026,precip,Snowing,-25.89,-43.8,-2.27
+yellow_taxi,2026,temp,32-45F,4.84,-0.63,10.61
+yellow_taxi,2026,temp,45-60F,0.6,-2.83,4.15
+yellow_taxi,2026,temp,75-85F,3.98,1.45,6.57
+yellow_taxi,2026,temp,85F+,14.29,9.23,19.6
+yellow_taxi,2026,temp,<32F,-7.51,-16.18,2.05

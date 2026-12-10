@@ -1,0 +1,482 @@
+<meta name="dash-one-writer">
+<meta name="dash-form" content="freeform">
+<style>
+.nm { display: flex; flex-direction: column; gap: var(--cds-gap-xl); }
+.nm-title { font-family: var(--font-anthropic-serif); font-weight: 400; font-size: var(--cds-font-size-title); margin: 0; }
+.nm-lede { color: var(--color-fg); font-size: var(--cds-font-size-body); margin: var(--cds-gap-sm) 0 0; max-width: 70ch; line-height: 1.5; }
+.nm-sub { color: var(--color-fg-muted); font-size: var(--cds-font-size-caption); margin: var(--cds-gap-xs) 0 0; }
+.nm-tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: var(--cds-gap-md); }
+.nm-card { background: var(--color-panel); border: 1px solid var(--color-border-line); border-radius: var(--cds-radius); padding: var(--cds-pad-lg); }
+.nm-tile-label { color: var(--color-fg-muted); font-size: var(--cds-font-size-caption); }
+.nm-tile-value { font-family: var(--font-anthropic-serif); font-weight: 400; font-size: var(--cds-font-size-title); font-variant-numeric: tabular-nums; margin-top: var(--cds-gap-xs); }
+.nm-h2 { font-size: var(--cds-font-size-heading); font-weight: var(--cds-font-weight-medium); margin: 0 0 var(--cds-gap-xs); }
+.nm-controls { display: flex; flex-wrap: wrap; gap: var(--cds-gap-md); align-items: end; margin: var(--cds-gap-md) 0; }
+.nm-controls label { display: flex; flex-direction: column; gap: var(--cds-gap-xs); font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); }
+.nm-controls label.nm-check { flex-direction: row; align-items: center; gap: var(--cds-gap-xs); color: var(--color-fg); }
+.nm-map { position: relative; width: 100%; min-height: 420px; }
+.nm-chart { position: relative; width: 100%; min-height: 260px; }
+.nm-tip { position: absolute; pointer-events: none; background: var(--cds-surface-popover); border: 1px solid var(--cds-border); box-shadow: var(--cds-shadow-popover); border-radius: var(--cds-radius); padding: var(--cds-pad-sm) var(--cds-pad-md); font-size: var(--cds-font-size-caption); line-height: 1.45; max-width: 240px; z-index: 5; }
+.nm-tip b { font-weight: var(--cds-font-weight-medium); }
+.nm-tip .nm-muted { color: var(--cds-text-secondary); }
+.nm-legend { display: flex; flex-wrap: wrap; gap: var(--cds-gap-md); font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); margin-top: var(--cds-gap-sm); }
+.nm-sw { display: inline-block; width: 10px; height: 10px; border-radius: 2px; margin-right: 4px; vertical-align: -1px; }
+.nm-chart svg text, .nm-map svg text { fill: var(--cds-text-secondary); font-size: var(--cds-font-size-caption); }
+.nm-chart .domain, .nm-chart .tick line { stroke: var(--cds-chart-axis); }
+.nm-grid line { stroke: var(--cds-chart-grid); }
+.nm-two { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: var(--cds-gap-lg); }
+.nm-note { color: var(--color-fg-muted); font-size: var(--cds-font-size-caption); margin: var(--cds-gap-sm) 0 0; line-height: 1.5; }
+.nm-find { margin: 0; padding-left: 1.2em; line-height: 1.6; }
+.nm-find li { margin-bottom: var(--cds-gap-xs); }
+.nm-err { color: var(--color-bad); font-size: var(--cds-font-size-caption); }
+details.nm-details summary { cursor: pointer; font-weight: var(--cds-font-weight-medium); }
+details.nm-details p, details.nm-details li { color: var(--color-fg-muted); font-size: var(--cds-font-size-caption); line-height: 1.55; }
+.nm-num { font-variant-numeric: tabular-nums; font-weight: var(--cds-font-weight-medium); }
+</style>
+
+<div class="nm">
+  <header id="top">
+    <h1 class="nm-title">NYC multimodal mobility and weather elasticity</h1>
+    <p class="nm-sub">Yellow taxi, green taxi and Citi Bike trips joined to hourly Central Park weather, January 1 to July 31, 2021</p>
+    <p class="nm-lede">Weather barely moves taxi demand but reshapes bike demand. In light rain, Citi Bike trips change by
+      <span class="nm-num" data-draw="eff" data-source="effects" data-field="pct" data-where="series=citi_bike&amp;term=Light rain (<2.5 mm/h)">—</span>
+      against a dry hour, while yellow taxi trips change by only
+      <span class="nm-num" data-draw="eff" data-source="effects" data-field="pct" data-where="series=yellow_taxi&amp;term=Light rain (<2.5 mm/h)">—</span>.
+      Snow is the one condition that cuts taxi trips sharply too
+      (<span class="nm-num" data-draw="eff" data-source="effects" data-field="pct" data-where="series=yellow_taxi&amp;term=Snowing">—</span>).</p>
+  </header>
+
+  <section class="nm-tiles" id="tiles">
+    <div class="nm-card" id="tile-total"><div class="nm-tile-label">Clean trips modelled</div>
+      <div class="nm-tile-value dash-skeleton" data-draw="total" data-source="total_trips">—</div></div>
+    <div class="nm-card" id="tile-yellow"><div class="nm-tile-label">Yellow taxi</div>
+      <div class="nm-tile-value dash-skeleton" data-draw="count" data-source="trip_counts" data-field="clean_rows" data-where="mode=yellow_taxi">—</div></div>
+    <div class="nm-card" id="tile-bike"><div class="nm-tile-label">Citi Bike</div>
+      <div class="nm-tile-value dash-skeleton" data-draw="count" data-source="trip_counts" data-field="clean_rows" data-where="mode=citi_bike">—</div></div>
+    <div class="nm-card" id="tile-green"><div class="nm-tile-label">Green taxi</div>
+      <div class="nm-tile-value dash-skeleton" data-draw="count" data-source="trip_counts" data-field="clean_rows" data-where="mode=green_taxi">—</div></div>
+  </section>
+
+  <section class="nm-card" id="map-section">
+    <h2 class="nm-h2">Where trips start, and how much rain empties each area</h2>
+    <p class="nm-note">Taxi zones are shaded by pickups for the chosen mode. Switch to "Change in rain" to see each zone's trips per hour in rainy versus dry hours (7am to 10pm, April to July). Drag to pan, scroll or pinch to zoom, point at a zone or station for details.</p>
+    <div class="nm-controls">
+      <label>Mode
+        <select class="dash-select" id="ctl-mode" aria-label="Mode">
+          <option value="citi_bike">Citi Bike</option>
+          <option value="yellow_taxi">Yellow taxi</option>
+          <option value="green_taxi">Green taxi</option>
+        </select></label>
+      <label>Show
+        <select class="dash-select" id="ctl-metric" aria-label="Metric">
+          <option value="trips">Trips</option>
+          <option value="rain">Change in rain</option>
+        </select></label>
+      <label>Hour of day (trips only)
+        <select class="dash-select" id="ctl-hour" aria-label="Hour of day">
+          <option value="">All hours</option>
+{{HOUR_OPTIONS}}
+        </select></label>
+      <label class="nm-check"><input type="checkbox" id="ctl-stations" checked> Citi Bike stations</label>
+    </div>
+    <div class="nm-map dash-skeleton" id="map" data-draw="map" data-source="zones zone_activity zone_hour stations"></div>
+  </section>
+
+  <section class="nm-card" id="precip-section">
+    <h2 class="nm-h2">Rain and snow: change in hourly trips versus a dry hour</h2>
+    <p class="nm-note">Poisson model estimates with 95% intervals, holding temperature, wind, hour of day, weekday or weekend, and week of year fixed.</p>
+    <div class="nm-chart dash-skeleton" id="precip-chart" data-draw="precip" data-source="effects"></div>
+    <div class="nm-legend" data-draw="legend"></div>
+  </section>
+
+  <div class="nm-two">
+    <section class="nm-card" id="temp-section">
+      <h2 class="nm-h2">Temperature: change in trips versus 60–75°F</h2>
+      <div class="nm-chart dash-skeleton" id="temp-chart" data-draw="temp" data-source="effects"></div>
+      <div class="nm-legend" data-draw="legend"></div>
+    </section>
+    <section class="nm-card" id="rider-section">
+      <h2 class="nm-h2">Citi Bike members versus casual riders</h2>
+      <div class="nm-chart dash-skeleton" id="rider-chart" data-draw="riders" data-source="effects"></div>
+      <div class="nm-legend" data-draw="rlegend"></div>
+    </section>
+  </div>
+
+  <section class="nm-card" id="daily-section">
+    <h2 class="nm-h2">Daily trips and precipitation</h2>
+    <p class="nm-note">Bars below the axis are daily precipitation at Central Park (snow days marked). Note the February 1 to 2 snowstorm and the July 8 to 9 downpours from Tropical Storm Elsa.</p>
+    <div class="nm-chart dash-skeleton" id="daily-chart" data-draw="daily" data-source="daily"></div>
+    <div class="nm-legend" data-draw="legend"></div>
+  </section>
+
+  <section class="nm-card" id="findings">
+    <h2 class="nm-h2">Key findings</h2>
+    <ul class="nm-find">
+      <li><b>Bikes are far more rain-sensitive than taxis.</b> Light rain changes Citi Bike trips by <span class="nm-num" data-draw="eff" data-source="effects" data-field="pct" data-where="series=citi_bike&amp;term=Light rain (<2.5 mm/h)">—</span> and heavy rain by <span class="nm-num" data-draw="eff" data-source="effects" data-field="pct" data-where="series=citi_bike&amp;term=Heavy rain (>7.6 mm/h)">—</span>. Yellow taxis see <span class="nm-num" data-draw="eff" data-source="effects" data-field="pct" data-where="series=yellow_taxi&amp;term=Light rain (<2.5 mm/h)">—</span> and <span class="nm-num" data-draw="eff" data-source="effects" data-field="pct" data-where="series=yellow_taxi&amp;term=Heavy rain (>7.6 mm/h)">—</span>.</li>
+      <li><b>Taxi trips do not rise in rain.</b> Completed taxi trips are capped by how many cabs are on the road, so riders who switch from bikes mostly meet a fixed fleet. The data shows the trips that happened, not unmet demand.</li>
+      <li><b>Casual riders drop out first.</b> Light rain changes casual Citi Bike trips by <span class="nm-num" data-draw="eff" data-source="effects" data-field="pct" data-where="series=citi_bike_casual&amp;term=Light rain (<2.5 mm/h)">—</span> versus <span class="nm-num" data-draw="eff" data-source="effects" data-field="pct" data-where="series=citi_bike_member&amp;term=Light rain (<2.5 mm/h)">—</span> for members, and below 32°F casual trips change by <span class="nm-num" data-draw="eff" data-source="effects" data-field="pct" data-where="series=citi_bike_casual&amp;term=<32F">—</span>.</li>
+      <li><b>Cold matters more than heat.</b> Below 32°F Citi Bike trips change by <span class="nm-num" data-draw="eff" data-source="effects" data-field="pct" data-where="series=citi_bike&amp;term=<32F">—</span> versus a mild hour, while 85°F and above changes them by only <span class="nm-num" data-draw="eff" data-source="effects" data-field="pct" data-where="series=citi_bike&amp;term=85F+">—</span>.</li>
+      <li><b>Snow hits every mode.</b> Active snowfall changes Citi Bike trips by <span class="nm-num" data-draw="eff" data-source="effects" data-field="pct" data-where="series=citi_bike&amp;term=Snowing">—</span>, yellow taxis by <span class="nm-num" data-draw="eff" data-source="effects" data-field="pct" data-where="series=yellow_taxi&amp;term=Snowing">—</span> and green taxis by <span class="nm-num" data-draw="eff" data-source="effects" data-field="pct" data-where="series=green_taxi&amp;term=Snowing">—</span>, largely the February 1 storm, when the city limited travel.</li>
+      <li><b>Leisure areas are the most weather-exposed.</b> On the map, Central Park, Battery Park City, the West Village waterfront along the Hudson River Greenway and Prospect Park lose the largest share of bike trips in rain. Commuter-heavy areas such as Midtown Center and central Brooklyn (Prospect Heights, Fort Greene, Bushwick) hold up best.</li>
+    </ul>
+  </section>
+
+  <details class="nm-details" id="methods">
+    <summary>Data, pipeline and method</summary>
+    <ul>
+      <li>Sources: NYC TLC yellow and green trip records (official files, via the DataTalksClub mirror), Citi Bike system data (s3.amazonaws.com/tripdata), NOAA Global Hourly (ISD) for Central Park station 725053-94728 (GHCN USW00094728), and TLC taxi zone polygons.</li>
+      <li>Pipeline: Python ingest, DuckDB warehouse with staging, core (fct_trips, dim_weather_hour, dim_station, dim_zone) and mart layers, plus automated data tests (one row per hour, every trip joins to weather, more than 10M rows, grid completeness).</li>
+      <li>Cleaning: trips kept if they start in the window and last 1 minute to 3 hours; taxi trips also need a distance of 0 to 100 miles, a non-negative fare and a known pickup zone. Weather observations are converted from UTC to New York time and assigned to the nearest clock hour.</li>
+      <li>Weather classes: light rain under 2.5 mm per hour, moderate 2.5 to 7.6, heavy above 7.6, snow from present-weather codes. Citi Bike stations are assigned to taxi zones by point in polygon.</li>
+      <li>Model: per mode, a Poisson regression of hourly trips on rain and snow class, temperature band, snow on the ground and wind, with hour of day by weekday or weekend and ISO week fixed effects (absorbing the 2021 reopening trend), standard errors clustered by day. Effects are percent changes, exp(b) − 1.</li>
+      <li>Limits: one weather station for the whole city; completed taxi trips reflect supply as well as demand; 2021 was a pandemic recovery year; only 17 heavy-rain hours fall in the window, so those intervals are wide.</li>
+    </ul>
+  </details>
+</div>
+
+<script>
+window.NM = {
+  modes: ['citi_bike', 'yellow_taxi', 'green_taxi'],
+  label: { citi_bike: 'Citi Bike', yellow_taxi: 'Yellow taxi', green_taxi: 'Green taxi', citi_bike_member: 'Members', citi_bike_casual: 'Casual riders' },
+  color: (i) => dash.colors[i % dash.colors.length],
+  pct: (v) => (v > 0 ? '+' : '') + (+v).toFixed(1) + '%',
+  short: d3.format('.3~s'),
+  comma: d3.format(','),
+  state: { mode: 'citi_bike', metric: 'trips', hour: '', stations: true },
+  // reads one effect row
+  eff: (rows, series, term) => rows.find((r) => r.series === series && r.term === term),
+  err: (el, msg) => { const p = document.createElement('p'); p.className = 'nm-err'; p.textContent = msg; el.replaceChildren(p); },
+  tip: (el) => { const t = document.createElement('div'); t.className = 'nm-tip'; t.hidden = true; el.appendChild(t); return t; },
+  place: (tip, el, ev) => {
+    const r = el.getBoundingClientRect();
+    let x = ev.clientX - r.left + 12, y = ev.clientY - r.top + 12;
+    tip.hidden = false;
+    const w = tip.offsetWidth, h = tip.offsetHeight;
+    if (x + w > r.width) x = Math.max(0, ev.clientX - r.left - w - 12);
+    if (y + h > r.height) y = Math.max(0, ev.clientY - r.top - h - 12);
+    tip.style.left = x + 'px'; tip.style.top = y + 'px';
+  },
+  line: (tip, parts) => {
+    tip.replaceChildren();
+    parts.forEach(([txt, cls]) => { const d = document.createElement('div'); if (cls) d.className = cls; d.textContent = txt; tip.appendChild(d); });
+  },
+};
+
+dash.loader('effects', {
+  description: 'Takes the rows array of the model output file as rows.',
+  fn: (answer) => answer.rows,
+});
+
+dash.calc('total_trips', {
+  inputs: ['trip_counts'],
+  title: 'Total clean trips',
+  description: 'Sum of clean trips across the three modes.',
+  fn: (counts) => counts.reduce((s, r) => s + +r.clean_rows, 0),
+});
+
+// controls only listen and redraw
+document.querySelectorAll('#ctl-mode').forEach((s) => s.addEventListener('change', () => { NM.state.mode = s.value; dash.draw('map'); }));
+document.querySelectorAll('#ctl-metric').forEach((s) => s.addEventListener('change', () => {
+  NM.state.metric = s.value;
+  document.querySelectorAll('#ctl-hour').forEach((h) => { h.disabled = s.value === 'rain'; });
+  dash.draw('map');
+}));
+document.querySelectorAll('#ctl-hour').forEach((s) => s.addEventListener('change', () => { NM.state.hour = s.value; dash.draw('map'); }));
+document.querySelectorAll('#ctl-stations').forEach((c) => c.addEventListener('change', () => { NM.state.stations = c.checked; dash.draw('map'); }));
+</script>
+
+<script>
+dash.draw('eff', (el) => {
+  const d = dash.data('effects');
+  if (d.status !== 'ok') { el.textContent = '—'; return; }
+  const q = new URLSearchParams(el.getAttribute('data-where'));
+  const r = NM.eff(d.data, q.get('series'), q.get('term'));
+  el.textContent = r ? NM.pct(r.pct) : '—';
+});
+
+dash.draw('total', (el) => {
+  const d = dash.data('total_trips');
+  if (d.status === 'loading') { el.textContent = '—'; return; }
+  el.classList.remove('dash-skeleton');
+  el.textContent = d.status === 'ok' ? NM.comma(d.data) : 'Failed to load';
+});
+
+dash.draw('count', (el) => {
+  const d = dash.data('trip_counts');
+  if (d.status === 'loading') { el.textContent = '—'; return; }
+  el.classList.remove('dash-skeleton');
+  if (d.status !== 'ok') { el.textContent = 'Failed to load'; return; }
+  const mode = new URLSearchParams(el.getAttribute('data-where')).get('mode');
+  const r = d.data.find((x) => x.mode === mode);
+  el.textContent = r ? NM.comma(+r.clean_rows) : '—';
+});
+
+dash.draw('legend', (el) => {
+  el.replaceChildren(...NM.modes.map((m, i) => {
+    const s = document.createElement('span');
+    const sw = document.createElement('span'); sw.className = 'nm-sw'; sw.style.background = NM.color(i);
+    s.append(sw, NM.label[m]); return s;
+  }));
+});
+dash.draw('rlegend', (el) => {
+  el.replaceChildren(...['citi_bike_member', 'citi_bike_casual'].map((m, i) => {
+    const s = document.createElement('span');
+    const sw = document.createElement('span'); sw.className = 'nm-sw'; sw.style.background = NM.color(i + 3);
+    s.append(sw, NM.label[m]); return s;
+  }));
+});
+</script>
+
+<script>
+// ---------- Map ----------
+dash.draw('map', (el) => {
+  const zs = dash.data('zones'), za = dash.data('zone_activity'), zh = dash.data('zone_hour'), st = dash.data('stations');
+  const all = [zs, za, zh, st];
+  if (all.some((x) => x.status === 'loading')) { el.replaceChildren(); return; }
+  el.classList.remove('dash-skeleton');
+  if (all.some((x) => x.status !== 'ok')) { NM.err(el, 'The map data failed to load.'); return; }
+  const S = NM.state;
+  const W = el.clientWidth, H = Math.max(420, Math.min(680, Math.round(W * 0.85)));
+  const feats = zs.data.features;
+  const fitFeats = { type: 'FeatureCollection', features: feats.filter((f) => f.properties.id !== 1) }; // leave Newark airport off-frame
+  const proj = d3.geoMercator().fitExtent([[8, 8], [W - 8, H - 8]], fitFeats);
+  const path = d3.geoPath(proj);
+
+  // value per zone
+  const act = new Map(za.data.filter((r) => r.mode === S.mode).map((r) => [+r.zone_id, r]));
+  let val = new Map();
+  if (S.metric === 'trips') {
+    if (S.hour === '') act.forEach((r, k) => val.set(k, +r.trips));
+    else zh.data.forEach((r) => { if (r.mode === S.mode && String(r.hod) === S.hour) val.set(+r.zone_id, +r.trips); });
+  } else {
+    act.forEach((r, k) => { if (r.rain_change_pct !== null && r.rain_change_pct !== '') val.set(k, +r.rain_change_pct); });
+  }
+
+  el.replaceChildren();
+  const svg = d3.select(el).append('svg').attr('width', W).attr('height', H).attr('role', 'img')
+    .attr('aria-label', `Map of New York City taxi zones shaded by ${S.metric === 'trips' ? 'trip starts' : 'change in trips during rain'} for ${NM.label[S.mode]}`)
+    .style('display', 'block').style('touch-action', 'none');
+  const g = svg.append('g');
+  const tip = NM.tip(el);
+
+  let fill, op;
+  if (S.metric === 'trips') {
+    const max = d3.max([...val.values()]) || 1;
+    const sc = d3.scaleLog().domain([Math.max(1, max / 3000), max]).range([0.06, 0.95]).clamp(true);
+    fill = () => NM.color(0);
+    op = (v) => (v > 0 ? sc(v) : 0);
+  } else {
+    const sc = d3.scaleLinear().domain([0, 80]).range([0.08, 0.95]).clamp(true);
+    fill = (v) => (v < 0 ? 'var(--color-bad)' : 'var(--color-ok)');
+    op = (v) => sc(Math.abs(v));
+  }
+
+  g.append('g').selectAll('path').data(feats).join('path')
+    .attr('d', path)
+    .style('fill', (f) => (val.has(f.properties.id) ? fill(val.get(f.properties.id)) : 'var(--cds-chart-muted)'))
+    .style('fill-opacity', (f) => (val.has(f.properties.id) ? op(val.get(f.properties.id)) : 0.12))
+    .style('stroke', 'var(--color-border-line)').style('stroke-width', 0.5)
+    .on('pointermove', function (ev, f) {
+      d3.select(this).style('stroke', 'var(--color-fg)').style('stroke-width', 1.5).raise();
+      const r = act.get(f.properties.id);
+      const lines = [[`${f.properties.zone ?? 'Zone ' + f.properties.id}`, ''], [`${f.properties.borough ?? ''}`, 'nm-muted']];
+      if (r) {
+        lines.push([`${NM.label[S.mode]}: ${NM.comma(+r.trips)} trips (Jan–Jul)`, '']);
+        if (S.metric === 'trips' && S.hour !== '') lines.push([`At ${S.hour.padStart(2, '0')}:00: ${NM.comma(val.get(f.properties.id) ?? 0)} trips`, '']);
+        lines.push([`Per hour: ${(+r.dry_rate).toFixed(1)} dry, ${(+r.wet_rate).toFixed(1)} rainy`, 'nm-muted']);
+        if (r.rain_change_pct !== null && r.rain_change_pct !== '') lines.push([`Change in rain: ${NM.pct(r.rain_change_pct)}`, '']);
+      } else lines.push([`No ${NM.label[S.mode]} trips`, 'nm-muted']);
+      NM.line(tip, lines);
+      NM.place(tip, el, ev);
+    })
+    .on('pointerleave', function () { d3.select(this).style('stroke', 'var(--color-border-line)').style('stroke-width', 0.5); tip.hidden = true; });
+
+  // stations
+  if (S.stations && S.mode === 'citi_bike') {
+    const rows = st.data;
+    const rmax = d3.max(rows, (r) => +r.trips) || 1;
+    const rs = d3.scaleSqrt().domain([0, rmax]).range([0.6, Math.max(3, W / 160)]);
+    g.append('g').selectAll('circle').data(rows).join('circle')
+      .attr('cx', (r) => proj([+r.lng, +r.lat])[0]).attr('cy', (r) => proj([+r.lng, +r.lat])[1])
+      .attr('r', (r) => rs(+r.trips))
+      .style('fill', (r) => (S.metric === 'rain' ? (+r.rain_change_pct < 0 ? 'var(--color-bad)' : 'var(--color-ok)') : NM.color(1)))
+      .style('fill-opacity', 0.75).style('stroke', 'var(--color-bg)').style('stroke-width', 0.3)
+      .on('pointermove', function (ev, r) {
+        const lines = [[r.station_name, ''], [`${NM.comma(+r.trips)} trips started (Jan–Jul)`, ''],
+          [`Members: ${Math.round(100 * r.member_share)}% of trips`, 'nm-muted'],
+          [`Per hour: ${(+r.dry_rate).toFixed(2)} dry, ${(+r.wet_rate).toFixed(2)} rainy`, 'nm-muted']];
+        if (r.rain_change_pct !== null && r.rain_change_pct !== '') lines.push([`Change in rain: ${NM.pct(r.rain_change_pct)}`, '']);
+        NM.line(tip, lines); NM.place(tip, el, ev);
+      })
+      .on('pointerleave', () => { tip.hidden = true; });
+  }
+
+  svg.call(d3.zoom().scaleExtent([1, 12]).on('zoom', (ev) => {
+    g.attr('transform', ev.transform);
+    g.selectAll('path').style('stroke-width', 0.5 / ev.transform.k);
+    g.selectAll('circle').style('stroke-width', 0.3 / ev.transform.k);
+  }));
+
+  // legend
+  const lg = document.createElement('div'); lg.className = 'nm-legend';
+  const mk = (color, o, text) => { const s = document.createElement('span'); const sw = document.createElement('span'); sw.className = 'nm-sw'; sw.style.background = color; sw.style.opacity = o; s.append(sw, text); return s; };
+  if (S.metric === 'trips') {
+    const max = d3.max([...val.values()]) || 0;
+    lg.append(mk(NM.color(0), 0.15, 'Few pickups'), mk(NM.color(0), 0.95, `Most (${NM.short(max)} in one zone)`));
+    if (S.stations && S.mode === 'citi_bike') lg.append(mk(NM.color(1), 0.8, 'Station, sized by trips'));
+  } else {
+    lg.append(mk('var(--color-bad)', 0.9, 'Fewer trips per hour in rain'), mk('var(--color-ok)', 0.9, 'More trips in rain'), mk('var(--cds-chart-muted)', 0.3, 'Too few trips to compare'));
+  }
+  el.appendChild(lg);
+});
+</script>
+
+<script>
+// ---------- Effect charts ----------
+NM.hbars = (el, rows, cats, series, colorIdx, aria) => {
+  const W = el.clientWidth;
+  const band = 22, gap = 14;
+  const H = cats.length * (series.length * band + gap) + 34;
+  const m = { l: 0, r: 16, t: 6, b: 26 };
+  el.replaceChildren();
+  const svg = d3.select(el).append('svg').attr('width', W).attr('height', H).attr('role', 'img').attr('aria-label', aria).style('display', 'block');
+  // measure widest category label
+  const tmp = svg.append('text').style('font-size', 'var(--cds-font-size-caption)');
+  m.l = 8 + d3.max(cats, (c) => { tmp.text(c.label); return tmp.node().getComputedTextLength(); });
+  tmp.remove();
+  const vals = rows.flatMap((r) => [+r.lo, +r.hi]);
+  const x = d3.scaleLinear().domain([Math.min(-10, d3.min(vals)), Math.max(10, d3.max(vals))]).nice().range([m.l, W - m.r]);
+  const y0 = d3.scaleBand().domain(cats.map((c) => c.term)).range([m.t, H - m.b]).paddingInner(gap / (series.length * band + gap));
+  const y1 = d3.scaleBand().domain(series).range([0, y0.bandwidth()]).padding(0.15);
+  svg.append('g').attr('class', 'nm-grid').attr('transform', `translate(0,${H - m.b})`)
+    .call(d3.axisBottom(x).ticks(Math.max(3, Math.floor((W - m.l) / 70))).tickFormat((v) => v + '%').tickSize(-(H - m.b - m.t)))
+    .call((a) => a.select('.domain').remove());
+  svg.append('line').attr('x1', x(0)).attr('x2', x(0)).attr('y1', m.t).attr('y2', H - m.b).style('stroke', 'var(--cds-chart-reference)');
+  svg.append('g').selectAll('text').data(cats).join('text')
+    .attr('x', m.l - 8).attr('y', (c) => y0(c.term) + y0.bandwidth() / 2).attr('dy', '0.35em').attr('text-anchor', 'end').text((c) => c.label);
+  const tip = NM.tip(el);
+  const gr = svg.append('g').selectAll('g').data(rows).join('g').attr('transform', (r) => `translate(0,${y0(r.term) + y1(r.series)})`);
+  gr.append('rect').attr('x', (r) => x(Math.min(0, +r.pct))).attr('width', (r) => Math.abs(x(+r.pct) - x(0))).attr('height', y1.bandwidth())
+    .attr('rx', 2).style('fill', (r) => NM.color(colorIdx + series.indexOf(r.series)));
+  gr.append('line').attr('x1', (r) => x(+r.lo)).attr('x2', (r) => x(+r.hi)).attr('y1', y1.bandwidth() / 2).attr('y2', y1.bandwidth() / 2)
+    .style('stroke', 'var(--color-fg)').style('stroke-width', 1).style('opacity', 0.55);
+  gr.append('rect').attr('x', m.l).attr('width', W - m.l - m.r).attr('height', y1.bandwidth()).style('fill', 'transparent')
+    .on('pointermove', (ev, r) => {
+      NM.line(tip, [[`${NM.label[r.series]}, ${r.term}`, ''], [`${NM.pct(r.pct)} trips per hour`, ''], [`95% interval ${NM.pct(r.lo)} to ${NM.pct(r.hi)}`, 'nm-muted']]);
+      NM.place(tip, el, ev);
+    })
+    .on('pointerleave', () => { tip.hidden = true; });
+};
+
+dash.draw('precip', (el) => {
+  const d = dash.data('effects');
+  if (d.status === 'loading') { el.replaceChildren(); return; }
+  el.classList.remove('dash-skeleton');
+  if (d.status !== 'ok') { NM.err(el, 'The model results failed to load.'); return; }
+  const cats = [
+    { term: 'Light rain (<2.5 mm/h)', label: 'Light rain' },
+    { term: 'Moderate rain (2.5-7.6 mm/h)', label: 'Moderate rain' },
+    { term: 'Heavy rain (>7.6 mm/h)', label: 'Heavy rain' },
+    { term: 'Snowing', label: 'Snowing' },
+    { term: 'Snow on the ground', label: 'Snow on ground' },
+  ];
+  const rows = d.data.filter((r) => NM.modes.includes(r.series) && cats.some((c) => c.term === r.term));
+  NM.hbars(el, rows, cats, NM.modes, 0, 'Bar chart of percent change in hourly trips by precipitation type for Citi Bike, yellow taxi and green taxi');
+});
+
+dash.draw('riders', (el) => {
+  const d = dash.data('effects');
+  if (d.status === 'loading') { el.replaceChildren(); return; }
+  el.classList.remove('dash-skeleton');
+  if (d.status !== 'ok') { NM.err(el, 'The model results failed to load.'); return; }
+  const cats = [
+    { term: 'Light rain (<2.5 mm/h)', label: 'Light rain' },
+    { term: 'Heavy rain (>7.6 mm/h)', label: 'Heavy rain' },
+    { term: 'Snowing', label: 'Snowing' },
+    { term: '<32F', label: 'Below 32°F' },
+    { term: '45-60F', label: '45–60°F' },
+  ];
+  const ser = ['citi_bike_member', 'citi_bike_casual'];
+  const rows = d.data.filter((r) => ser.includes(r.series) && cats.some((c) => c.term === r.term));
+  NM.hbars(el, rows, cats, ser, 3, 'Bar chart comparing weather effects for Citi Bike members and casual riders');
+});
+
+dash.draw('temp', (el) => {
+  const d = dash.data('effects');
+  if (d.status === 'loading') { el.replaceChildren(); return; }
+  el.classList.remove('dash-skeleton');
+  if (d.status !== 'ok') { NM.err(el, 'The model results failed to load.'); return; }
+  const bins = ['<32F', '32-45F', '45-60F', '60-75F', '75-85F', '85F+'];
+  const lab = { '<32F': '<32°', '32-45F': '32–45°', '45-60F': '45–60°', '60-75F': '60–75°', '75-85F': '75–85°', '85F+': '85°+' };
+  const series = NM.modes.map((s) => ({ s, pts: bins.map((b) => {
+    if (b === '60-75F') return { b, pct: 0, lo: 0, hi: 0, ref: true };
+    const r = NM.eff(d.data, s, b); return r ? { b, pct: +r.pct, lo: +r.lo, hi: +r.hi } : null;
+  }).filter(Boolean) }));
+  const W = el.clientWidth, H = 260, m = { l: 44, r: 12, t: 10, b: 28 };
+  el.replaceChildren();
+  const svg = d3.select(el).append('svg').attr('width', W).attr('height', H).attr('role', 'img')
+    .attr('aria-label', 'Line chart of percent change in trips by temperature band for each mode, relative to 60 to 75 degrees').style('display', 'block');
+  const x = d3.scalePoint().domain(bins).range([m.l, W - m.r]).padding(0.3);
+  const y = d3.scaleLinear().domain([d3.min(series.flatMap((s) => s.pts.map((p) => p.lo))), 10]).nice().range([H - m.b, m.t]);
+  svg.append('g').attr('class', 'nm-grid').attr('transform', `translate(${m.l},0)`).call(d3.axisLeft(y).ticks(5).tickFormat((v) => v + '%').tickSize(-(W - m.l - m.r))).call((a) => a.select('.domain').remove());
+  svg.append('g').attr('transform', `translate(0,${H - m.b})`).call(d3.axisBottom(x).tickFormat((b) => lab[b]).tickSizeOuter(0));
+  svg.append('line').attr('x1', m.l).attr('x2', W - m.r).attr('y1', y(0)).attr('y2', y(0)).style('stroke', 'var(--cds-chart-reference)');
+  const tip = NM.tip(el);
+  series.forEach(({ s, pts }, i) => {
+    svg.append('path').datum(pts).attr('d', d3.line().x((p) => x(p.b)).y((p) => y(p.pct)))
+      .style('fill', 'none').style('stroke', NM.color(i)).style('stroke-width', 2);
+    svg.append('g').selectAll('circle').data(pts).join('circle').attr('cx', (p) => x(p.b)).attr('cy', (p) => y(p.pct)).attr('r', 3.5)
+      .style('fill', NM.color(i))
+      .on('pointermove', (ev, p) => {
+        NM.line(tip, p.ref ? [[`${NM.label[s]}, ${lab[p.b]}F`, ''], ['Reference band', 'nm-muted']]
+          : [[`${NM.label[s]}, ${lab[p.b]}F`, ''], [`${NM.pct(p.pct)} trips per hour`, ''], [`95% interval ${NM.pct(p.lo)} to ${NM.pct(p.hi)}`, 'nm-muted']]);
+        NM.place(tip, el, ev);
+      })
+      .on('pointerleave', () => { tip.hidden = true; });
+  });
+});
+</script>
+
+<script>
+// ---------- Daily series ----------
+dash.draw('daily', (el) => {
+  const d = dash.data('daily');
+  if (d.status === 'loading') { el.replaceChildren(); return; }
+  el.classList.remove('dash-skeleton');
+  if (d.status !== 'ok') { NM.err(el, 'The daily data failed to load.'); return; }
+  const parse = d3.utcParse('%Y-%m-%d'), fmt = d3.utcFormat('%a %b %-d');
+  const rows = d.data.map((r) => ({ date: parse(r.date), citi_bike: +r.citi_bike, yellow_taxi: +r.yellow_taxi, green_taxi: +r.green_taxi,
+    precip: +r.precip_mm, snow: r.snow === 'True' || r.snow === true, temp: +r.temp_f, depth: +r.snow_depth_cm }));
+  const W = el.clientWidth, H = 320, m = { l: 48, r: 12, t: 10, b: 24 };
+  const pH = 60, mainB = H - m.b - pH - 8;
+  el.replaceChildren();
+  const svg = d3.select(el).append('svg').attr('width', W).attr('height', H).attr('role', 'img')
+    .attr('aria-label', 'Daily trips by mode from January to July 2021, with daily precipitation bars').style('display', 'block');
+  const x = d3.scaleUtc().domain(d3.extent(rows, (r) => r.date)).range([m.l, W - m.r]);
+  const y = d3.scaleLinear().domain([0, d3.max(rows, (r) => Math.max(r.citi_bike, r.yellow_taxi))]).nice().range([mainB, m.t]);
+  const yp = d3.scaleLinear().domain([0, d3.max(rows, (r) => r.precip) || 1]).range([0, pH]);
+  svg.append('g').attr('class', 'nm-grid').attr('transform', `translate(${m.l},0)`).call(d3.axisLeft(y).ticks(5).tickFormat(NM.short).tickSize(-(W - m.l - m.r))).call((a) => a.select('.domain').remove());
+  svg.append('g').attr('transform', `translate(0,${mainB})`).call(d3.axisBottom(x).ticks(Math.max(3, Math.floor(W / 110))).tickFormat(d3.utcFormat('%b')).tickSizeOuter(0));
+  const bw = Math.max(1, (W - m.l - m.r) / rows.length - 0.5);
+  svg.append('g').selectAll('rect').data(rows).join('rect')
+    .attr('x', (r) => x(r.date) - bw / 2).attr('width', bw).attr('y', mainB + 24).attr('height', (r) => yp(r.precip))
+    .style('fill', (r) => (r.snow ? 'var(--color-warn)' : 'var(--cds-chart-muted)'));
+  svg.append('text').attr('x', m.l - 6).attr('y', mainB + 34).attr('text-anchor', 'end').text('mm');
+  NM.modes.forEach((k, i) => {
+    svg.append('path').datum(rows).attr('d', d3.line().x((r) => x(r.date)).y((r) => y(r[k])))
+      .style('fill', 'none').style('stroke', NM.color(i)).style('stroke-width', 1.4);
+  });
+  const tip = NM.tip(el);
+  const rule = svg.append('line').attr('y1', m.t).attr('y2', H - m.b).style('stroke', 'var(--cds-chart-reference)').style('opacity', 0);
+  svg.append('rect').attr('x', m.l).attr('y', m.t).attr('width', W - m.l - m.r).attr('height', H - m.t - m.b).style('fill', 'transparent')
+    .on('pointermove', (ev) => {
+      const [px] = d3.pointer(ev);
+      const dt = x.invert(px);
+      const r = rows[Math.max(0, Math.min(rows.length - 1, d3.bisector((q) => q.date).center(rows, dt)))];
+      rule.attr('x1', x(r.date)).attr('x2', x(r.date)).style('opacity', 1);
+      NM.line(tip, [[fmt(r.date), ''], [`Citi Bike ${NM.comma(r.citi_bike)}`, ''], [`Yellow taxi ${NM.comma(r.yellow_taxi)}`, ''], [`Green taxi ${NM.comma(r.green_taxi)}`, ''],
+        [`${r.temp.toFixed(0)}°F avg, ${r.precip.toFixed(1)} mm${r.snow ? ', snow' : ''}${r.depth ? `, ${r.depth} cm on ground` : ''}`, 'nm-muted']]);
+      NM.place(tip, el, ev);
+    })
+    .on('pointerleave', () => { tip.hidden = true; rule.style('opacity', 0); });
+});
+</script>

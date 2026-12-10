@@ -1,0 +1,918 @@
+<meta name="dash-one-writer">
+<meta name="dash-form" content="freeform">
+<style>
+.nm { display: flex; flex-direction: column; gap: var(--cds-gap-xl); }
+.nm-title { font-family: var(--font-anthropic-serif); font-weight: 400; font-size: var(--cds-font-size-title); margin: 0; }
+.nm-lede { font-size: var(--cds-font-size-body); margin: var(--cds-gap-sm) 0 0; max-width: 72ch; line-height: 1.5; }
+.nm-sub { color: var(--color-fg-muted); font-size: var(--cds-font-size-caption); margin: var(--cds-gap-xs) 0 0; }
+.nm-tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: var(--cds-gap-md); }
+.nm-card { background: var(--color-panel); border: 1px solid var(--color-border-line); border-radius: var(--cds-radius); padding: var(--cds-pad-lg); min-width: 0; }
+.nm-tile-label { color: var(--color-fg-muted); font-size: var(--cds-font-size-caption); }
+.nm-tile-value { font-family: var(--font-anthropic-serif); font-weight: 400; font-size: var(--cds-font-size-title); font-variant-numeric: tabular-nums; margin-top: var(--cds-gap-xs); }
+.nm-tile-note { color: var(--color-fg-muted); font-size: var(--cds-font-size-caption); margin-top: 2px; }
+.nm-h2 { font-size: var(--cds-font-size-heading); font-weight: var(--cds-font-weight-medium); margin: 0 0 var(--cds-gap-xs); }
+.nm-controls { display: flex; flex-wrap: wrap; gap: var(--cds-gap-md); align-items: end; margin: var(--cds-gap-md) 0; }
+.nm-controls label, .nm-mctl label { display: flex; flex-direction: column; gap: var(--cds-gap-xs); font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); }
+.nm-layers { display: flex; flex-wrap: wrap; gap: var(--cds-gap-md); font-size: var(--cds-font-size-caption); }
+.nm-layers label { display: flex; align-items: center; gap: 4px; color: var(--color-fg); }
+.nm-mctl { display: flex; flex-wrap: wrap; gap: var(--cds-gap-md); align-items: end; flex: 1 1 320px; }
+.nm-mctl input[type=range] { flex: 1 1 160px; min-width: 120px; }
+.nm-btn { font: inherit; font-size: var(--cds-font-size-caption); padding: 6px 12px; border-radius: var(--cds-radius); border: 1px solid var(--color-border-line); background: var(--color-bg); color: var(--color-fg); cursor: pointer; }
+.nm-maprow { display: grid; grid-template-columns: minmax(0, 3fr) minmax(220px, 1fr); gap: var(--cds-gap-lg); }
+@media (max-width: 760px) { .nm-maprow { grid-template-columns: 1fr; } }
+.nm-map { position: relative; width: 100%; min-height: 440px; }
+.nm-map canvas { display: block; touch-action: none; cursor: grab; border-radius: var(--cds-radius); }
+.nm-chart { position: relative; width: 100%; min-height: 260px; }
+.nm-tip { position: absolute; pointer-events: none; background: var(--cds-surface-popover); border: 1px solid var(--cds-border); box-shadow: var(--cds-shadow-popover); border-radius: var(--cds-radius); padding: var(--cds-pad-sm) var(--cds-pad-md); font-size: var(--cds-font-size-caption); line-height: 1.45; max-width: 260px; z-index: 5; }
+.nm-tip .nm-muted { color: var(--cds-text-secondary); }
+.nm-legend { display: flex; flex-wrap: wrap; gap: var(--cds-gap-md); font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); margin-top: var(--cds-gap-sm); }
+.nm-sw { display: inline-block; width: 10px; height: 10px; border-radius: 2px; margin-right: 4px; vertical-align: -1px; }
+.nm-chart svg text { fill: var(--cds-text-secondary); font-size: var(--cds-font-size-caption); }
+.nm-chart .domain, .nm-chart .tick line { stroke: var(--cds-chart-axis); }
+.nm-grid line { stroke: var(--cds-chart-grid); }
+.nm-two { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: var(--cds-gap-lg); }
+.nm-note { color: var(--color-fg-muted); font-size: var(--cds-font-size-caption); margin: var(--cds-gap-sm) 0 0; line-height: 1.5; }
+.nm-routes { list-style: none; margin: 0; padding: 0; font-size: var(--cds-font-size-caption); }
+.nm-routes li { display: grid; grid-template-columns: 1.6em 1fr auto; gap: 6px; padding: 5px 4px; border-bottom: 1px solid var(--color-border-line); cursor: default; border-radius: 4px; }
+.nm-routes li:hover, .nm-routes li.nm-hi { background: var(--color-bg); }
+.nm-routes .nm-rank { color: var(--color-fg-muted); font-variant-numeric: tabular-nums; }
+.nm-routes .nm-n { font-variant-numeric: tabular-nums; font-weight: var(--cds-font-weight-medium); }
+.nm-find { margin: 0; padding-left: 1.2em; line-height: 1.6; }
+.nm-find li { margin-bottom: var(--cds-gap-xs); }
+.nm-err { color: var(--color-bad); font-size: var(--cds-font-size-caption); }
+details.nm-details summary { cursor: pointer; font-weight: var(--cds-font-weight-medium); }
+details.nm-details li { color: var(--color-fg-muted); font-size: var(--cds-font-size-caption); line-height: 1.55; }
+.nm-num { font-variant-numeric: tabular-nums; font-weight: var(--cds-font-weight-medium); }
+.nm-map canvas.nm-ov { position: absolute; left: 0; top: 0; pointer-events: none; }
+.nm-map canvas.nm-gl { background: #03060c; box-shadow: 0 0 0 1px rgba(25,230,255,.35), 0 0 24px rgba(25,230,255,.18); }
+.nm-map .nm-mapstatus { background: rgba(3,6,12,.85); color: #19e6ff; border-color: rgba(25,230,255,.4); letter-spacing: .04em; }
+.nm-views { display: flex; gap: var(--cds-gap-xs); margin-left: auto; flex-wrap: wrap; }
+.nm-btn[aria-pressed=true] { background: var(--color-fg); color: var(--color-bg); }
+.nm-zp { margin-bottom: var(--cds-gap-md); }
+.nm-mapstatus { position: absolute; left: 8px; bottom: 8px; background: var(--cds-surface-popover, var(--color-panel)); border: 1px solid var(--color-border-line); border-radius: var(--cds-radius); padding: 3px 8px; font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); pointer-events: none; }
+.nm-mapstatus[hidden] { display: none; }
+.nm-zp:empty { display: none; }
+.nm-zp .nm-zp-name { font-weight: var(--cds-font-weight-medium); }
+.nm-zp svg { display: block; width: 100%; }
+.nm-zp svg text { fill: var(--cds-text-secondary); font-size: 11px; }
+.nm-stage { position: relative; height: clamp(600px, 64vw, 900px); border-radius: var(--cds-radius); overflow: hidden; background: #03060c; box-shadow: 0 0 0 1px rgba(25,230,255,.35), 0 0 32px rgba(25,230,255,.16); color: #d6f6ff; }
+.nm-stage .nm-map { position: absolute; inset: 0; min-height: 0; }
+.nm-stage .nm-map canvas.nm-gl { box-shadow: none; border-radius: 0; }
+.nm-stage .nm-mapstatus { left: auto; right: 14px; top: 14px; bottom: auto; }
+.nm-side { position: absolute; top: 14px; left: 14px; bottom: 14px; width: 330px; overflow-y: auto; overscroll-behavior: contain; z-index: 6; padding: 14px 16px 16px; background: rgba(4,10,20,.72); backdrop-filter: blur(12px) saturate(1.3); -webkit-backdrop-filter: blur(12px) saturate(1.3); border: 1px solid rgba(25,230,255,.38); border-radius: 12px; box-shadow: 0 0 24px rgba(25,230,255,.14), inset 0 0 18px rgba(25,230,255,.05); transition: transform .28s ease, opacity .28s ease; scrollbar-width: thin; scrollbar-color: rgba(25,230,255,.4) transparent; }
+.nm-stage.nm-closed .nm-side { transform: translateX(calc(-100% - 20px)); opacity: 0; pointer-events: none; }
+.nm-sidetoggle { position: absolute; top: 14px; left: 358px; z-index: 7; width: 34px; height: 34px; border-radius: 8px; border: 1px solid rgba(25,230,255,.45); background: rgba(4,10,20,.78); color: #19e6ff; font-size: 16px; cursor: pointer; transition: left .28s ease; box-shadow: 0 0 12px rgba(25,230,255,.18); }
+.nm-stage.nm-closed .nm-sidetoggle { left: 14px; }
+.nm-side-head { padding-bottom: 10px; border-bottom: 1px solid rgba(25,230,255,.22); }
+.nm-side .nm-title { font-family: inherit; font-size: 17px; font-weight: 600; letter-spacing: .14em; text-transform: uppercase; color: #19e6ff; text-shadow: 0 0 10px rgba(25,230,255,.55); }
+.nm-side .nm-sub, .nm-side .nm-note { color: rgba(190,235,255,.62); }
+.nm-sec { padding: 12px 0 10px; border-bottom: 1px solid rgba(25,230,255,.14); }
+.nm-sec:last-child { border-bottom: 0; }
+.nm-sec-h { font-size: 11px; letter-spacing: .16em; text-transform: uppercase; color: #19e6ff; margin-bottom: 8px; font-weight: 600; }
+.nm-side .nm-controls { margin: 0; flex-direction: column; align-items: stretch; gap: 10px; }
+.nm-side .nm-mctl { flex: 1 1 auto; }
+.nm-side .nm-controls label, .nm-side .nm-mctl label, .nm-side .nm-inline { color: rgba(190,235,255,.7); }
+.nm-side .nm-inline { display: flex; align-items: center; gap: 8px; font-size: var(--cds-font-size-caption); margin-top: 10px; }
+.nm-side .nm-layers { gap: 6px 14px; }
+.nm-side .nm-layers label { color: #d6f6ff; }
+.nm-side .nm-pulsemodes { display: grid; grid-template-columns: 1fr 1fr; }
+.nm-side select, .nm-side .dash-select { background: rgba(3,6,12,.85); color: #d6f6ff; border: 1px solid rgba(25,230,255,.35); border-radius: 6px; }
+.nm-side input[type=checkbox], .nm-side input[type=range] { accent-color: #19e6ff; }
+.nm-side .nm-btn { background: rgba(3,6,12,.7); color: #d6f6ff; border-color: rgba(25,230,255,.32); }
+.nm-side .nm-btn:hover { border-color: #19e6ff; box-shadow: 0 0 8px rgba(25,230,255,.35); }
+.nm-side .nm-btn[aria-pressed=true], .nm-side .nm-btn[aria-checked=true] { background: #19e6ff; color: #03060c; border-color: #19e6ff; box-shadow: 0 0 12px rgba(25,230,255,.55); }
+.nm-side .nm-views { margin: 0; }
+.nm-boros { display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px; }
+.nm-boros .nm-btn { padding: 6px 4px; }
+.nm-bstats { margin-top: 10px; font-size: var(--cds-font-size-caption); }
+.nm-bstats .nm-bs-total { font-size: 22px; font-variant-numeric: tabular-nums; color: #fff; text-shadow: 0 0 10px rgba(25,230,255,.5); }
+.nm-bstats .nm-bs-cap { color: rgba(190,235,255,.62); margin-bottom: 6px; }
+.nm-bstats .nm-bs-row { display: grid; grid-template-columns: 1fr auto 3.6em; gap: 6px; align-items: center; padding: 2px 0; }
+.nm-bstats .nm-bs-bar { grid-column: 1 / -1; height: 3px; border-radius: 2px; background: rgba(25,230,255,.12); overflow: hidden; }
+.nm-bstats .nm-bs-bar i { display: block; height: 100%; }
+.nm-bstats .nm-bs-n, .nm-bstats .nm-bs-s { font-variant-numeric: tabular-nums; text-align: right; }
+.nm-bstats .nm-bs-s { color: rgba(190,235,255,.62); }
+.nm-side .nm-routes li { border-bottom-color: rgba(25,230,255,.14); }
+.nm-side .nm-routes li:hover, .nm-side .nm-routes li.nm-hi { background: rgba(25,230,255,.1); }
+.nm-side .nm-routes .nm-rank { color: rgba(190,235,255,.55); }
+.nm-side .nm-zp svg text { fill: rgba(190,235,255,.6); }
+.nm-ovlegend { position: absolute; right: 14px; bottom: 14px; z-index: 5; max-width: min(420px, calc(100% - 400px)); margin: 0; padding: 8px 12px; background: rgba(4,10,20,.7); backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px); border: 1px solid rgba(25,230,255,.3); border-radius: 10px; color: rgba(214,246,255,.85); gap: 4px 12px; }
+.nm-ovlegend:empty { display: none; }
+@media (max-width: 760px) {
+  .nm-stage { height: 92vh; min-height: 560px; }
+  .nm-side { width: auto; right: 14px; top: auto; max-height: 56%; }
+  .nm-sidetoggle, .nm-stage.nm-closed .nm-sidetoggle { left: auto; right: 14px; }
+  .nm-ovlegend { display: none; }
+}
+.nm-input { width: 100%; box-sizing: border-box; font: inherit; font-size: var(--cds-font-size-caption); padding: 7px 10px; border-radius: 6px; border: 1px solid rgba(25,230,255,.35); background: rgba(3,6,12,.85); color: #d6f6ff; }
+.nm-input:focus { outline: none; border-color: #19e6ff; box-shadow: 0 0 10px rgba(25,230,255,.35); }
+.nm-results, .nm-viewlist { list-style: none; margin: 6px 0 0; padding: 0; font-size: var(--cds-font-size-caption); }
+.nm-results:empty { display: none; }
+.nm-results li, .nm-viewlist li { display: flex; align-items: center; gap: 4px; }
+.nm-hit { flex: 1; text-align: left; font: inherit; color: #d6f6ff; background: none; border: 0; border-radius: 4px; padding: 5px 6px; cursor: pointer; }
+.nm-hit:hover, .nm-hit:focus-visible { background: rgba(25,230,255,.12); outline: none; }
+.nm-side .nm-muted { color: rgba(190,235,255,.55); }
+.nm-del { font: inherit; background: none; border: 0; color: rgba(190,235,255,.5); cursor: pointer; padding: 2px 6px; border-radius: 4px; }
+.nm-del:hover { color: #ff3b5c; }
+.nm-hourrow { display: flex; align-items: center; gap: 8px; }
+.nm-hourrow input[type=range] { flex: 1; min-width: 60px; }
+.nm-hourlab { min-width: 4.5em; font-size: var(--cds-font-size-caption); color: #19e6ff; font-variant-numeric: tabular-nums; }
+.nm-saverow { display: flex; gap: 6px; }
+#search-clear { margin-top: 6px; }
+</style>
+
+<div class="nm">
+  <section class="nm-stage" id="map-section" aria-label="3D street map of New York City">
+    <div class="nm-map dash-skeleton" id="map" data-draw="map3d" data-source="zones zone_month routes stations_year"></div>
+    <button class="nm-sidetoggle" type="button" id="side-toggle" aria-controls="side" aria-expanded="true" title="Show or hide the menu">&#9776;</button>
+    <aside class="nm-side" id="side" aria-label="Map menu">
+      <header class="nm-side-head">
+        <h1 class="nm-title">NYC mobility grid</h1>
+        <p class="nm-sub">Taxi, Uber, Lyft, other app rides and Citi Bike, every month 2009 to 2026, on every street and building</p>
+      </header>
+
+      <div class="nm-sec">
+        <div class="nm-sec-h">Search</div>
+        <input class="nm-input" id="search" type="search" placeholder="A street or neighbourhood" autocomplete="off" aria-label="Search for a street or neighbourhood">
+        <ul class="nm-results" data-draw="searchresults" aria-label="Search results"></ul>
+        <button class="nm-btn" type="button" id="search-clear" hidden>Clear highlight</button>
+      </div>
+
+      <div class="nm-sec">
+        <div class="nm-sec-h">Borough</div>
+        <div class="nm-boros" id="boros" role="radiogroup" aria-label="Borough">
+          <button class="nm-btn nm-boro" type="button" role="radio" data-boro="" aria-checked="true">All NYC</button>
+          <button class="nm-btn nm-boro" type="button" role="radio" data-boro="Manhattan" aria-checked="false">Manhattan</button>
+          <button class="nm-btn nm-boro" type="button" role="radio" data-boro="Brooklyn" aria-checked="false">Brooklyn</button>
+          <button class="nm-btn nm-boro" type="button" role="radio" data-boro="Queens" aria-checked="false">Queens</button>
+          <button class="nm-btn nm-boro" type="button" role="radio" data-boro="Bronx" aria-checked="false">Bronx</button>
+          <button class="nm-btn nm-boro" type="button" role="radio" data-boro="Staten Island" aria-checked="false">Staten Island</button>
+        </div>
+        <div class="nm-bstats" data-draw="borostats" data-source="zone_month zones"></div>
+      </div>
+
+      <div class="nm-sec">
+        <div class="nm-sec-h">Time and mode</div>
+        <div class="nm-controls">
+          <label>Mode
+            <select class="dash-select" id="ctl-mode" aria-label="Mode">
+              <option value="all_car">All taxi and app rides</option>
+              <option value="yellow_taxi">Yellow taxi</option>
+              <option value="green_taxi">Green taxi</option>
+              <option value="uber">Uber</option>
+              <option value="lyft">Lyft</option>
+              <option value="other_app">Other apps (Juno, Via)</option>
+              <option value="citi_bike">Citi Bike</option>
+            </select></label>
+          <div class="nm-mctl" data-draw="monthctl" data-source="zone_month"></div>
+        </div>
+      </div>
+
+      <div class="nm-sec">
+        <div class="nm-sec-h">Weather and time of day</div>
+        <div class="nm-controls">
+          <label>Weather
+            <select class="dash-select" id="ctl-weather" aria-label="Weather">
+              <option value="">Dry</option>
+              <option value="Light rain">Light rain</option>
+              <option value="Moderate rain">Moderate rain</option>
+              <option value="Heavy rain">Heavy rain</option>
+              <option value="Snowing">Snowing</option>
+            </select></label>
+          <label>Temperature
+            <select class="dash-select" id="ctl-temp" aria-label="Temperature">
+              <option value="">Mild, 60 to 75°F</option>
+              <option value="<32F">Below 32°F</option>
+              <option value="32-45F">32 to 45°F</option>
+              <option value="45-60F">45 to 60°F</option>
+              <option value="75-85F">75 to 85°F</option>
+              <option value="85F+">85°F and above</option>
+            </select></label>
+          <div class="nm-hourrow">
+            <label class="nm-inline"><input type="checkbox" id="ctl-hour-on"> Hour</label>
+            <input type="range" id="ctl-hour" min="0" max="23" value="8" disabled aria-label="Hour of day">
+            <output class="nm-hourlab" data-draw="hourlabel">—</output>
+            <button class="nm-btn" type="button" id="hour-play" aria-pressed="false">Play day</button>
+          </div>
+        </div>
+        <p class="nm-note">Each mode's traffic is scaled by the weather effect measured for it, and by each zone's hour-of-day pattern that year. With the hour off, the map shows an average hour on a dry, mild day.</p>
+      </div>
+
+      <div class="nm-sec">
+        <div class="nm-sec-h">Compare years</div>
+        <label class="nm-inline">Compare with
+          <select class="dash-select" id="ctl-compare" data-draw="cmpyears" aria-label="Compare streets with year"></select></label>
+        <p class="nm-note">Streets turn green where traffic grew from the chosen year to the map's year, and red where it fell. The borough figures compare the same month.</p>
+      </div>
+
+      <div class="nm-sec">
+        <div class="nm-sec-h">Street pulse colours</div>
+        <div class="nm-layers nm-pulsemodes" id="pulse-modes" role="group" aria-label="Modes shown in the street pulse">
+          <label><input type="checkbox" data-mode="yellow_taxi" checked><span class="nm-sw" style="background:#ffd400"></span> Yellow taxi</label>
+          <label><input type="checkbox" data-mode="green_taxi" checked><span class="nm-sw" style="background:#2dff7a"></span> Green taxi</label>
+          <label><input type="checkbox" data-mode="uber" checked><span class="nm-sw" style="background:#19e6ff"></span> Uber</label>
+          <label><input type="checkbox" data-mode="lyft" checked><span class="nm-sw" style="background:#ff2bd6"></span> Lyft</label>
+          <label><input type="checkbox" data-mode="other_app" checked><span class="nm-sw" style="background:#a070ff"></span> Other apps</label>
+          <label><input type="checkbox" data-mode="citi_bike" checked><span class="nm-sw" style="background:#3d6bff"></span> Citi Bike</label>
+        </div>
+      </div>
+
+      <div class="nm-sec">
+        <div class="nm-sec-h">Layers</div>
+        <div class="nm-layers" id="layers">
+          <label><input type="checkbox" id="lyr-volume" checked> Street traffic colours</label>
+          <label><input type="checkbox" id="lyr-pulse" checked> Heartbeat pulse</label>
+          <label><input type="checkbox" id="lyr-buildings" checked> Buildings in 3D</label>
+          <label><input type="checkbox" id="lyr-routes" checked> Busiest routes</label>
+          <label><input type="checkbox" id="lyr-stations" checked> Citi Bike stations</label>
+        </div>
+        <label class="nm-inline">Routes drawn as
+          <select class="dash-select" id="ctl-rstyle" aria-label="Routes drawn as">
+            <option value="streets">Street paths</option>
+            <option value="arcs">3D arcs</option>
+          </select></label>
+      </div>
+
+      <div class="nm-sec">
+        <div class="nm-sec-h">View</div>
+        <div class="nm-views">
+          <button class="nm-btn" type="button" id="cam-2d">Top-down</button>
+          <button class="nm-btn" type="button" id="cam-3d">Tilted 3D</button>
+          <button class="nm-btn" type="button" id="cam-street">Street level</button>
+          <button class="nm-btn" type="button" id="cam-drag" aria-pressed="true" title="What a plain mouse drag does">Drag: rotate</button>
+          <button class="nm-btn" type="button" id="cam-spin" aria-pressed="false">Spin</button>
+          <button class="nm-btn" type="button" id="cam-home">Reset view</button>
+        </div>
+        <p class="nm-note">Drag to rotate and tilt. Right-drag or Shift-drag to move. Scroll or pinch to zoom down to street level. Point at a street or zone for its numbers, and click a zone for its history.</p>
+      </div>
+
+      <div class="nm-sec">
+        <div class="nm-sec-h">Saved views</div>
+        <div class="nm-saverow">
+          <input class="nm-input" id="view-name" type="text" maxlength="60" placeholder="Name this view" aria-label="Name for this view">
+          <button class="nm-btn" type="button" id="view-save">Save</button>
+        </div>
+        <p class="nm-note" id="view-msg-shared" hidden>Saved. Everyone who opens this page sees it in this list.</p>
+        <p class="nm-note" id="view-msg-mine" hidden>Saved for you only, because only editors can save views for everyone.</p>
+        <p class="nm-note" id="view-msg-fail" hidden>That view wasn't saved.</p>
+        <ul class="nm-viewlist" data-draw="viewlist" data-source="views myviews"></ul>
+        <p class="nm-note">A view keeps the camera, borough, mode, month, colours, weather, hour and comparison.</p>
+      </div>
+
+      <div class="nm-sec" id="route-panel">
+        <div class="nm-zp" data-draw="zonepanel" data-source="zone_month zones routes"></div>
+        <div class="nm-sec-h" data-draw="routetitle">Busiest routes</div>
+        <ol class="nm-routes" data-draw="routelist" data-source="routes zones"></ol>
+        <p class="nm-note">Point at a route to light it up on the map.</p>
+      </div>
+    </aside>
+    <div class="nm-legend nm-ovlegend" data-draw="maplegend"></div>
+  </section>
+
+  <header id="top">
+    <h2 class="nm-h2">Weather and travel, 2009 to 2026</h2>
+    <p class="nm-lede">Over all years, light rain changes Citi Bike trips by
+      <span class="nm-num" data-draw="eff" data-source="effects" data-field="pct" data-where="series=citi_bike&amp;year=0&amp;term=Light rain">—</span>,
+      yellow taxi trips by
+      <span class="nm-num" data-draw="eff" data-source="effects" data-field="pct" data-where="series=yellow_taxi&amp;year=0&amp;term=Light rain">—</span>
+      and Uber trips by
+      <span class="nm-num" data-draw="eff" data-source="effects" data-field="pct" data-where="series=uber&amp;year=0&amp;term=Light rain">—</span>
+      against a dry hour with the same time, day type and week.</p>
+  </header>
+
+  <section class="nm-tiles" id="tiles">
+    <div class="nm-card" id="tile-total"><div class="nm-tile-label">All trips</div>
+      <div class="nm-tile-value dash-skeleton" data-draw="total" data-source="total_trips">—</div>
+      <div class="nm-tile-note">Jan 2009 to latest month</div></div>
+    <div class="nm-card"><div class="nm-tile-label">Yellow taxi</div>
+      <div class="nm-tile-value dash-skeleton" data-draw="count" data-source="mode_totals" data-field="trips" data-where="mode=yellow_taxi">—</div></div>
+    <div class="nm-card"><div class="nm-tile-label">Uber</div>
+      <div class="nm-tile-value dash-skeleton" data-draw="count" data-source="mode_totals" data-field="trips" data-where="mode=uber">—</div></div>
+    <div class="nm-card"><div class="nm-tile-label">Lyft</div>
+      <div class="nm-tile-value dash-skeleton" data-draw="count" data-source="mode_totals" data-field="trips" data-where="mode=lyft">—</div></div>
+    <div class="nm-card"><div class="nm-tile-label">Citi Bike</div>
+      <div class="nm-tile-value dash-skeleton" data-draw="count" data-source="mode_totals" data-field="trips" data-where="mode=citi_bike">—</div></div>
+    <div class="nm-card"><div class="nm-tile-label">Green taxi</div>
+      <div class="nm-tile-value dash-skeleton" data-draw="count" data-source="mode_totals" data-field="trips" data-where="mode=green_taxi">—</div></div>
+  </section>
+
+  <section class="nm-card" id="trend-section">
+    <h2 class="nm-h2">Monthly trips by mode</h2>
+    <p class="nm-note">Uber and Lyft data start in February 2019, when TLC began publishing high-volume for-hire trips. Green taxis start in 2014 in these files, Citi Bike in 2013.</p>
+    <div class="nm-chart dash-skeleton" id="trend-chart" data-draw="trend" data-source="monthly_trips"></div>
+    <div class="nm-legend" data-draw="legend"></div>
+  </section>
+
+  <section class="nm-card" id="precip-section">
+    <h2 class="nm-h2">Rain and snow: change in hourly trips versus a dry hour, all years</h2>
+    <p class="nm-note">Poisson models fitted per mode and year, then pooled, with 95% intervals. They hold temperature, wind, snow on the ground, hour of day by weekday or weekend, and week fixed.</p>
+    <div class="nm-chart dash-skeleton" id="precip-chart" data-draw="precip" data-source="effects"></div>
+    <div class="nm-legend" data-draw="legend"></div>
+  </section>
+
+  <div class="nm-two">
+    <section class="nm-card" id="year-section">
+      <h2 class="nm-h2">How weather sensitivity changed, year by year</h2>
+      <div class="nm-controls">
+        <label>Condition
+          <select class="dash-select" id="ctl-term" aria-label="Weather condition">
+            <option value="Light rain">Light rain</option>
+            <option value="Moderate rain">Moderate rain</option>
+            <option value="Heavy rain">Heavy rain</option>
+            <option value="Snowing">Snowing</option>
+            <option value="<32F">Below 32°F</option>
+            <option value="85F+">85°F and above</option>
+          </select></label>
+      </div>
+      <div class="nm-chart dash-skeleton" id="year-chart" data-draw="byyear" data-source="effects"></div>
+      <div class="nm-legend" data-draw="legend"></div>
+    </section>
+    <section class="nm-card" id="temp-section">
+      <h2 class="nm-h2">Temperature: change in trips versus 60–75°F, all years</h2>
+      <div class="nm-chart dash-skeleton" id="temp-chart" data-draw="temp" data-source="effects"></div>
+      <div class="nm-legend" data-draw="legend"></div>
+    </section>
+  </div>
+
+  <section class="nm-card" id="findings">
+    <h2 class="nm-h2">Key findings</h2>
+    <ul class="nm-find">
+      <li><b>Bikes carry the weather risk.</b> Light rain changes Citi Bike trips by <span class="nm-num" data-draw="eff" data-source="effects" data-field="pct" data-where="series=citi_bike&amp;year=0&amp;term=Light rain">—</span> and heavy rain by <span class="nm-num" data-draw="eff" data-source="effects" data-field="pct" data-where="series=citi_bike&amp;year=0&amp;term=Heavy rain">—</span>. Below 32°F bike trips change by <span class="nm-num" data-draw="eff" data-source="effects" data-field="pct" data-where="series=citi_bike&amp;year=0&amp;term=<32F">—</span>.</li>
+      <li><b>App rides grow in the rain, taxis barely move.</b> Heavy rain changes Uber trips by <span class="nm-num" data-draw="eff" data-source="effects" data-field="pct" data-where="series=uber&amp;year=0&amp;term=Heavy rain">—</span> and Lyft trips by <span class="nm-num" data-draw="eff" data-source="effects" data-field="pct" data-where="series=lyft&amp;year=0&amp;term=Heavy rain">—</span>, but yellow taxi trips by only <span class="nm-num" data-draw="eff" data-source="effects" data-field="pct" data-where="series=yellow_taxi&amp;year=0&amp;term=Heavy rain">—</span>. Surge pricing pulls more drivers onto the road, while the taxi fleet is capped by medallions, so completed taxi trips cannot rise much.</li>
+      <li><b>Snow hits bikes and taxis harder than apps.</b> Snowfall changes Citi Bike trips by <span class="nm-num" data-draw="eff" data-source="effects" data-field="pct" data-where="series=citi_bike&amp;year=0&amp;term=Snowing">—</span>, yellow taxis by <span class="nm-num" data-draw="eff" data-source="effects" data-field="pct" data-where="series=yellow_taxi&amp;year=0&amp;term=Snowing">—</span> and Uber by <span class="nm-num" data-draw="eff" data-source="effects" data-field="pct" data-where="series=uber&amp;year=0&amp;term=Snowing">—</span>.</li>
+      <li><b>The market moved from yellow cabs to apps.</b> The monthly chart shows yellow taxi trips falling steadily from 2012, collapsing in spring 2020 and never recovering, while Uber alone now carries more trips each year than yellow cabs did in their best year.</li>
+      <li><b>Routes stay short and local.</b> On the map, the busiest car routes are hops between the Upper East Side's two zones and runs between LaGuardia and Midtown. The busiest bike routes are short trips in Williamsburg, Long Island City, Roosevelt Island and Chelsea.</li>
+    </ul>
+  </section>
+
+  <details class="nm-details" id="methods">
+    <summary>Data, pipeline and method</summary>
+    <ul>
+      <li>Sources: NYC TLC trip record files for yellow taxi (2009 onward), green taxi (2014 onward) and high-volume for-hire vehicles (Uber, Lyft, Juno, Via; February 2019 onward); Citi Bike system data (2013 onward); NOAA GHCNh hourly observations and GHCN-Daily snow depth for Central Park (USW00094728); TLC taxi zones; Overture Maps road segments.</li>
+      <li>Pipeline: each monthly file is downloaded, cleaned and aggregated in DuckDB (hourly counts, zone by hour, zone-to-zone flows, Citi Bike station flows) and then discarded, so about 3 billion trips fit on one machine. Marts and automated tests run on the aggregates.</li>
+      <li>Cleaning: trips kept if they start inside their file's month and last 1 minute to 3 hours; taxi and app trips also need a distance of 0 to 100 miles and a known pickup zone. 2009 and 2010 yellow trips and all Citi Bike trips have coordinates, which are mapped to taxi zones on a 0.001° grid.</li>
+      <li>Routes: zone centres (and Citi Bike stations) are snapped to the street graph, and the busiest routes follow the shortest street path.</li>
+      <li>Traffic on every street: each year's zone-to-zone trips are spread over the whole street network. Half of each trip starts at one of 16 sample street points in its pickup zone and ends at any street point in its drop-off zone, and the other half runs the other way, each on the shortest street path. Summed over 4,134 car and 3,264 bike source points, this gives modelled yearly trips on every one of the 381,591 street segments. One-way streets, turn rules and congestion are not modelled, so these are estimates of where trips travel, not GPS traces or traffic counts.</li>
+      <li>Buildings: 1,091,749 footprints and heights from Overture Maps (OpenStreetMap, Microsoft and other sources), simplified to about half a metre. Buildings without a known height use 3.2 m per floor, or 8 m.</li>
+      <li>Model: per mode and calendar year, a Poisson regression of hourly trips on rain and snow class, temperature band, snow on the ground and wind, with hour of day by weekday or weekend and ISO week fixed effects, standard errors clustered by day. Yearly log effects are pooled by inverse-variance weighting. Effects are percent changes, exp(b) − 1.</li>
+      <li>Limits: one weather station for the whole city; completed trips reflect supply as well as demand; pre-2019 for-hire trips (including early Uber) are not in the high-volume files and are left out.</li>
+    </ul>
+  </details>
+</div>
+
+<script>
+window.NM = {
+  modes: ['yellow_taxi', 'green_taxi', 'uber', 'lyft', 'other_app', 'citi_bike'],
+  carModes: ['yellow_taxi', 'green_taxi', 'uber', 'lyft', 'other_app'],
+  label: { yellow_taxi: 'Yellow taxi', green_taxi: 'Green taxi', uber: 'Uber', lyft: 'Lyft', other_app: 'Other apps', citi_bike: 'Citi Bike', all_car: 'All taxi and app rides' },
+  color: (m) => dash.colors[Math.max(0, NM.modes.indexOf(m)) % dash.colors.length],
+  pct: (v) => (v > 0 ? '+' : '') + (+v).toFixed(1) + '%',
+  short: d3.format('.3~s'),
+  comma: d3.format(','),
+  state: { mode: 'all_car', month: null, towers: false, routes: true, buildings: true, flow: false, routeStyle: 'streets', spin: false, drag: 'rotate', pulse: true, pulseModes: ['yellow_taxi', 'green_taxi', 'uber', 'lyft', 'other_app', 'citi_bike'], zone: null, borough: null, weather: '', temp: '', hour: null, compare: null, found: null, volume: true, stations: true, hi: null, playing: false },
+  eff: (rows, series, year, term) => rows.find((r) => r.series === series && String(r.year) === String(year) && r.term === term),
+  err: (el, msg) => { const p = document.createElement('p'); p.className = 'nm-err'; p.textContent = msg; el.replaceChildren(p); },
+  tip: (el) => { const t = document.createElement('div'); t.className = 'nm-tip'; t.hidden = true; el.appendChild(t); return t; },
+  place: (tip, el, ev) => {
+    const r = el.getBoundingClientRect();
+    let x = ev.clientX - r.left + 12, y = ev.clientY - r.top + 12;
+    tip.hidden = false;
+    if (x + tip.offsetWidth > r.width) x = Math.max(0, ev.clientX - r.left - tip.offsetWidth - 12);
+    if (y + tip.offsetHeight > r.height) y = Math.max(0, ev.clientY - r.top - tip.offsetHeight - 12);
+    tip.style.left = x + 'px'; tip.style.top = y + 'px';
+  },
+  line: (tip, parts) => { tip.replaceChildren(); parts.forEach(([t, c]) => { const d = document.createElement('div'); if (c) d.className = c; d.textContent = t; tip.appendChild(d); }); },
+  // decode "first point absolute, then deltas" polylines (1e-5 degree units)
+  decode: (flat) => { const pts = []; let x = flat[0], y = flat[1]; pts.push([x / 1e5, y / 1e5]); for (let i = 2; i < flat.length; i += 2) { x += flat[i]; y += flat[i + 1]; pts.push([x / 1e5, y / 1e5]); } return pts; },
+  months: (zm, mode) => {
+    if (!zm || !zm.modes) return [];
+    const ms = mode === 'all_car' ? [...new Set(NM.carModes.flatMap((m) => Object.keys(zm.modes[m] || {})))] : Object.keys(zm.modes[mode] || {});
+    return ms.sort();
+  },
+  zoneVals: (zm, mode, month) => {
+    const v = new Array(264).fill(0);
+    (mode === 'all_car' ? NM.carModes : [mode]).forEach((m) => { const a = zm.modes[m] && zm.modes[m][month]; if (a) a.forEach((x, i) => { v[i] += x; }); });
+    return v;
+  },
+  fmtMonth: (m) => d3.utcFormat('%B %Y')(d3.utcParse('%Y-%m')(m)),
+  redrawMap: () => { ['map3d', 'routelist', 'routetitle', 'maplegend', 'monthctl', 'zonepanel', 'borostats'].forEach((n) => dash.draw(n)); },
+};
+
+dash.loader('effects', { description: 'Takes the rows array of the model output file as rows, and its code as meta.', fn: ({ answer }) => ({ data: answer.rows, columns: ['series', 'year', 'group', 'term', 'pct', 'lo', 'hi'], truncated: false, meta: answer.meta }) });
+dash.calc('total_trips', {
+  inputs: ['mode_totals'], title: 'All trips', description: 'Sum of trips across every mode and month.',
+  fn: (totals) => totals.reduce((s, r) => s + +r.trips, 0),
+});
+
+document.querySelectorAll('#ctl-mode').forEach((s) => s.addEventListener('change', () => { NM.state.mode = s.value; NM.state.hi = null; NM.redrawMap(); }));
+document.querySelectorAll('#pulse-modes input[data-mode]').forEach((c) => c.addEventListener('change', () => {
+  NM.state.pulseModes = [...document.querySelectorAll('#pulse-modes input[data-mode]')].filter((x) => x.checked).map((x) => x.dataset.mode);
+  dash.draw('map3d'); dash.draw('maplegend');
+}));
+[['lyr-routes', 'routes'], ['lyr-buildings', 'buildings'], ['lyr-volume', 'volume'], ['lyr-pulse', 'pulse'], ['lyr-stations', 'stations']].forEach(([id, k]) =>
+  document.querySelectorAll('#' + id).forEach((c) => c.addEventListener('change', () => { NM.state[k] = c.checked; dash.draw('map3d'); dash.draw('maplegend'); })));
+document.querySelectorAll('#ctl-rstyle').forEach((s) => s.addEventListener('change', () => { NM.state.routeStyle = s.value; dash.draw('map3d'); }));
+NM.camTo = (to) => {
+  const from = Object.assign({}, NM.cam), t0 = performance.now(), dur = window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 1 : 700;
+  const step = () => { const t = Math.min(1, (performance.now() - t0) / dur), e = t * t * (3 - 2 * t);
+    Object.keys(to).forEach((k) => { NM.cam[k] = from[k] + (to[k] - from[k]) * e; }); NM.camDirty && NM.camDirty(); if (t < 1) requestAnimationFrame(step); };
+  step();
+};
+document.querySelectorAll('#cam-2d').forEach((b) => b.addEventListener('click', () => NM.camTo({ pitch: 0, bearing: 0 })));
+document.querySelectorAll('#cam-3d').forEach((b) => b.addEventListener('click', () => NM.camTo({ pitch: 0.95, bearing: -0.52 })));
+document.querySelectorAll('#cam-home').forEach((b) => b.addEventListener('click', () => (NM.flyBorough ? NM.flyBorough(NM.state.borough) : NM.camTo(NM.HOME))));
+document.querySelectorAll('#side-toggle').forEach((b) => b.addEventListener('click', () => {
+  const st = document.getElementById('map-section'), closed = st.classList.toggle('nm-closed'); b.setAttribute('aria-expanded', String(!closed));
+}));
+document.querySelectorAll('#boros .nm-boro').forEach((b) => b.addEventListener('click', () => {
+  NM.state.borough = b.dataset.boro || null; NM.state.zone = null; NM.state.hi = null;
+  document.querySelectorAll('#boros .nm-boro').forEach((x) => x.setAttribute('aria-checked', String(x === b)));
+  if (NM.flyBorough) NM.flyBorough(NM.state.borough);
+  NM.redrawMap();
+}));
+// zone id -> borough, station name -> borough, and the top routes that start or end in the chosen borough
+NM.zoneBoro = () => {
+  if (NM._zb) return NM._zb; const zd = dash.data('zones'), m = new Map(); if (zd.status !== 'ok') return m;
+  zd.data.features.forEach((f) => m.set(f.properties.id, f.properties.borough)); return (NM._zb = m);
+};
+NM.stationBoro = () => {
+  if (NM._sb) return NM._sb; const sd = dash.data('stations_year'), zd = dash.data('zones'), m = new Map();
+  if (sd.status !== 'ok' || zd.status !== 'ok') return m;
+  const fs = zd.data.features.map((f) => [f, d3.geoBounds(f)]);
+  sd.data.forEach((r) => {
+    if (m.has(r.station_name)) return; const pt = [+r.lng, +r.lat];
+    const hit = fs.find(([f, b]) => pt[0] >= b[0][0] && pt[0] <= b[1][0] && pt[1] >= b[0][1] && pt[1] <= b[1][1] && d3.geoContains(f, pt));
+    m.set(r.station_name, hit ? hit[0].properties.borough : null);
+  });
+  return (NM._sb = m);
+};
+NM.inBoro = (top, mode) => {
+  const b = NM.state.borough; if (!b) return top;
+  if (mode === 'citi_bike') { const sb = NM.stationBoro(); return top.filter((r) => sb.get(r[1]) === b || sb.get(r[2]) === b); }
+  const zb = NM.zoneBoro(); return top.filter((r) => zb.get(r[1]) === b || zb.get(r[2]) === b);
+};
+dash.draw('borostats', (el) => {
+  const S = NM.state, zm = dash.data('zone_month'), zd = dash.data('zones');
+  if (zm.status !== 'ok' || zd.status !== 'ok') { el.replaceChildren(); return; }
+  const month = S.month || NM.months(zm.data, S.mode).slice(-1)[0]; if (!month) { el.replaceChildren(); return; }
+  const zb = NM.zoneBoro(), PC = NM.PULSE_COLORS || {};
+  const rows = NM.modes.map((m) => {
+    const a = zm.data.modes[m] && zm.data.modes[m][month]; if (!a) return null;
+    let t = 0, b = 0; a.forEach((x, i) => { t += x; if (!S.borough || zb.get(i) === S.borough) b += x; });
+    return t > 0 ? { m, t, b } : null;
+  }).filter(Boolean);
+  const cmpM = S.compare ? S.compare + month.slice(4) : null;
+  rows.forEach((r) => { const a = cmpM && zm.data.modes[r.m] && zm.data.modes[r.m][cmpM]; r.c = a ? a.reduce((t, x, i) => t + (!S.borough || zb.get(i) === S.borough ? x : 0), 0) : null; });
+  const tot = rows.reduce((a, r) => a + r.b, 0), big = d3.max(rows, (r) => r.b) || 1;
+  const cap = document.createElement('div'); cap.className = 'nm-bs-cap'; cap.textContent = `${S.borough || 'All five boroughs'}: trips starting there, ${NM.fmtMonth(month)}`;
+  const t = document.createElement('div'); t.className = 'nm-bs-total'; t.textContent = NM.comma(Math.round(tot));
+  const kids = [t, cap];
+  rows.sort((a, b) => b.b - a.b).forEach((r) => {
+    const row = document.createElement('div'); row.className = 'nm-bs-row';
+    const l = document.createElement('span'); l.textContent = NM.label[r.m];
+    const n = document.createElement('span'); n.className = 'nm-bs-n'; n.textContent = NM.comma(Math.round(r.b));
+    const sh = document.createElement('span'); sh.className = 'nm-bs-s';
+    sh.textContent = cmpM ? (r.c ? NM.pct((r.b / r.c - 1) * 100) : 'new') : S.borough ? Math.round(100 * r.b / r.t) + '%' : Math.round(100 * r.b / (tot || 1)) + '%';
+    sh.title = cmpM ? `Change since ${NM.fmtMonth(cmpM)}` : S.borough ? `Share of all NYC ${NM.label[r.m]} trips` : 'Share of all trips';
+    const bar = document.createElement('div'); bar.className = 'nm-bs-bar'; const i = document.createElement('i');
+    i.style.width = (100 * r.b / big).toFixed(1) + '%'; i.style.background = PC[r.m] || '#19e6ff'; i.style.boxShadow = `0 0 6px ${PC[r.m] || '#19e6ff'}`; bar.append(i);
+    row.append(l, n, sh, bar); kids.push(row);
+  });
+  const note = document.createElement('div'); note.className = 'nm-bs-cap'; note.style.marginTop = '6px';
+  note.textContent = cmpM ? `Percent = change since ${NM.fmtMonth(cmpM)}.` : S.borough ? 'Percent = this borough\'s share of each mode\'s NYC trips.' : 'Percent = share of all trips that month.';
+  kids.push(note);
+  el.replaceChildren(...kids);
+});
+document.querySelectorAll('#cam-street').forEach((b) => b.addEventListener('click', () => (NM.toStreet ? NM.toStreet() : NM.camTo({ dist: 0.09, pitch: 1.46 }))));
+document.querySelectorAll('#cam-drag').forEach((b) => b.addEventListener('click', () => { NM.state.drag = NM.state.drag === 'move' ? 'rotate' : 'move'; b.textContent = NM.state.drag === 'move' ? 'Drag: move' : 'Drag: rotate'; b.setAttribute('aria-pressed', String(NM.state.drag !== 'move')); }));
+document.querySelectorAll('#cam-spin').forEach((b) => b.addEventListener('click', () => { NM.state.spin = !NM.state.spin; b.setAttribute('aria-pressed', String(NM.state.spin)); }));
+document.querySelectorAll('#ctl-term').forEach((s) => s.addEventListener('change', () => dash.draw('byyear')));
+// ---------- weather, hour, compare, search and saved views ----------
+NM.hourLabel = (h) => (h === 0 ? 'midnight' : h < 12 ? h + ' AM' : h === 12 ? 'noon' : (h - 12) + ' PM');
+const nmAll = (sel) => [...document.querySelectorAll(sel)];
+nmAll('#ctl-weather').forEach((s) => s.addEventListener('change', () => { NM.state.weather = s.value; dash.draw('map3d'); dash.draw('maplegend'); }));
+nmAll('#ctl-temp').forEach((s) => s.addEventListener('change', () => { NM.state.temp = s.value; dash.draw('map3d'); dash.draw('maplegend'); }));
+NM.setHour = (h) => {
+  NM.state.hour = h;
+  nmAll('#ctl-hour').forEach((r) => { r.disabled = h == null; if (h != null) r.value = h; });
+  nmAll('#ctl-hour-on').forEach((c) => { c.checked = h != null; });
+  ['map3d', 'maplegend', 'hourlabel'].forEach((n) => dash.draw(n));
+};
+nmAll('#ctl-hour-on').forEach((c) => c.addEventListener('change', () => NM.setHour(c.checked ? +(nmAll('#ctl-hour')[0] || { value: 8 }).value : null)));
+nmAll('#ctl-hour').forEach((r) => r.addEventListener('input', () => NM.setHour(+r.value)));
+nmAll('#hour-play').forEach((b) => b.addEventListener('click', () => {
+  if (NM.hourTimer) { clearInterval(NM.hourTimer); NM.hourTimer = null; b.setAttribute('aria-pressed', 'false'); return; }
+  b.setAttribute('aria-pressed', 'true'); if (NM.state.hour == null) NM.setHour(0);
+  NM.hourTimer = setInterval(() => NM.setHour((NM.state.hour + 1) % 24), 1300);
+}));
+dash.draw('hourlabel', (el) => { el.textContent = NM.state.hour == null ? 'Off' : NM.hourLabel(NM.state.hour); });
+dash.draw('cmpyears', (sel) => {
+  const fl = (window.NM_ASSETS || {}).flow || {}, ys = [...new Set(Object.values(fl).flatMap((o) => Object.keys(o)))].sort().reverse();
+  sel.replaceChildren(new Option('Off', ''), ...ys.map((y) => new Option(y, y)));
+  sel.value = NM.state.compare || '';
+  sel.onchange = () => { NM.state.compare = sel.value || null; NM.redrawMap(); };
+});
+
+// busiest routes: the city's top 15, or the chosen borough's own top 15 (loaded when the borough is first picked)
+NM._rb = {};
+NM.rbLoaded = (b) => (b && NM._rb[b] ? (NM._rb[b].data ? 'y' : NM._rb[b].failed ? 'f' : 'l') : '');
+NM.topRoutes = (mode, month) => {
+  const rd = dash.data('routes'); if (rd.status !== 'ok' || !month) return [];
+  const key = mode === 'citi_bike' ? 'citi_bike_station' : mode, b = NM.state.borough, city = (rd.data.top[key] || {})[month] || [];
+  if (!b) return city;
+  const rb = NM._rb[b];
+  if (rb && rb.data) return (rb.data.top[key] || {})[month] || [];
+  if (!rb) {
+    const u = ((window.NM_ASSETS || {}).rb || {})[b];
+    NM._rb[b] = u && NM.asset ? { loading: true } : { failed: true };
+    if (u && NM.asset) NM.asset(u).then((a) => { NM._rb[b] = { data: a.json.extras }; NM.redrawMap(); }).catch(() => { NM._rb[b] = { failed: true }; NM.redrawMap(); });
+  }
+  return NM.inBoro(city, mode);
+};
+NM.routeGeo = (k) => {
+  const rd = dash.data('routes'), g = rd.status === 'ok' && rd.data.routes[k]; if (g) return g;
+  for (const b of Object.keys(NM._rb)) { const d = NM._rb[b].data; if (d && d.routes[k]) return d.routes[k]; }
+  return null;
+};
+
+// search
+NM.searchQ = '';
+nmAll('#search').forEach((inp) => {
+  const go = () => { NM.searchQ = inp.value.trim(); if (NM.searchIndex) NM.searchIndex().then(() => dash.draw('searchresults')); dash.draw('searchresults'); };
+  inp.addEventListener('input', go); inp.addEventListener('focus', go);
+  inp.addEventListener('keydown', (ev) => { if (ev.key === 'Enter' && NM.searchHits && NM.searchHits[0]) { ev.preventDefault(); NM.pick(NM.searchHits[0]); } });
+});
+NM.pick = (it) => {
+  NM.searchQ = ''; nmAll('#search').forEach((i) => { i.value = it.label + ', ' + it.sub; });
+  nmAll('#search-clear').forEach((b) => { b.hidden = it.kind !== 'street'; });
+  if (NM.goSearch) NM.goSearch(it); dash.draw('searchresults');
+};
+nmAll('#search-clear').forEach((b) => b.addEventListener('click', () => { NM.state.found = null; b.hidden = true; nmAll('#search').forEach((i) => { i.value = ''; }); dash.draw('map3d'); }));
+dash.draw('searchresults', (el) => {
+  const q = (NM.searchQ || '').toLowerCase(); NM.searchHits = [];
+  if (q.length < 2 || !NM.searchIndex) { el.replaceChildren(); return; }
+  NM.searchIndex().then((all) => {
+    if ((NM.searchQ || '').toLowerCase() !== q) return;
+    const hits = all.filter((it) => it.label.toLowerCase().includes(q))
+      .map((it) => [it, (it.label.toLowerCase().startsWith(q) ? 0 : 2) + (it.kind === 'zone' ? 0 : 1), -(it.len || 99)])
+      .sort((a, b) => a[1] - b[1] || a[2] - b[2]).map((x) => x[0])
+      .filter((it, i, arr) => arr.findIndex((o) => o.kind === it.kind && o.sub === it.sub && o.label.toLowerCase() === it.label.toLowerCase()) === i).slice(0, 8);
+    NM.searchHits = hits;
+    if (!hits.length) { const li = document.createElement('li'); li.className = 'nm-muted'; li.textContent = 'No street or neighbourhood matches that.'; el.replaceChildren(li); return; }
+    el.replaceChildren(...hits.map((it) => {
+      const li = document.createElement('li'), b = document.createElement('button'), s = document.createElement('span');
+      b.type = 'button'; b.className = 'nm-hit'; b.textContent = it.label; s.className = 'nm-muted';
+      s.textContent = ` ${it.sub} · ${it.kind === 'zone' ? 'neighbourhood' : 'street'}`; b.append(s);
+      b.addEventListener('click', () => NM.pick(it)); li.append(b); return li;
+    }));
+  });
+});
+
+// views: everything needed to reopen the map exactly as it is
+NM.viewCode = () => {
+  const S = NM.state, C = NM.cam, r = (x) => Math.round(x * 1000) / 1000;
+  const v = { c: [r(C.tx), r(C.ty), r(C.dist), r(C.pitch), r(C.bearing)], b: S.borough, m: S.mode, t: S.month, p: S.pulseModes, w: S.weather, k: S.temp, h: S.hour, x: S.compare,
+    l: ['routes', 'buildings', 'volume', 'pulse', 'stations'].map((k) => (S[k] ? 1 : 0)).join('') };
+  return btoa(unescape(encodeURIComponent(JSON.stringify(v)))).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '');
+};
+NM.applyView = (code) => {
+  let v; try { v = JSON.parse(decodeURIComponent(escape(atob(code.replace(/-/g, '+').replace(/_/g, '/'))))); } catch (e) { return false; }
+  const S = NM.state;
+  S.borough = v.b || null; S.mode = v.m || S.mode; S.month = v.t || S.month; if (Array.isArray(v.p)) S.pulseModes = v.p;
+  S.weather = v.w || ''; S.temp = v.k || ''; S.hour = v.h == null ? null : +v.h; S.compare = v.x || null; S.zone = null; S.found = null;
+  if (typeof v.l === 'string') ['routes', 'buildings', 'volume', 'pulse', 'stations'].forEach((k, i) => { S[k] = v.l[i] === '1'; });
+  nmAll('#ctl-mode').forEach((s) => { s.value = S.mode; });
+  nmAll('#ctl-weather').forEach((s) => { s.value = S.weather; });
+  nmAll('#ctl-temp').forEach((s) => { s.value = S.temp; });
+  nmAll('#ctl-compare').forEach((s) => { s.value = S.compare || ''; });
+  nmAll('#boros .nm-boro').forEach((x) => x.setAttribute('aria-checked', String((x.dataset.boro || null) === S.borough)));
+  nmAll('#pulse-modes input[data-mode]').forEach((c) => { c.checked = S.pulseModes.includes(c.dataset.mode); });
+  [['lyr-routes', 'routes'], ['lyr-buildings', 'buildings'], ['lyr-volume', 'volume'], ['lyr-pulse', 'pulse'], ['lyr-stations', 'stations']].forEach(([id, k]) => nmAll('#' + id).forEach((c) => { c.checked = S[k]; }));
+  nmAll('#ctl-hour').forEach((r) => { r.disabled = S.hour == null; if (S.hour != null) r.value = S.hour; });
+  nmAll('#ctl-hour-on').forEach((c) => { c.checked = S.hour != null; });
+  if (Array.isArray(v.c) && v.c.length === 5) { const to = { tx: v.c[0], ty: v.c[1], dist: v.c[2], pitch: v.c[3], bearing: v.c[4] }; if (NM.camTo && NM.map3d) NM.camTo(to); else NM.cam = Object.assign({}, to); }
+  ['map3d', 'routelist', 'routetitle', 'maplegend', 'monthctl', 'zonepanel', 'borostats', 'hourlabel', 'cmpyears'].forEach((n) => dash.draw(n));
+  return true;
+};
+// a link copied from the page reopens this view
+{ const h = (location.hash || '').slice(1); if (h.startsWith('v_')) NM.applyView(h.slice(2)); }
+setInterval(() => { if (!dash.setLink || document.hidden) return; const c = 'v_' + NM.viewCode(); if (c !== NM.lastLink) { NM.lastLink = c; try { dash.setLink(c); } catch (e) { /* links not offered here */ } } }, 2000);
+NM.showMsg = (which) => ['shared', 'mine', 'fail'].forEach((k) => nmAll('#view-msg-' + k).forEach((p) => { p.hidden = k !== which; }));
+nmAll('#view-save').forEach((btn) => btn.addEventListener('click', async () => {
+  const name = (nmAll('#view-name')[0] || { value: '' }).value.trim() || `${NM.state.borough || 'NYC'}, ${NM.state.month || ''}`;
+  const row = { name, v: NM.viewCode(), at: new Date().toISOString() };
+  let db, uid;
+  try { db = await claude.use('db'); } catch (e) { NM.showMsg('fail'); return; }
+  try { await db.collection('data/shared/views').add(row); NM.showMsg('shared'); }
+  catch (e) {
+    try { const user = await claude.use('user'); uid = await user.id(); await db.collection(`data/users/${uid}/views/saved`).add(row); NM.showMsg('mine'); }
+    catch (e2) { NM.showMsg('fail'); return; }
+  }
+  nmAll('#view-name').forEach((i) => { i.value = ''; });
+}));
+dash.draw('viewlist', (el) => {
+  const sh = dash.data('views'), mine = dash.data('myviews');
+  const rows = [...(sh.status === 'ok' ? sh.data.map((r) => [r, 'data/shared/views', false]) : []), ...(mine.status === 'ok' ? mine.data.map((r) => [r, null, true]) : [])]
+    .filter(([r]) => r && r.v).sort((a, b) => String(b[0].at || '').localeCompare(String(a[0].at || '')));
+  if (!rows.length) { const li = document.createElement('li'); li.className = 'nm-muted'; li.textContent = 'No saved views yet.'; el.replaceChildren(li); return; }
+  el.replaceChildren(...rows.map(([r, coll, own]) => {
+    const li = document.createElement('li'), b = document.createElement('button'), x = document.createElement('button');
+    b.type = 'button'; b.className = 'nm-hit'; b.textContent = String(r.name || 'Saved view');
+    if (own) { const s = document.createElement('span'); s.className = 'nm-muted'; s.textContent = ' · yours'; b.append(s); }
+    b.addEventListener('click', () => NM.applyView(String(r.v)));
+    x.type = 'button'; x.className = 'nm-del'; x.textContent = '×'; x.setAttribute('aria-label', 'Delete ' + String(r.name || 'view'));
+    x.addEventListener('click', async () => {
+      try { const db = await claude.use('db'); let path = coll; if (!path) { const user = await claude.use('user'); path = `data/users/${await user.id()}/views/saved`; } await db.doc(`${path}/${r.id}`).delete(); } catch (e) { NM.showMsg('fail'); }
+    });
+    li.append(b, x); return li;
+  }));
+});
+dash.draw('zonepanel', (el) => {
+  const S = NM.state, zm = dash.data('zone_month'), zd = dash.data('zones'), rd = dash.data('routes');
+  if (S.zone == null || zm.status !== 'ok' || zd.status !== 'ok') { el.replaceChildren(); return; }
+  const f = zd.data.features.find((x) => x.properties.id === S.zone);
+  const months = NM.months(zm.data, S.mode);
+  const series = months.map((m) => ({ m, v: NM.zoneVals(zm.data, S.mode, m)[S.zone] || 0 }));
+  const cur = series.find((d) => d.m === S.month) || { v: 0 };
+  const yr = S.month.slice(0, 4), prev = series.find((d) => d.m === (+yr - 1) + S.month.slice(4));
+  const h = document.createElement('div'); h.className = 'nm-zp-name'; h.textContent = (f ? f.properties.zone : 'Zone ' + S.zone);
+  const sub = document.createElement('div'); sub.className = 'nm-note'; sub.style.margin = '0';
+  sub.textContent = `${f ? f.properties.borough + ', ' : ''}${NM.label[S.mode]}: ${NM.comma(cur.v)} pickups in ${NM.fmtMonth(S.month)}` + (prev && prev.v ? `, ${NM.pct((cur.v / prev.v - 1) * 100)} on a year earlier` : '');
+  const W = Math.max(200, el.clientWidth || 240), H = 90, m = { l: 4, r: 4, t: 6, b: 16 };
+  const parse = d3.utcParse('%Y-%m');
+  const x = d3.scaleUtc().domain(d3.extent(series, (d) => parse(d.m))).range([m.l, W - m.r]);
+  const y = d3.scaleLinear().domain([0, d3.max(series, (d) => d.v) || 1]).range([H - m.b, m.t]);
+  const svg = d3.create('svg').attr('viewBox', `0 0 ${W} ${H}`).attr('role', 'img').attr('aria-label', 'Monthly pickups in this zone');
+  svg.append('path').attr('d', d3.area().x((d) => x(parse(d.m))).y0(H - m.b).y1((d) => y(d.v))(series)).attr('fill', NM.css(el, S.mode === 'all_car' ? dash.colors[0] : NM.color(S.mode))).attr('opacity', 0.25);
+  svg.append('path').attr('d', d3.line().x((d) => x(parse(d.m))).y((d) => y(d.v))(series)).attr('fill', 'none').attr('stroke', S.mode === 'all_car' ? dash.colors[0] : NM.color(S.mode)).attr('stroke-width', 1.5);
+  svg.append('circle').attr('cx', x(parse(S.month))).attr('cy', y(cur.v)).attr('r', 3.5).attr('fill', 'var(--color-warn)');
+  const ext = x.domain(); [ext[0], ext[1]].forEach((d, i) => svg.append('text').attr('x', i ? W - m.r : m.l).attr('y', H - 3).attr('text-anchor', i ? 'end' : 'start').text(d3.utcFormat('%Y')(d)));
+  const kids = [h, sub, svg.node()];
+  if (rd.status === 'ok' && S.mode !== 'citi_bike') {
+    const top = ((rd.data.top[S.mode] || {})[S.month] || []).filter((r) => r[1] === S.zone || r[2] === S.zone);
+    const name = new Map(zd.data.features.map((q) => [q.properties.id, q.properties.zone]));
+    const p = document.createElement('div'); p.className = 'nm-note';
+    p.textContent = top.length ? 'In the top 15 routes: ' + top.map((r) => `${name.get(r[1])} → ${name.get(r[2])} (${NM.comma(r[3])})`).join('; ') : 'None of this month\'s top 15 routes start or end here.';
+    kids.push(p);
+  }
+  const close = document.createElement('button'); close.className = 'nm-btn'; close.type = 'button'; close.textContent = 'Clear zone'; close.style.marginTop = '6px';
+  close.addEventListener('click', () => { NM.state.zone = null; dash.draw('map3d'); dash.draw('zonepanel'); });
+  kids.push(close);
+  el.replaceChildren(...kids);
+});
+</script>
+
+
+<script>
+dash.draw('eff', (el) => {
+  const d = dash.data('effects');
+  if (d.status !== 'ok') { el.textContent = '—'; return; }
+  const q = new URLSearchParams(el.getAttribute('data-where'));
+  const r = NM.eff(d.data, q.get('series'), q.get('year'), q.get('term'));
+  el.textContent = r ? NM.pct(r.pct) : '—';
+});
+dash.draw('total', (el) => {
+  const d = dash.data('total_trips');
+  if (d.status === 'loading') { el.textContent = '—'; return; }
+  el.classList.remove('dash-skeleton');
+  el.textContent = d.status === 'ok' ? NM.short(d.data).replace('G', 'B') : 'Failed to load';
+  el.title = d.status === 'ok' ? NM.comma(d.data) : '';
+});
+dash.draw('count', (el) => {
+  const d = dash.data('mode_totals');
+  if (d.status === 'loading') { el.textContent = '—'; return; }
+  el.classList.remove('dash-skeleton');
+  if (d.status !== 'ok') { el.textContent = 'Failed to load'; return; }
+  const r = d.data.find((x) => x.mode === new URLSearchParams(el.getAttribute('data-where')).get('mode'));
+  el.textContent = r ? NM.short(+r.trips).replace('G', 'B') : '—';
+});
+dash.draw('legend', (el) => {
+  el.replaceChildren(...NM.modes.map((m) => {
+    const s = document.createElement('span'), sw = document.createElement('span');
+    sw.className = 'nm-sw'; sw.style.background = NM.color(m); s.append(sw, NM.label[m]); return s;
+  }));
+});
+
+// month picker: select + slider + play, choices come from the data
+dash.draw('monthctl', {
+  mount: (el) => {
+    const lab = document.createElement('label'); lab.textContent = 'Month';
+    const sel = document.createElement('select'); sel.className = 'dash-select'; sel.setAttribute('aria-label', 'Month');
+    lab.appendChild(sel);
+    const rng = document.createElement('input'); rng.type = 'range'; rng.setAttribute('aria-label', 'Month slider');
+    const btn = document.createElement('button'); btn.className = 'nm-btn'; btn.type = 'button'; btn.textContent = 'Play';
+    el.replaceChildren(lab, rng, btn);
+    const made = { sel, rng, btn, list: [], timer: null };
+    sel.addEventListener('change', () => { NM.state.month = sel.value; NM.redrawMap(); });
+    rng.addEventListener('input', () => { NM.state.month = made.list[+rng.value]; NM.redrawMap(); });
+    btn.addEventListener('click', () => {
+      if (made.timer) { clearInterval(made.timer); made.timer = null; btn.textContent = 'Play'; return; }
+      btn.textContent = 'Pause';
+      if (made.list.indexOf(NM.state.month) >= made.list.length - 1) NM.state.month = made.list[0];
+      made.timer = setInterval(() => {
+        const i = made.list.indexOf(NM.state.month);
+        if (i < 0 || i >= made.list.length - 1) { clearInterval(made.timer); made.timer = null; btn.textContent = 'Play'; return; }
+        NM.state.month = made.list[i + 1]; NM.redrawMap();
+      }, 700);
+    });
+    return made;
+  },
+  update: (el, made) => {
+    const zm = dash.data('zone_month');
+    if (zm.status !== 'ok') return;
+    const list = NM.months(zm.data, NM.state.mode);
+    if (!list.length) return;
+    if (!list.includes(NM.state.month)) NM.state.month = list[list.length - 1];
+    if (list.join() !== made.list.join()) {
+      made.list = list;
+      made.sel.replaceChildren(...list.slice().reverse().map((m) => new Option(NM.fmtMonth(m), m)));
+      made.rng.min = 0; made.rng.max = list.length - 1;
+    }
+    made.sel.value = NM.state.month;
+    made.rng.value = list.indexOf(NM.state.month);
+  },
+  unmount: (el, made) => { if (made && made.timer) clearInterval(made.timer); },
+});
+</script>
+
+<script>
+// ---------- canvas street map ----------
+NM.css = (el, v) => { const p = document.createElement('span'); p.style.color = v; el.appendChild(p); const c = getComputedStyle(p).color; p.remove(); return c; };
+NM.alpha = (rgb, a) => { const c = d3.color(rgb); if (!c) return rgb; c.opacity = a; return c.formatRgb(); };
+
+dash.draw('routetitle', (el) => {
+  const S = NM.state;
+  el.textContent = S.month ? `${S.borough ? S.borough + ': b' : 'B'}usiest ${S.mode === 'citi_bike' ? 'station' : 'zone'} routes, ${NM.label[S.mode]}, ${NM.fmtMonth(S.month)}` : 'Busiest routes';
+});
+dash.draw('routelist', (el) => {
+  const rd = dash.data('routes'), zd = dash.data('zones');
+  if (rd.status !== 'ok' || zd.status !== 'ok') { el.replaceChildren(); return; }
+  const S = NM.state;
+  const name = new Map(zd.data.features.map((f) => [f.properties.id, f.properties.zone]));
+  const key = S.mode === 'citi_bike' ? 'citi_bike_station' : S.mode;
+  const top = NM.topRoutes(S.mode, S.month), rb = NM.rbLoaded(S.borough);
+  if (!top.length) { const li = document.createElement('li'); li.textContent = rb === 'l' ? `Loading ${S.borough}'s busiest routes\u2026` : 'No route data for this month.'; el.replaceChildren(li); return; }
+  el.replaceChildren(...top.map((r, i) => {
+    const li = document.createElement('li');
+    const a = document.createElement('span'); a.className = 'nm-rank'; a.textContent = i + 1;
+    const b = document.createElement('span');
+    b.textContent = S.mode === 'citi_bike' ? `${r[1]} → ${r[2]}` : `${name.get(r[1]) || r[1]} → ${name.get(r[2]) || r[2]}`;
+    const c = document.createElement('span'); c.className = 'nm-n'; c.textContent = NM.comma(r[3]);
+    li.append(a, b, c);
+    li.addEventListener('pointerenter', () => { NM.state.hi = r[0]; dash.draw('map3d'); });
+    li.addEventListener('pointerleave', () => { NM.state.hi = null; dash.draw('map3d'); });
+    return li;
+  }));
+});
+dash.draw('maplegend', (el) => {
+  const S = NM.state;
+  const mk = (color, text, h) => { const s = document.createElement('span'), sw = document.createElement('span'); sw.className = 'nm-sw'; sw.style.background = color; if (h) sw.style.height = h; s.append(sw, text); return s; };
+  const items = [];
+  const lg = (NM.map3d && NM.map3d.legend) || { cool: '#0b5f7a', mid: '#19e6ff', hot: '#ff8a1f' };
+  if (S.routes) items.push(mk('#ff8a1f', 'Busiest routes, width by trips', '3px'));
+  const fi0 = NM.map3d && NM.map3d.flowInfo;
+  if (S.volume && fi0 && fi0.cmp) {
+    items.push(mk('#2dff9a', `More traffic than ${fi0.cmp}`), mk('#ff3b5c', `Less traffic than ${fi0.cmp}`), mk('#ffffff', 'About the same'), mk('transparent', 'Brighter = busier street'));
+  } else if (S.volume) {
+    const scen = [S.hour != null ? NM.hourLabel(S.hour) : '', S.weather, S.temp ? S.temp.replace('F', '°F') : ''].filter(Boolean);
+    if (scen.length) items.push(mk('transparent', 'Scenario: ' + scen.join(', ')));
+    const PC = NM.PULSE_COLORS || {}, fi = NM.map3d && NM.map3d.flowInfo, on = fi ? fi.modes : [];
+    if (!on.length) items.push(mk('transparent', 'No selected mode ran that year'));
+    on.forEach((m) => items.push(mk(PC[m], NM.label[m])));
+    if (on.length > 1) items.push(mk('transparent', 'Mixed colour = the selected modes blended, weighted by how busy the street is for each'));
+    items.push(mk('transparent', S.pulse ? 'Brighter, faster heartbeat = busier street' : 'Brighter = busier street'));
+  }
+  if (S.borough) items.push(mk('#19e6ff', `${S.borough} outlined, rest of the city dimmed`, '2px'));
+  if (S.buildings) items.push(mk('#19e6ff', 'Buildings: real footprints and heights, outlined', '2px'));
+  if (S.stations && S.mode === 'citi_bike') items.push(mk('#19e6ff', 'Citi Bike station (small pillar), height by trips that year'));
+  el.replaceChildren(...items);
+});
+</script>
+
+<script>
+// ---------- charts ----------
+NM.axisText = (sel) => sel.selectAll('text').style('fill', 'var(--cds-text-secondary)');
+
+dash.draw('trend', (el) => {
+  const d = dash.data('monthly_trips');
+  if (d.status === 'loading') { el.replaceChildren(); return; }
+  el.classList.remove('dash-skeleton');
+  if (d.status !== 'ok') { NM.err(el, 'The monthly data failed to load.'); return; }
+  const parse = d3.utcParse('%Y-%m');
+  const by = d3.group(d.data, (r) => r.mode);
+  const W = el.clientWidth, H = 300, m = { l: 48, r: 12, t: 10, b: 24 };
+  el.replaceChildren();
+  const svg = d3.select(el).append('svg').attr('width', W).attr('height', H).attr('role', 'img').attr('aria-label', 'Line chart of monthly trips by mode from 2009 to 2026').style('display', 'block');
+  const all = d.data.map((r) => ({ m: parse(r.month), v: +r.trips, mode: r.mode }));
+  const x = d3.scaleUtc().domain(d3.extent(all, (r) => r.m)).range([m.l, W - m.r]);
+  const y = d3.scaleLinear().domain([0, d3.max(all, (r) => r.v)]).nice().range([H - m.b, m.t]);
+  svg.append('g').attr('class', 'nm-grid').attr('transform', `translate(${m.l},0)`).call(d3.axisLeft(y).ticks(5).tickFormat(NM.short).tickSize(-(W - m.l - m.r))).call((a) => a.select('.domain').remove());
+  svg.append('g').attr('transform', `translate(0,${H - m.b})`).call(d3.axisBottom(x).ticks(Math.max(3, Math.floor(W / 90))).tickSizeOuter(0));
+  NM.modes.forEach((mode) => {
+    const rows = (by.get(mode) || []).map((r) => ({ m: parse(r.month), v: +r.trips })).sort((a, b) => a.m - b.m);
+    svg.append('path').datum(rows).attr('d', d3.line().x((r) => x(r.m)).y((r) => y(r.v))).style('fill', 'none').style('stroke', NM.color(mode)).style('stroke-width', 1.6);
+  });
+  const tip = NM.tip(el), rule = svg.append('line').attr('y1', m.t).attr('y2', H - m.b).style('stroke', 'var(--cds-chart-reference)').style('opacity', 0);
+  svg.append('rect').attr('x', m.l).attr('y', m.t).attr('width', W - m.l - m.r).attr('height', H - m.t - m.b).style('fill', 'transparent')
+    .on('pointermove', (ev) => {
+      const mo = d3.utcMonth.round(x.invert(d3.pointer(ev)[0]));
+      const key = d3.utcFormat('%Y-%m')(mo);
+      rule.attr('x1', x(mo)).attr('x2', x(mo)).style('opacity', 1);
+      const lines = [[NM.fmtMonth(key), '']];
+      NM.modes.forEach((mode) => { const r = (by.get(mode) || []).find((q) => q.month === key); if (r) lines.push([`${NM.label[mode]}: ${NM.comma(+r.trips)}`, '']); });
+      NM.line(tip, lines); NM.place(tip, el, ev);
+    })
+    .on('pointerleave', () => { tip.hidden = true; rule.style('opacity', 0); });
+});
+
+NM.hbars = (el, rows, cats, series, aria) => {
+  const W = el.clientWidth, band = 14, gap = 14;
+  const H = cats.length * (series.length * band + gap) + 34;
+  const m = { l: 0, r: 16, t: 6, b: 26 };
+  el.replaceChildren();
+  const svg = d3.select(el).append('svg').attr('width', W).attr('height', H).attr('role', 'img').attr('aria-label', aria).style('display', 'block');
+  const tmp = svg.append('text').style('font-size', 'var(--cds-font-size-caption)');
+  m.l = 8 + d3.max(cats, (c) => { tmp.text(c); return tmp.node().getComputedTextLength(); });
+  tmp.remove();
+  const vals = rows.flatMap((r) => [+r.lo, +r.hi]);
+  const x = d3.scaleLinear().domain([Math.min(-10, d3.min(vals)), Math.max(10, d3.max(vals))]).nice().range([m.l, W - m.r]);
+  const y0 = d3.scaleBand().domain(cats).range([m.t, H - m.b]).paddingInner(gap / (series.length * band + gap));
+  const y1 = d3.scaleBand().domain(series).range([0, y0.bandwidth()]).padding(0.12);
+  svg.append('g').attr('class', 'nm-grid').attr('transform', `translate(0,${H - m.b})`).call(d3.axisBottom(x).ticks(Math.max(3, Math.floor((W - m.l) / 70))).tickFormat((v) => v + '%').tickSize(-(H - m.b - m.t))).call((a) => a.select('.domain').remove());
+  svg.append('line').attr('x1', x(0)).attr('x2', x(0)).attr('y1', m.t).attr('y2', H - m.b).style('stroke', 'var(--cds-chart-reference)');
+  svg.append('g').selectAll('text').data(cats).join('text').attr('x', m.l - 8).attr('y', (c) => y0(c) + y0.bandwidth() / 2).attr('dy', '0.35em').attr('text-anchor', 'end').text((c) => c);
+  const tip = NM.tip(el);
+  const gr = svg.append('g').selectAll('g').data(rows).join('g').attr('transform', (r) => `translate(0,${y0(r.term) + y1(r.series)})`);
+  gr.append('rect').attr('x', (r) => x(Math.min(0, +r.pct))).attr('width', (r) => Math.abs(x(+r.pct) - x(0))).attr('height', y1.bandwidth()).attr('rx', 2).style('fill', (r) => NM.color(r.series));
+  gr.append('line').attr('x1', (r) => x(+r.lo)).attr('x2', (r) => x(+r.hi)).attr('y1', y1.bandwidth() / 2).attr('y2', y1.bandwidth() / 2).style('stroke', 'var(--color-fg)').style('opacity', 0.5);
+  gr.append('rect').attr('x', m.l).attr('width', W - m.l - m.r).attr('height', y1.bandwidth()).style('fill', 'transparent')
+    .on('pointermove', (ev, r) => { NM.line(tip, [[`${NM.label[r.series]}, ${r.term}`, ''], [`${NM.pct(r.pct)} trips per hour`, ''], [`95% interval ${NM.pct(r.lo)} to ${NM.pct(r.hi)}`, 'nm-muted']]); NM.place(tip, el, ev); })
+    .on('pointerleave', () => { tip.hidden = true; });
+};
+
+dash.draw('precip', (el) => {
+  const d = dash.data('effects');
+  if (d.status === 'loading') { el.replaceChildren(); return; }
+  el.classList.remove('dash-skeleton');
+  if (d.status !== 'ok') { NM.err(el, 'The model results failed to load.'); return; }
+  const cats = ['Light rain', 'Moderate rain', 'Heavy rain', 'Snowing', 'Snow on the ground'];
+  const series = NM.modes.filter((s) => d.data.some((r) => r.series === s && String(r.year) === '0'));
+  const rows = d.data.filter((r) => String(r.year) === '0' && cats.includes(r.term) && series.includes(r.series));
+  NM.hbars(el, rows, cats, series, 'Bar chart of percent change in hourly trips by precipitation type for each mode, all years pooled');
+});
+
+dash.draw('temp', (el) => {
+  const d = dash.data('effects');
+  if (d.status === 'loading') { el.replaceChildren(); return; }
+  el.classList.remove('dash-skeleton');
+  if (d.status !== 'ok') { NM.err(el, 'The model results failed to load.'); return; }
+  const bins = ['<32F', '32-45F', '45-60F', '60-75F', '75-85F', '85F+'];
+  const lab = { '<32F': '<32°', '32-45F': '32–45°', '45-60F': '45–60°', '60-75F': '60–75°', '75-85F': '75–85°', '85F+': '85°+' };
+  const series = NM.modes.map((s) => ({ s, pts: bins.map((b) => b === '60-75F' ? { b, pct: 0, ref: true } : (() => { const r = NM.eff(d.data, s, 0, b); return r ? { b, pct: +r.pct, lo: +r.lo, hi: +r.hi } : null; })()).filter(Boolean) })).filter((x) => x.pts.length > 1);
+  const W = el.clientWidth, H = 260, m = { l: 44, r: 12, t: 10, b: 28 };
+  el.replaceChildren();
+  const svg = d3.select(el).append('svg').attr('width', W).attr('height', H).attr('role', 'img').attr('aria-label', 'Line chart of percent change in trips by temperature band for each mode').style('display', 'block');
+  const x = d3.scalePoint().domain(bins).range([m.l, W - m.r]).padding(0.3);
+  const ext = d3.extent(series.flatMap((s) => s.pts.map((p) => p.pct)));
+  const y = d3.scaleLinear().domain([Math.min(-10, ext[0]), Math.max(10, ext[1])]).nice().range([H - m.b, m.t]);
+  svg.append('g').attr('class', 'nm-grid').attr('transform', `translate(${m.l},0)`).call(d3.axisLeft(y).ticks(5).tickFormat((v) => v + '%').tickSize(-(W - m.l - m.r))).call((a) => a.select('.domain').remove());
+  svg.append('g').attr('transform', `translate(0,${H - m.b})`).call(d3.axisBottom(x).tickFormat((b) => lab[b]).tickSizeOuter(0));
+  const tip = NM.tip(el);
+  series.forEach(({ s, pts }) => {
+    svg.append('path').datum(pts).attr('d', d3.line().x((p) => x(p.b)).y((p) => y(p.pct))).style('fill', 'none').style('stroke', NM.color(s)).style('stroke-width', 2);
+    svg.append('g').selectAll('circle').data(pts).join('circle').attr('cx', (p) => x(p.b)).attr('cy', (p) => y(p.pct)).attr('r', 3.5).style('fill', NM.color(s))
+      .on('pointermove', (ev, p) => { NM.line(tip, p.ref ? [[`${NM.label[s]}, ${lab[p.b]}F`, ''], ['Reference band', 'nm-muted']] : [[`${NM.label[s]}, ${lab[p.b]}F`, ''], [`${NM.pct(p.pct)} trips per hour`, ''], [`95% interval ${NM.pct(p.lo)} to ${NM.pct(p.hi)}`, 'nm-muted']]); NM.place(tip, el, ev); })
+      .on('pointerleave', () => { tip.hidden = true; });
+  });
+});
+
+dash.draw('byyear', (el) => {
+  const d = dash.data('effects');
+  if (d.status === 'loading') { el.replaceChildren(); return; }
+  el.classList.remove('dash-skeleton');
+  if (d.status !== 'ok') { NM.err(el, 'The model results failed to load.'); return; }
+  let term = 'Light rain';
+  document.querySelectorAll('#ctl-term').forEach((s) => { term = s.value; });
+  const rows = d.data.filter((r) => r.term === term && +r.year > 0);
+  const W = el.clientWidth, H = 260, m = { l: 44, r: 12, t: 10, b: 24 };
+  el.replaceChildren();
+  const svg = d3.select(el).append('svg').attr('width', W).attr('height', H).attr('role', 'img').attr('aria-label', `Line chart of the ${term} effect on trips by year for each mode`).style('display', 'block');
+  const x = d3.scaleLinear().domain(d3.extent(rows, (r) => +r.year)).range([m.l, W - m.r]);
+  const ext = d3.extent(rows, (r) => +r.pct);
+  const y = d3.scaleLinear().domain([Math.min(-10, ext[0] ?? 0), Math.max(10, ext[1] ?? 0)]).nice().range([H - m.b, m.t]);
+  svg.append('g').attr('class', 'nm-grid').attr('transform', `translate(${m.l},0)`).call(d3.axisLeft(y).ticks(5).tickFormat((v) => v + '%').tickSize(-(W - m.l - m.r))).call((a) => a.select('.domain').remove());
+  svg.append('g').attr('transform', `translate(0,${H - m.b})`).call(d3.axisBottom(x).ticks(Math.min(9, Math.floor(W / 60))).tickFormat(d3.format('d')).tickSizeOuter(0));
+  svg.append('line').attr('x1', m.l).attr('x2', W - m.r).attr('y1', y(0)).attr('y2', y(0)).style('stroke', 'var(--cds-chart-reference)');
+  const tip = NM.tip(el);
+  NM.modes.forEach((s) => {
+    const pts = rows.filter((r) => r.series === s).map((r) => ({ y: +r.year, pct: +r.pct, lo: +r.lo, hi: +r.hi })).sort((a, b) => a.y - b.y);
+    if (!pts.length) return;
+    svg.append('path').datum(pts).attr('d', d3.line().x((p) => x(p.y)).y((p) => y(p.pct))).style('fill', 'none').style('stroke', NM.color(s)).style('stroke-width', 1.8);
+    svg.append('g').selectAll('circle').data(pts).join('circle').attr('cx', (p) => x(p.y)).attr('cy', (p) => y(p.pct)).attr('r', 3).style('fill', NM.color(s))
+      .on('pointermove', (ev, p) => { NM.line(tip, [[`${NM.label[s]}, ${p.y}`, ''], [`${term}: ${NM.pct(p.pct)}`, ''], [`95% interval ${NM.pct(p.lo)} to ${NM.pct(p.hi)}`, 'nm-muted']]); NM.place(tip, el, ev); })
+      .on('pointerleave', () => { tip.hidden = true; });
+  });
+});
+</script>
+<script src="assets.js"></script>
+<script src="map3d.js"></script>

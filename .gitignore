@@ -1,0 +1,6 @@
+data/
+web/page2/*_v[0-9]*.*
+__pycache__/
+*.pyc
+*.duckdb
+.env
