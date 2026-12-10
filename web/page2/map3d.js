@@ -65,6 +65,17 @@
   // borough focus: a mask texture over the city dims everything outside the chosen borough
   const FS_MASK = 'precision mediump float;varying vec4 v;varying vec2 wp;uniform sampler2D mk;uniform vec4 mr;uniform float mon;uniform float mlo;void main(){float k=1.0;if(mon>0.5){k=mix(mlo,1.0,texture2D(mk,(wp-mr.xy)/mr.zw).r);}gl_FragColor=vec4(v.rgb*v.a*k,v.a);}';
   const MASK_U = ['mk', 'mr', 'mon', 'mlo'];
+  // ---- precipitation: seeds wrap in a world-anchored box around the camera target
+  const VS_WX = 'attribute vec4 sd;uniform mat4 m;uniform vec3 ctr;uniform float W;uniform float H;uniform float t;uniform float spd;uniform vec2 wind;uniform float len;uniform float snow;uniform float ps;varying float a;varying float sn;'
+    + 'void main(){sn=snow;float sp=spd*(0.75+0.5*fract(sd.x*13.7+sd.y*7.1));float ph=sd.z+t*sp;float z=H*(1.0-fract(ph));float cyc=floor(ph);'
+    + 'vec2 off=sd.xy*W+wind*(t*sp*H)+vec2(fract(cyc*0.618),fract(cyc*0.382))*W;'
+    + 'if(snow>0.5){off+=vec2(sin(t*1.1+sd.z*37.0),cos(t*0.9+sd.x*29.0))*W*0.006;}'
+    + 'vec2 p=ctr.xy+(fract((off-ctr.xy)/W)-0.5)*W;vec3 q=vec3(p,z);q.z+=sd.w*len*(1.0-snow);q.xy-=sd.w*wind*len*(1.0-snow);'
+    + 'gl_Position=m*vec4(q,1.0);gl_PointSize=snow>0.5?clamp(ps*(0.55+0.9*sd.w)/gl_Position.w,1.0,7.0):1.0;'
+    + 'float fz=z/H;vec2 d=(p-ctr.xy)/(0.5*W);a=smoothstep(0.0,0.06,fz)*smoothstep(1.0,0.8,fz)*(1.0-smoothstep(0.55,1.0,length(d)))*(snow>0.5?1.0:(1.0-0.85*sd.w));}';
+  const FS_WX = 'precision mediump float;varying float a;varying float sn;uniform vec4 col;void main(){float k=a*col.a;if(sn>0.5){vec2 d=gl_PointCoord-0.5;float r=dot(d,d);if(r>0.25)discard;k*=smoothstep(0.25,0.02,r);}gl_FragColor=vec4(col.rgb*k,k);}';
+  const WX = { 'Light rain': ['rain', 0.3], 'Moderate rain': ['rain', 0.6], 'Heavy rain': ['rain', 1], 'Snowing': ['snow', 1], 'Snow on the ground': ['snow', 0.18] };
+
   function program(gl, vs, fs, attrs, unis) {
     const mk = (type, src) => { const s = gl.createShader(type); gl.shaderSource(s, src); gl.compileShader(s); if (!gl.getShaderParameter(s, gl.COMPILE_STATUS)) throw new Error(gl.getShaderInfoLog(s)); return s; };
     const p = gl.createProgram(); gl.attachShader(p, mk(gl.VERTEX_SHADER, vs)); gl.attachShader(p, mk(gl.FRAGMENT_SHADER, fs)); gl.linkProgram(p);
@@ -218,6 +229,16 @@
       made.stp = program(gl, VS_ST, FS_MASK, ['p', 'b', 'q', 'cc'], ['m', 'base', 'cool', 'mid', 'hot', 'heat', 'minor', 'time', 'pulse', 'gain', ...MASK_U]);
       made.ed = program(gl, VS_E, FS_MASK, ['p', 'g'], ['m', 'col', 'fd', ...MASK_U]);
       made.bd = program(gl, VS_B, FS_MASK, ['p', 's'], ['m', 'base', 'tall', ...MASK_U]);
+      made.wx = program(gl, VS_WX, FS_WX, ['sd'], ['m', 'ctr', 'W', 'H', 't', 'spd', 'wind', 'len', 'snow', 'ps', 'col']);
+      (() => {                                // random seeds for rain streaks (pairs) and snowflakes
+        const N = 9000, r = new Float32Array(N * 8), f = new Float32Array(N * 4);
+        for (let i = 0; i < N; i++) {
+          const x = Math.random(), y = Math.random(), z = Math.random();
+          r.set([x, y, z, 0, x, y, z, 1], i * 8); f.set([x, y, z, Math.random()], i * 4);
+        }
+        const mk = (a) => { const b = gl.createBuffer(); gl.bindBuffer(gl.ARRAY_BUFFER, b); gl.bufferData(gl.ARRAY_BUFFER, a, gl.STATIC_DRAW); return b; };
+        made.wxRain = mk(r); made.wxSnow = mk(f); made.wxN = N;
+      })();
       made.reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
       const C = NM.cam;
       const onDown = (ev) => { cv.setPointerCapture(ev.pointerId); made.ptrs.set(ev.pointerId, { x: ev.clientX, y: ev.clientY, b: ev.button, sh: ev.shiftKey || ev.ctrlKey }); made.moved = 0; };
@@ -580,7 +601,8 @@
         if (S2.spin && !made.reduce && !made.ptrs.size) { Cm.bearing += 0.0015; made.dirty = true; }
         const st = made.streets;
         const beating = !made.reduce && S2.volume && S2.pulse !== false && st && st.qe;
-        if (!made.dirty && !beating) { if (!made.tileTick || now - made.tileTick > 400) { made.tileTick = now; made.syncTiles(); } return; }
+        const wx = !made.reduce && WX[S2.weather];
+        if (!made.dirty && !beating && !wx) { if (!made.tileTick || now - made.tileTick > 400) { made.tileTick = now; made.syncTiles(); } return; }
         made.dirty = false;
         if (!made.tileTick || now - made.tileTick > 400) { made.tileTick = now; made.syncTiles(); }
         gl.viewport(0, 0, made.W * dpr, made.H * dpr);
@@ -657,6 +679,21 @@
         }
         mesh(sc.stn);
         if (sc.arc.n) { gl.blendFunc(gl.ONE, gl.ONE); lines(sc.arc.b, sc.arc.n, null); gl.blendFunc(gl.ONE, gl.ONE_MINUS_SRC_ALPHA); }
+        if (wx) {                               // rain streaks or snowflakes, hidden behind buildings
+          const Wp = made.wx, snow = wx[0] === 'snow', amt = wx[1], Wd = Math.max(0.25, Cm.dist * 1.7), Hd = Math.max(0.12, Cm.dist * 0.75);
+          const tt = ((now - made.t0) / 1000) % 1000;
+          gl.useProgram(Wp.p); gl.uniformMatrix4fv(Wp.loc.m, false, mvp);
+          gl.uniform3f(Wp.loc.ctr, Cm.tx, Cm.ty, 0); gl.uniform1f(Wp.loc.W, Wd); gl.uniform1f(Wp.loc.H, Hd); gl.uniform1f(Wp.loc.t, tt);
+          gl.uniform1f(Wp.loc.spd, snow ? 0.09 : 1.5 + 0.5 * amt); gl.uniform2f(Wp.loc.wind, snow ? 0.15 : 0.08, snow ? 0.05 : 0.03);
+          gl.uniform1f(Wp.loc.len, Hd * (0.05 + 0.05 * amt)); gl.uniform1f(Wp.loc.snow, snow ? 1 : 0);
+          gl.uniform1f(Wp.loc.ps, Cm.dist * 0.004 * made.H * dpr / (2 * Math.tan(Math.PI / 8)));
+          gl.uniform4fv(Wp.loc.col, snow ? [0.92, 0.97, 1, 0.85] : [0.6, 0.9, 1, 0.4 + 0.3 * amt]);
+          gl.enable(gl.DEPTH_TEST); gl.depthMask(false); gl.blendFunc(gl.ONE, gl.ONE);
+          const n = Math.round(made.wxN * (snow ? 0.6 : 1) * amt);
+          gl.bindBuffer(gl.ARRAY_BUFFER, snow ? made.wxSnow : made.wxRain); attr(Wp.loc.sd, 4, gl.FLOAT, false, 0, 0);
+          gl.drawArrays(snow ? gl.POINTS : gl.LINES, 0, snow ? n : n * 2);
+          gl.disableVertexAttribArray(Wp.loc.sd); gl.depthMask(true); gl.blendFunc(gl.ONE, gl.ONE_MINUS_SRC_ALPHA);
+        }
         // labels and status on the 2D overlay
         const ctx = made.ov.getContext('2d');
         ctx.setTransform(dpr, 0, 0, dpr, 0, 0); ctx.clearRect(0, 0, made.W, made.H);

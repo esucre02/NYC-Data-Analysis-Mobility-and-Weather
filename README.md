@@ -11,7 +11,7 @@ TRON-styled interactive 3D map of every street and building in the city.
 - Every building (Overture footprints and heights), streamed as tiles.
 - Each mode has its own pulse colour, and selected modes blend.
 - A glass side menu holds all controls. A borough picker flies to any of the five boroughs and filters stats and the top 15 routes.
-- **Weather mode:** rain, snow, heat or cold rescale every street using the fitted weather elasticities for that mode and year.
+- **Weather mode:** rain, snow, heat or cold rescale every street using the fitted weather elasticities for that mode and year. Rain and snow also fall across the city as animated neon streaks and drifting flakes, hidden behind buildings.
 - **Time of day:** an hour slider with playback, based on each zone's hour-of-day profile.
 - **Compare:** any two years, with streets coloured green for growth and red for decline.
 - **Search:** any NYC street or taxi zone. The map flies to street level and highlights it.
@@ -22,6 +22,7 @@ TRON-styled interactive 3D map of every street and building in the city.
 | ![Street level](docs/screenshots/street_level.png) | ![Brooklyn](docs/screenshots/brooklyn.png) |
 | ![Heavy rain scenario](docs/screenshots/weather_rain.png) | ![8 AM](docs/screenshots/hour_8am.png) |
 | ![Compare with 2019](docs/screenshots/compare_2019.png) | ![Search Broadway](docs/screenshots/search_broadway.png) |
+| ![Rain animation](docs/screenshots/rain_animation.png) | ![Snow animation](docs/screenshots/snow_animation.png) |
 
 Live page (Claude artifact): https://claude.ai/artifact/SSmA4eTmPEpaepYxeN8gMk
 
