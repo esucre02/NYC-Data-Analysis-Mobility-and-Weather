@@ -14,7 +14,7 @@ concurrency: refresh
 jobs:
   refresh:
     runs-on: ubuntu-latest
-    timeout-minutes: 300
+    timeout-minutes: 360
     env:
       GH_TOKEN: ${{ github.token }}
       NM_RULES: v2
@@ -29,11 +29,16 @@ jobs:
       - run: pip install -r requirements.txt
 
       # The per-month aggregates (about 400 MB) are the pipeline's state. They live in a release asset, not in git,
-      # so each run only downloads and processes the months that are new.
+      # so each run only downloads and processes the months that are new. The first run, with no release yet,
+      # rebuilds everything from the source files (about an hour) and creates the release.
       - name: Restore pipeline state
         run: |
-          gh release download pipeline-state -p pipeline-state.tar.zst
-          tar --zstd -xf pipeline-state.tar.zst && rm pipeline-state.tar.zst
+          mkdir -p data/ref && cp -rn pipeline/ref/. data/ref/
+          if gh release download pipeline-state -p pipeline-state.tar.gz; then
+            tar -xzf pipeline-state.tar.gz && rm pipeline-state.tar.gz
+          else
+            echo "No saved state: full rebuild"
+          fi
 
       - name: Run the pipeline (new months -> dbt build and tests -> analyses -> exports)
         run: |
@@ -43,9 +48,12 @@ jobs:
 
       - name: Save pipeline state
         run: |
-          tar --zstd -cf pipeline-state.tar.zst data/agg_v2 data/done_v2 data/raw/ghcnh data/raw/ghcnd data/ref/citibike_keys.txt \
+          tar -czf pipeline-state.tar.gz data/agg_v2 data/done_v2 data/raw/ghcnh data/raw/ghcnd data/ref/citibike_keys.txt \
             data/ref/cell_zone.parquet data/ref/dim_zone.parquet data/ref/taxi_zones.geojson data/ref/tlc data/ref/equity
-          gh release upload pipeline-state pipeline-state.tar.zst --clobber
+          gh release view pipeline-state >/dev/null 2>&1 || gh release create pipeline-state --prerelease \
+            --title "Pipeline state (used by the monthly refresh)" \
+            --notes "Per-month aggregates, data-quality rows and weather files that the monthly refresh restores and extends. Not a software release."
+          gh release upload pipeline-state pipeline-state.tar.gz --clobber
 
       - name: Commit refreshed tables and results
         run: |
