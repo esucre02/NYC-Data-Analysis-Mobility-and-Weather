@@ -1,0 +1,651 @@
+zone_id,zone,borough,mode,trips,dry_rate,wet_rate,rain_change_pct
+79,East Village,Manhattan,citi_bike,580122,215.89,104.57,-51.6
+68,East Chelsea,Manhattan,citi_bike,569665,216.38,99.76,-53.9
+43,Central Park,Manhattan,citi_bike,324494,132.57,43.35,-67.3
+48,Clinton East,Manhattan,citi_bike,319363,115.58,55.69,-51.8
+148,Lower East Side,Manhattan,citi_bike,318528,117.95,57.69,-51.1
+113,Greenwich Village North,Manhattan,citi_bike,290356,110.22,51.73,-53.1
+231,TriBeCa/Civic Center,Manhattan,citi_bike,280087,111.17,53.05,-52.3
+255,Williamsburg (North Side),Brooklyn,citi_bike,273181,106.48,50.4,-52.7
+234,Union Sq,Manhattan,citi_bike,260760,100.75,46.71,-53.6
+249,West Village,Manhattan,citi_bike,259046,97.5,44.44,-54.4
+141,Lenox Hill West,Manhattan,citi_bike,258965,93.63,44.89,-52.0
+170,Murray Hill,Manhattan,citi_bike,253881,96.31,46.75,-51.5
+246,West Chelsea/Hudson Yards,Manhattan,citi_bike,249924,101.7,42.99,-57.7
+232,Two Bridges/Seward Park,Manhattan,citi_bike,244501,92.27,44.29,-52.0
+181,Park Slope,Brooklyn,citi_bike,241682,96.08,48.91,-49.1
+137,Kips Bay,Manhattan,citi_bike,227456,82.02,41.06,-49.9
+239,Upper West Side South,Manhattan,citi_bike,216229,84.34,34.97,-58.5
+143,Lincoln Square West,Manhattan,citi_bike,212113,81.23,35.93,-55.8
+158,Meatpacking/West Village West,Manhattan,citi_bike,211827,88.1,34.67,-60.6
+90,Flatiron,Manhattan,citi_bike,202781,76.12,36.99,-51.4
+13,Battery Park City,Manhattan,citi_bike,196294,81.77,31.53,-61.4
+112,Greenpoint,Brooklyn,citi_bike,192006,75.11,34.45,-54.1
+186,Penn Station/Madison Sq West,Manhattan,citi_bike,189484,67.76,32.02,-52.7
+144,Little Italy/NoLiTa,Manhattan,citi_bike,188722,72.44,36.06,-50.2
+97,Fort Greene,Brooklyn,citi_bike,184256,71.36,37.61,-47.3
+107,Gramercy,Manhattan,citi_bike,181235,67.53,32.22,-52.3
+256,Williamsburg (South Side),Brooklyn,citi_bike,180204,69.45,31.4,-54.8
+163,Midtown North,Manhattan,citi_bike,180046,68.34,28.69,-58.0
+37,Bushwick South,Brooklyn,citi_bike,167972,62.86,32.36,-48.5
+7,Astoria,Queens,citi_bike,165556,62.67,30.93,-50.6
+41,Central Harlem,Manhattan,citi_bike,165049,62.59,27.95,-55.3
+263,Yorkville West,Manhattan,citi_bike,163976,59.09,25.68,-56.5
+125,Hudson Sq,Manhattan,citi_bike,163595,64.38,26.59,-58.7
+87,Financial District North,Manhattan,citi_bike,161886,65.58,29.76,-54.6
+233,UN/Turtle Bay South,Manhattan,citi_bike,159374,60.89,26.86,-55.9
+75,East Harlem South,Manhattan,citi_bike,155534,57.84,27.37,-52.7
+100,Garment District,Manhattan,citi_bike,154102,56.36,25.64,-54.5
+114,Greenwich Village South,Manhattan,citi_bike,151872,56.94,25.96,-54.4
+224,Stuy Town/Peter Cooper Village,Manhattan,citi_bike,151130,53.94,26.85,-50.2
+74,East Harlem North,Manhattan,citi_bike,150769,55.28,26.26,-52.5
+80,East Williamsburg,Brooklyn,citi_bike,148585,56.18,27.37,-51.3
+17,Bedford,Brooklyn,citi_bike,144040,55.26,28.14,-49.1
+238,Upper West Side North,Manhattan,citi_bike,142806,53.45,23.75,-55.6
+142,Lincoln Square East,Manhattan,citi_bike,140200,53.25,23.28,-56.3
+33,Brooklyn Heights,Brooklyn,citi_bike,139776,54.28,27.12,-50.0
+151,Manhattan Valley,Manhattan,citi_bike,131677,51.26,20.75,-59.5
+4,Alphabet City,Manhattan,citi_bike,130861,48.56,23.82,-51.0
+25,Boerum Hill,Brooklyn,citi_bike,130352,51.4,26.22,-49.0
+42,Central Harlem North,Manhattan,citi_bike,126504,47.58,22.45,-52.8
+49,Clinton Hill,Brooklyn,citi_bike,126344,49.29,24.79,-49.7
+164,Midtown South,Manhattan,citi_bike,123525,46.8,22.49,-51.9
+229,Sutton Place/Turtle Bay North,Manhattan,citi_bike,120562,45.4,20.41,-55.1
+50,Clinton West,Manhattan,citi_bike,118744,48.02,21.22,-55.8
+230,Times Sq/Theatre District,Manhattan,citi_bike,117927,43.35,21.17,-51.2
+162,Midtown East,Manhattan,citi_bike,109988,42.21,20.81,-50.7
+236,Upper East Side North,Manhattan,citi_bike,106990,41.05,17.16,-58.2
+145,Long Island City/Hunters Point,Queens,citi_bike,106303,41.95,18.26,-56.5
+189,Prospect Heights,Brooklyn,citi_bike,101895,39.34,21.61,-45.1
+161,Midtown Center,Manhattan,citi_bike,99377,37.83,19.81,-47.6
+66,DUMBO/Vinegar Hill,Brooklyn,citi_bike,97307,39.76,17.58,-55.8
+36,Bushwick North,Brooklyn,citi_bike,96688,35.21,18.09,-48.6
+61,Crown Heights North,Brooklyn,citi_bike,95525,37.58,19.59,-47.9
+45,Chinatown,Manhattan,citi_bike,94780,35.34,18.17,-48.6
+65,Downtown Brooklyn/MetroTech,Brooklyn,citi_bike,90578,34.84,17.19,-50.7
+190,Prospect Park,Brooklyn,citi_bike,86621,36.45,14.92,-59.1
+166,Morningside Heights,Manhattan,citi_bike,84555,32.22,14.43,-55.2
+211,SoHo,Manhattan,citi_bike,79476,30.94,14.47,-53.2
+223,Steinway,Queens,citi_bike,77812,31.34,14.04,-55.2
+40,Carroll Gardens,Brooklyn,citi_bike,73374,28.89,14.25,-50.7
+262,Yorkville East,Manhattan,citi_bike,68417,24.56,11.56,-52.9
+237,Upper East Side South,Manhattan,citi_bike,64134,24.25,10.23,-57.8
+140,Lenox Hill East,Manhattan,citi_bike,63517,22.24,10.83,-51.3
+244,Washington Heights South,Manhattan,citi_bike,62073,23.82,11.31,-52.5
+116,Hamilton Heights,Manhattan,citi_bike,61252,23.12,10.43,-54.9
+261,World Trade Center,Manhattan,citi_bike,60410,25.33,10.83,-57.2
+179,Old Astoria,Queens,citi_bike,59103,22.14,10.49,-52.6
+146,Long Island City/Queens Plaza,Queens,citi_bike,54810,21.05,9.59,-54.4
+225,Stuyvesant Heights,Brooklyn,citi_bike,54408,21.14,11.43,-45.9
+24,Bloomingdale,Manhattan,citi_bike,48977,18.08,8.42,-53.4
+106,Gowanus,Brooklyn,citi_bike,46623,17.91,9.77,-45.5
+168,Mott Haven/Port Morris,Bronx,citi_bike,45133,17.53,8.39,-52.2
+34,Brooklyn Navy Yard,Brooklyn,citi_bike,43884,17.09,9.11,-46.7
+152,Manhattanville,Manhattan,citi_bike,43001,17.57,6.69,-61.9
+228,Sunset Park West,Brooklyn,citi_bike,42097,18.31,9.24,-49.5
+54,Columbia Street,Brooklyn,citi_bike,41355,17.23,6.93,-59.8
+195,Red Hook,Brooklyn,citi_bike,40760,16.29,8.35,-48.7
+198,Ridgewood,Queens,citi_bike,38795,14.35,7.47,-48.0
+247,West Concourse,Bronx,citi_bike,35551,14.15,6.58,-53.5
+88,Financial District South,Manhattan,citi_bike,31900,13.38,5.52,-58.8
+209,Seaport,Manhattan,citi_bike,31277,12.11,5.44,-55.1
+52,Cobble Hill,Brooklyn,citi_bike,30463,11.82,5.65,-52.2
+69,East Concourse/Concourse Village,Bronx,citi_bike,29152,11.2,5.71,-49.1
+202,Roosevelt Island,Manhattan,citi_bike,28245,12.14,3.88,-68.0
+159,Melrose South,Bronx,citi_bike,28051,10.75,5.71,-46.9
+243,Washington Heights North,Manhattan,citi_bike,26978,12.33,5.14,-58.3
+193,Queensbridge/Ravenswood,Queens,citi_bike,26232,10.12,4.82,-52.4
+188,Prospect-Lefferts Gardens,Brooklyn,citi_bike,24234,9.4,4.18,-55.5
+257,Windsor Terrace,Brooklyn,citi_bike,23369,10.68,5.14,-51.9
+62,Crown Heights South,Brooklyn,citi_bike,19882,7.95,4.07,-48.8
+194,Randalls Island,Manhattan,citi_bike,17566,7.77,2.33,-70.0
+103,Governor's Island/Ellis Island/Liberty Island,Manhattan,citi_bike,17211,9.62,2.4,-75.1
+103,Governor's Island/Ellis Island/Liberty Island,Manhattan,citi_bike,17211,9.62,2.4,-75.1
+103,Governor's Island/Ellis Island/Liberty Island,Manhattan,citi_bike,17211,9.62,2.4,-75.1
+226,Sunnyside,Queens,citi_bike,16695,6.71,3.03,-54.9
+8,Astoria Park,Queens,citi_bike,16531,6.95,1.99,-71.3
+227,Sunset Park East,Brooklyn,citi_bike,15427,6.94,3.79,-45.4
+167,Morrisania/Melrose,Bronx,citi_bike,14912,5.87,3.05,-48.1
+119,Highbridge,Bronx,citi_bike,13475,5.42,2.78,-48.7
+47,Claremont/Bathgate,Bronx,citi_bike,13181,5.13,2.52,-50.9
+217,South Williamsburg,Brooklyn,citi_bike,12131,4.44,2.17,-51.1
+177,Ocean Hill,Brooklyn,citi_bike,12050,4.51,2.41,-46.5
+12,Battery Park,Manhattan,citi_bike,11491,5.21,1.67,-68.0
+89,Flatbush/Ditmas Park,Brooklyn,citi_bike,11047,5.29,2.24,-57.6
+235,University Heights/Morris Heights,Bronx,citi_bike,10651,4.92,2.36,-51.9
+127,Inwood,Manhattan,citi_bike,10537,5.05,1.98,-60.7
+147,Longwood,Bronx,citi_bike,10257,3.97,2.09,-47.3
+133,Kensington,Brooklyn,citi_bike,9679,4.71,2.14,-54.5
+126,Hunts Point,Bronx,citi_bike,9468,3.69,1.94,-47.5
+60,Crotona Park East,Bronx,citi_bike,9042,3.68,1.65,-55.4
+260,Woodside,Queens,citi_bike,8429,3.66,1.46,-60.1
+120,Highbridge Park,Manhattan,citi_bike,8143,3.61,1.36,-62.3
+18,Bedford Park,Bronx,citi_bike,7981,3.61,1.78,-50.7
+169,Mount Hope,Bronx,citi_bike,7606,3.32,1.66,-49.9
+111,Green-Wood Cemetery,Brooklyn,citi_bike,7064,3.18,1.49,-53.0
+128,Inwood Hill Park,Manhattan,citi_bike,5669,2.91,1.06,-63.4
+14,Bay Ridge,Brooklyn,citi_bike,4443,2.1,0.85,-59.5
+136,Kingsbridge Heights,Bronx,citi_bike,4252,2.0,0.89,-55.3
+241,Van Cortlandt Village,Bronx,citi_bike,3919,1.89,0.9,
+59,Crotona Park,Bronx,citi_bike,3869,1.55,0.57,
+94,Fordham South,Bronx,citi_bike,3736,1.73,0.87,
+174,Norwood,Bronx,citi_bike,3137,1.52,0.82,
+20,Belmont,Bronx,citi_bike,2143,0.98,0.49,
+26,Borough Park,Brooklyn,citi_bike,848,0.44,0.19,
+74,East Harlem North,Manhattan,green_taxi,52866,15.78,13.61,-13.7
+75,East Harlem South,Manhattan,green_taxi,48524,14.76,14.62,-1.0
+41,Central Harlem,Manhattan,green_taxi,29951,8.98,7.66,-14.6
+42,Central Harlem North,Manhattan,green_taxi,20842,5.99,5.03,-16.0
+244,Washington Heights South,Manhattan,green_taxi,17415,4.53,4.28,-5.5
+95,Forest Hills,Queens,green_taxi,15668,4.6,4.66,1.3
+166,Morningside Heights,Manhattan,green_taxi,15127,4.77,4.15,-13.1
+97,Fort Greene,Brooklyn,green_taxi,11168,3.08,3.52,14.2
+65,Downtown Brooklyn/MetroTech,Brooklyn,green_taxi,10085,2.98,3.21,7.7
+7,Astoria,Queens,green_taxi,8990,2.9,2.57,-11.4
+43,Central Park,Manhattan,green_taxi,8791,2.64,2.43,-7.8
+61,Crown Heights North,Brooklyn,green_taxi,8404,2.35,2.29,-2.4
+82,Elmhurst,Queens,green_taxi,8003,2.32,2.5,7.7
+116,Hamilton Heights,Manhattan,green_taxi,7868,2.25,1.69,-25.1
+130,Jamaica,Queens,green_taxi,6469,1.63,1.71,
+33,Brooklyn Heights,Brooklyn,green_taxi,6273,2.03,1.95,-3.8
+25,Boerum Hill,Brooklyn,green_taxi,5540,1.6,1.45,
+188,Prospect-Lefferts Gardens,Brooklyn,green_taxi,5301,1.42,1.3,
+129,Jackson Heights,Queens,green_taxi,5014,1.29,1.29,
+76,East New York,Brooklyn,green_taxi,4983,1.35,1.22,
+181,Park Slope,Brooklyn,green_taxi,4857,1.43,1.47,
+242,Van Nest/Morris Park,Bronx,green_taxi,4636,1.39,1.16,
+213,Soundview/Castle Hill,Bronx,green_taxi,4332,1.2,1.08,
+152,Manhattanville,Manhattan,green_taxi,4155,1.17,0.93,
+51,Co-Op City,Bronx,green_taxi,4015,1.16,0.94,
+17,Bedford,Brooklyn,green_taxi,3984,1.06,0.87,
+39,Canarsie,Brooklyn,green_taxi,3908,1.01,0.91,
+89,Flatbush/Ditmas Park,Brooklyn,green_taxi,3859,1.04,0.88,
+197,Richmond Hill,Queens,green_taxi,3843,1.1,0.99,
+35,Brownsville,Brooklyn,green_taxi,3771,1.0,0.9,
+225,Stuyvesant Heights,Brooklyn,green_taxi,3738,1.02,0.93,
+69,East Concourse/Concourse Village,Bronx,green_taxi,3708,0.98,0.96,
+159,Melrose South,Bronx,green_taxi,3502,0.99,0.9,
+196,Rego Park,Queens,green_taxi,3439,1.05,1.02,
+49,Clinton Hill,Brooklyn,green_taxi,3371,0.89,0.81,
+134,Kew Gardens,Queens,green_taxi,3228,0.98,1.03,
+247,West Concourse,Bronx,green_taxi,3197,0.84,0.65,
+168,Mott Haven/Port Morris,Bronx,green_taxi,3165,0.89,0.69,
+72,East Flatbush/Remsen Village,Brooklyn,green_taxi,3111,0.81,0.66,
+243,Washington Heights North,Manhattan,green_taxi,3087,0.81,0.69,
+52,Cobble Hill,Brooklyn,green_taxi,2916,0.79,0.79,
+254,Williamsbridge/Olinville,Bronx,green_taxi,2885,0.81,0.57,
+235,University Heights/Morris Heights,Bronx,green_taxi,2873,0.75,0.64,
+14,Bay Ridge,Brooklyn,green_taxi,2756,0.75,0.63,
+55,Coney Island,Brooklyn,green_taxi,2736,0.75,0.58,
+71,East Flatbush/Farragut,Brooklyn,green_taxi,2708,0.69,0.49,
+174,Norwood,Bronx,green_taxi,2683,0.71,0.58,
+91,Flatlands,Brooklyn,green_taxi,2650,0.72,0.6,
+260,Woodside,Queens,green_taxi,2527,0.8,0.63,
+226,Sunnyside,Queens,green_taxi,2495,0.7,0.59,
+169,Mount Hope,Bronx,green_taxi,2422,0.63,0.47,
+47,Claremont/Bathgate,Bronx,green_taxi,2375,0.62,0.58,
+24,Bloomingdale,Manhattan,green_taxi,2345,0.78,0.65,
+62,Crown Heights South,Brooklyn,green_taxi,2261,0.57,0.59,
+136,Kingsbridge Heights,Bronx,green_taxi,2246,0.59,0.49,
+167,Morrisania/Melrose,Bronx,green_taxi,2231,0.56,0.49,
+119,Highbridge,Bronx,green_taxi,2197,0.57,0.43,
+127,Inwood,Manhattan,green_taxi,2090,0.48,0.46,
+236,Upper East Side North,Manhattan,green_taxi,2073,0.72,0.91,
+26,Borough Park,Brooklyn,green_taxi,2027,0.58,0.59,
+205,Saint Albans,Queens,green_taxi,2010,0.58,0.46,
+182,Parkchester,Bronx,green_taxi,1987,0.54,0.51,
+228,Sunset Park West,Brooklyn,green_taxi,1984,0.56,0.44,
+185,Pelham Parkway,Bronx,green_taxi,1983,0.55,0.51,
+177,Ocean Hill,Brooklyn,green_taxi,1978,0.54,0.45,
+18,Bedford Park,Bronx,green_taxi,1944,0.52,0.42,
+215,South Jamaica,Queens,green_taxi,1908,0.53,0.42,
+10,Baisley Park,Queens,green_taxi,1835,0.51,0.41,
+179,Old Astoria,Queens,green_taxi,1833,0.54,0.46,
+78,East Tremont,Bronx,green_taxi,1797,0.46,0.28,
+37,Bushwick South,Brooklyn,green_taxi,1793,0.49,0.41,
+220,Spuyten Duyvil/Kingsbridge,Bronx,green_taxi,1759,0.49,0.4,
+92,Flushing,Queens,green_taxi,1684,0.47,0.4,
+165,Midwood,Brooklyn,green_taxi,1668,0.48,0.41,
+241,Van Cortlandt Village,Bronx,green_taxi,1576,0.4,0.3,
+223,Steinway,Queens,green_taxi,1568,0.48,0.38,
+155,Marine Park/Mill Basin,Brooklyn,green_taxi,1536,0.41,0.38,
+212,Soundview/Bruckner,Bronx,green_taxi,1505,0.4,0.32,
+210,Sheepshead Bay,Brooklyn,green_taxi,1498,0.43,0.35,
+85,Erasmus,Brooklyn,green_taxi,1486,0.42,0.29,
+222,Starrett City,Brooklyn,green_taxi,1477,0.44,0.33,
+77,East New York/Pennsylvania Avenue,Brooklyn,green_taxi,1472,0.39,0.46,
+216,South Ozone Park,Queens,green_taxi,1454,0.42,0.36,
+56,Corona,Queens,green_taxi,1448,0.41,0.37,
+56,Corona,Queens,green_taxi,1448,0.41,0.37,
+218,Springfield Gardens North,Queens,green_taxi,1420,0.4,0.31,
+81,Eastchester,Bronx,green_taxi,1409,0.38,0.31,
+121,Hillcrest/Pomonok,Queens,green_taxi,1389,0.38,0.31,
+117,Hammels/Arverne,Queens,green_taxi,1377,0.39,0.35,
+22,Bensonhurst West,Brooklyn,green_taxi,1376,0.39,0.23,
+32,Bronxdale,Bronx,green_taxi,1358,0.37,0.25,
+208,Schuylerville/Edgewater Park,Bronx,green_taxi,1298,0.38,0.29,
+250,Westchester Village/Unionport,Bronx,green_taxi,1295,0.35,0.25,
+83,Elmhurst/Maspeth,Queens,green_taxi,1289,0.37,0.34,
+189,Prospect Heights,Brooklyn,green_taxi,1257,0.36,0.44,
+123,Homecrest,Brooklyn,green_taxi,1232,0.34,0.31,
+140,Lenox Hill East,Manhattan,green_taxi,1231,0.39,0.29,
+227,Sunset Park East,Brooklyn,green_taxi,1216,0.3,0.31,
+191,Queens Village,Queens,green_taxi,1213,0.32,0.32,
+193,Queensbridge/Ravenswood,Queens,green_taxi,1201,0.36,0.35,
+3,Allerton/Pelham Gardens,Bronx,green_taxi,1161,0.31,0.27,
+106,Gowanus,Brooklyn,green_taxi,1142,0.32,0.31,
+259,Woodlawn/Wakefield,Bronx,green_taxi,1134,0.33,0.24,
+131,Jamaica Estates,Queens,green_taxi,1130,0.31,0.23,
+20,Belmont,Bronx,green_taxi,1112,0.3,0.26,
+86,Far Rockaway,Queens,green_taxi,1105,0.36,0.33,
+29,Brighton Beach,Brooklyn,green_taxi,1095,0.32,0.25,
+147,Longwood,Bronx,green_taxi,1094,0.3,0.22,
+108,Gravesend,Brooklyn,green_taxi,1082,0.3,0.28,
+66,DUMBO/Vinegar Hill,Brooklyn,green_taxi,1068,0.35,0.35,
+248,West Farms/Bronx River,Bronx,green_taxi,1058,0.27,0.23,
+94,Fordham South,Bronx,green_taxi,1033,0.28,0.21,
+28,Briarwood/Jamaica Hills,Queens,green_taxi,1030,0.3,0.23,
+126,Hunts Point,Bronx,green_taxi,1023,0.24,0.19,
+263,Yorkville West,Manhattan,green_taxi,962,0.3,0.2,
+146,Long Island City/Queens Plaza,Queens,green_taxi,952,0.28,0.29,
+21,Bensonhurst East,Brooklyn,green_taxi,927,0.27,0.24,
+60,Crotona Park East,Bronx,green_taxi,925,0.25,0.22,
+173,North Corona,Queens,green_taxi,894,0.24,0.24,
+36,Bushwick North,Brooklyn,green_taxi,882,0.23,0.24,
+122,Hollis,Queens,green_taxi,866,0.21,0.17,
+145,Long Island City/Hunters Point,Queens,green_taxi,843,0.27,0.26,
+80,East Williamsburg,Brooklyn,green_taxi,836,0.19,0.2,
+133,Kensington,Brooklyn,green_taxi,812,0.24,0.2,
+137,Kips Bay,Manhattan,green_taxi,812,0.25,0.24,
+256,Williamsburg (South Side),Brooklyn,green_taxi,810,0.24,0.25,
+149,Madison,Brooklyn,green_taxi,801,0.23,0.14,
+255,Williamsburg (North Side),Brooklyn,green_taxi,796,0.21,0.29,
+135,Kew Gardens Hills,Queens,green_taxi,790,0.22,0.16,
+139,Laurelton,Queens,green_taxi,789,0.21,0.23,
+102,Glendale,Queens,green_taxi,767,0.21,0.19,
+63,Cypress Hills,Brooklyn,green_taxi,757,0.19,0.15,
+40,Carroll Gardens,Brooklyn,green_taxi,750,0.23,0.26,
+11,Bath Beach,Brooklyn,green_taxi,716,0.21,0.18,
+198,Ridgewood,Queens,green_taxi,703,0.21,0.23,
+67,Dyker Heights,Brooklyn,green_taxi,693,0.2,0.2,
+200,Riverdale/North Riverdale/Fieldston,Bronx,green_taxi,686,0.21,0.12,
+183,Pelham Bay,Bronx,green_taxi,645,0.18,0.13,
+258,Woodhaven,Queens,green_taxi,634,0.18,0.16,
+70,East Elmhurst,Queens,green_taxi,608,0.15,0.1,
+195,Red Hook,Brooklyn,green_taxi,606,0.16,0.16,
+112,Greenpoint,Brooklyn,green_taxi,589,0.16,0.19,
+153,Marble Hill,Manhattan,green_taxi,584,0.13,0.11,
+151,Manhattan Valley,Manhattan,green_taxi,572,0.16,0.12,
+219,Springfield Gardens South,Queens,green_taxi,571,0.16,0.11,
+160,Middle Village,Queens,green_taxi,514,0.15,0.14,
+170,Murray Hill,Manhattan,green_taxi,506,0.15,0.11,
+38,Cambria Heights,Queens,green_taxi,498,0.13,0.13,
+93,Flushing Meadows-Corona Park,Queens,green_taxi,495,0.18,0.22,
+257,Windsor Terrace,Brooklyn,green_taxi,494,0.14,0.07,
+9,Auburndale,Queens,green_taxi,489,0.13,0.11,
+150,Manhattan Beach,Brooklyn,green_taxi,479,0.15,0.12,
+157,Maspeth,Queens,green_taxi,479,0.13,0.13,
+19,Bellerose,Queens,green_taxi,460,0.11,0.09,
+16,Bayside,Queens,green_taxi,446,0.11,0.16,
+23,Bloomfield/Emerson Hill,Staten Island,green_taxi,427,0.08,0.06,
+238,Upper West Side North,Manhattan,green_taxi,414,0.14,0.09,
+201,Rockaway Park,Queens,green_taxi,409,0.12,0.08,
+171,Murray Hill-Queens,Queens,green_taxi,404,0.11,0.07,
+203,Rosedale,Queens,green_taxi,402,0.11,0.08,
+192,Queensboro Hill,Queens,green_taxi,401,0.11,0.1,
+124,Howard Beach,Queens,green_taxi,398,0.13,0.11,
+217,South Williamsburg,Brooklyn,green_taxi,362,0.1,0.11,
+98,Fresh Meadows,Queens,green_taxi,346,0.09,0.1,
+232,Two Bridges/Seward Park,Manhattan,green_taxi,342,0.09,0.09,
+141,Lenox Hill West,Manhattan,green_taxi,330,0.1,0.08,
+107,Gramercy,Manhattan,green_taxi,315,0.09,0.08,
+240,Van Cortlandt Park,Bronx,green_taxi,305,0.08,0.06,
+68,East Chelsea,Manhattan,green_taxi,262,0.07,0.06,
+237,Upper East Side South,Manhattan,green_taxi,255,0.08,0.05,
+46,City Island,Bronx,green_taxi,244,0.08,0.08,
+48,Clinton East,Manhattan,green_taxi,244,0.07,0.06,
+178,Ocean Parkway South,Brooklyn,green_taxi,242,0.07,0.06,
+128,Inwood Hill Park,Manhattan,green_taxi,232,0.05,0.03,
+190,Prospect Park,Brooklyn,green_taxi,226,0.08,0.09,
+252,Whitestone,Queens,green_taxi,211,0.06,0.04,
+234,Union Sq,Manhattan,green_taxi,203,0.07,0.06,
+142,Lincoln Square East,Manhattan,green_taxi,197,0.06,0.06,
+202,Roosevelt Island,Manhattan,green_taxi,193,0.06,0.02,
+231,TriBeCa/Civic Center,Manhattan,green_taxi,192,0.05,0.06,
+262,Yorkville East,Manhattan,green_taxi,191,0.06,0.04,
+101,Glen Oaks,Queens,green_taxi,190,0.05,0.04,
+31,Bronx Park,Bronx,green_taxi,184,0.06,0.04,
+53,College Point,Queens,green_taxi,182,0.05,0.05,
+233,UN/Turtle Bay South,Manhattan,green_taxi,180,0.06,0.04,
+161,Midtown Center,Manhattan,green_taxi,178,0.05,0.04,
+15,Bay Terrace/Fort Totten,Queens,green_taxi,177,0.05,0.03,
+180,Ozone Park,Queens,green_taxi,174,0.06,0.04,
+162,Midtown East,Manhattan,green_taxi,172,0.05,0.05,
+45,Chinatown,Manhattan,green_taxi,171,0.05,0.04,
+156,Mariners Harbor,Staten Island,green_taxi,162,0.06,0.08,
+207,Saint Michaels Cemetery/Woodside,Queens,green_taxi,160,0.05,0.05,
+229,Sutton Place/Turtle Bay North,Manhattan,green_taxi,158,0.04,0.06,
+90,Flatiron,Manhattan,green_taxi,158,0.05,0.04,
+50,Clinton West,Manhattan,green_taxi,158,0.05,0.03,
+175,Oakland Gardens,Queens,green_taxi,156,0.05,0.04,
+34,Brooklyn Navy Yard,Brooklyn,green_taxi,155,0.06,0.04,
+143,Lincoln Square West,Manhattan,green_taxi,150,0.04,0.03,
+164,Midtown South,Manhattan,green_taxi,148,0.05,0.04,
+4,Alphabet City,Manhattan,green_taxi,144,0.04,0.01,
+239,Upper West Side South,Manhattan,green_taxi,143,0.05,0.05,
+87,Financial District North,Manhattan,green_taxi,141,0.04,0.04,
+186,Penn Station/Madison Sq West,Manhattan,green_taxi,140,0.04,0.06,
+115,Grymes Hill/Clifton,Staten Island,green_taxi,140,0.04,0.03,
+79,East Village,Manhattan,green_taxi,132,0.04,0.05,
+100,Garment District,Manhattan,green_taxi,130,0.04,0.04,
+64,Douglaston,Queens,green_taxi,130,0.04,0.02,
+54,Columbia Street,Brooklyn,green_taxi,127,0.04,0.02,
+73,East Flushing,Queens,green_taxi,126,0.04,0.01,
+184,Pelham Bay Park,Bronx,green_taxi,114,0.04,0.02,
+113,Greenwich Village North,Manhattan,green_taxi,114,0.03,0.04,
+120,Highbridge Park,Manhattan,green_taxi,102,0.02,0.02,
+163,Midtown North,Manhattan,green_taxi,100,0.03,0.03,
+132,JFK Airport,Queens,green_taxi,98,0.03,0.02,
+5,Arden Heights,Staten Island,green_taxi,96,0.04,0.05,
+224,Stuy Town/Peter Cooper Village,Manhattan,green_taxi,93,0.03,0.02,
+209,Seaport,Manhattan,green_taxi,91,0.02,0.04,
+88,Financial District South,Manhattan,green_taxi,83,0.02,0.03,
+249,West Village,Manhattan,green_taxi,81,0.03,0.01,
+230,Times Sq/Theatre District,Manhattan,green_taxi,81,0.03,0.03,
+246,West Chelsea/Hudson Yards,Manhattan,green_taxi,78,0.02,0.01,
+148,Lower East Side,Manhattan,green_taxi,75,0.02,0.02,
+144,Little Italy/NoLiTa,Manhattan,green_taxi,73,0.02,0.01,
+58,Country Club,Bronx,green_taxi,69,0.02,0.03,
+96,Forest Park/Highland Park,Queens,green_taxi,69,0.02,0.02,
+194,Randalls Island,Manhattan,green_taxi,63,0.02,0.02,
+206,Saint George/New Brighton,Staten Island,green_taxi,62,0.02,0.03,
+59,Crotona Park,Bronx,green_taxi,60,0.02,0.01,
+154,Marine Park/Floyd Bennett Field,Brooklyn,green_taxi,58,0.02,0.02,
+261,World Trade Center,Manhattan,green_taxi,56,0.01,0.01,
+253,Willets Point,Queens,green_taxi,40,0.01,0.0,
+118,Heartland Village/Todt Hill,Staten Island,green_taxi,40,0.01,0.01,
+138,LaGuardia Airport,Queens,green_taxi,40,0.01,0.01,
+221,Stapleton,Staten Island,green_taxi,36,0.01,0.02,
+13,Battery Park City,Manhattan,green_taxi,30,0.01,0.01,
+44,Charleston/Tottenville,Staten Island,green_taxi,29,0.01,0.0,
+8,Astoria Park,Queens,green_taxi,28,0.01,0.0,
+27,Breezy Point/Fort Tilden/Riis Beach,Queens,green_taxi,25,0.01,0.0,
+211,SoHo,Manhattan,green_taxi,25,0.01,0.0,
+84,Eltingville/Annadale/Prince's Bay,Staten Island,green_taxi,23,0.0,0.0,
+114,Greenwich Village South,Manhattan,green_taxi,22,0.01,0.01,
+6,Arrochar/Fort Wadsworth,Staten Island,green_taxi,17,0.01,0.0,
+125,Hudson Sq,Manhattan,green_taxi,16,0.0,0.01,
+99,Freshkills Park,Staten Island,green_taxi,11,0.0,0.0,
+158,Meatpacking/West Village West,Manhattan,green_taxi,11,0.0,0.0,
+111,Green-Wood Cemetery,Brooklyn,green_taxi,11,0.0,0.0,
+187,Port Richmond,Staten Island,green_taxi,10,0.0,0.0,
+214,South Beach/Dongan Hills,Staten Island,green_taxi,9,0.0,0.0,
+30,Broad Channel,Queens,green_taxi,8,0.0,0.0,
+251,Westerleigh,Staten Island,green_taxi,5,0.0,0.01,
+109,Great Kills,Staten Island,green_taxi,5,0.0,0.0,
+172,New Dorp/Midland Beach,Staten Island,green_taxi,5,0.0,0.0,
+176,Oakwood,Staten Island,green_taxi,3,0.0,0.0,
+204,Rossville/Woodrow,Staten Island,green_taxi,2,0.0,0.0,
+2,Jamaica Bay,Queens,green_taxi,2,0.0,0.0,
+245,West Brighton,Staten Island,green_taxi,2,0.0,0.0,
+12,Battery Park,Manhattan,green_taxi,1,0.0,0.0,
+237,Upper East Side South,Manhattan,yellow_taxi,769401,260.67,242.01,-7.2
+236,Upper East Side North,Manhattan,yellow_taxi,726170,239.55,223.25,-6.8
+161,Midtown Center,Manhattan,yellow_taxi,492594,168.5,162.59,-3.5
+186,Penn Station/Madison Sq West,Manhattan,yellow_taxi,490381,153.98,149.82,-2.7
+170,Murray Hill,Manhattan,yellow_taxi,468370,153.23,149.14,-2.7
+142,Lincoln Square East,Manhattan,yellow_taxi,468307,157.06,160.89,2.4
+239,Upper West Side South,Manhattan,yellow_taxi,465623,152.34,153.51,0.8
+141,Lenox Hill West,Manhattan,yellow_taxi,462482,145.66,145.18,-0.3
+162,Midtown East,Manhattan,yellow_taxi,442315,146.26,141.96,-2.9
+132,JFK Airport,Queens,yellow_taxi,402272,127.27,129.82,2.0
+234,Union Sq,Manhattan,yellow_taxi,394187,129.7,130.77,0.8
+48,Clinton East,Manhattan,yellow_taxi,387996,111.45,116.99,5.0
+238,Upper West Side North,Manhattan,yellow_taxi,386763,122.07,114.94,-5.8
+263,Yorkville West,Manhattan,yellow_taxi,378815,115.32,116.36,0.9
+140,Lenox Hill East,Manhattan,yellow_taxi,370462,115.35,115.52,0.1
+107,Gramercy,Manhattan,yellow_taxi,361748,113.28,112.26,-0.9
+163,Midtown North,Manhattan,yellow_taxi,351955,120.56,123.1,2.1
+79,East Village,Manhattan,yellow_taxi,342465,95.0,105.47,11.0
+229,Sutton Place/Turtle Bay North,Manhattan,yellow_taxi,337945,110.25,106.01,-3.8
+68,East Chelsea,Manhattan,yellow_taxi,324214,100.43,100.82,0.4
+249,West Village,Manhattan,yellow_taxi,288543,85.02,84.32,-0.8
+164,Midtown South,Manhattan,yellow_taxi,282096,92.35,93.9,1.7
+90,Flatiron,Manhattan,yellow_taxi,277546,84.47,84.39,-0.1
+230,Times Sq/Theatre District,Manhattan,yellow_taxi,275144,90.46,98.82,9.2
+43,Central Park,Manhattan,yellow_taxi,275124,95.7,78.38,-18.1
+138,LaGuardia Airport,Queens,yellow_taxi,254836,92.92,85.25,-8.3
+137,Kips Bay,Manhattan,yellow_taxi,251400,70.84,75.91,7.1
+100,Garment District,Manhattan,yellow_taxi,233158,70.96,66.92,-5.7
+262,Yorkville East,Manhattan,yellow_taxi,232436,75.2,66.76,-11.2
+113,Greenwich Village North,Manhattan,yellow_taxi,207729,67.15,64.99,-3.2
+143,Lincoln Square West,Manhattan,yellow_taxi,203651,66.74,65.57,-1.8
+233,UN/Turtle Bay South,Manhattan,yellow_taxi,200219,65.74,65.32,-0.6
+246,West Chelsea/Hudson Yards,Manhattan,yellow_taxi,190571,61.7,64.39,4.4
+151,Manhattan Valley,Manhattan,yellow_taxi,187500,58.31,55.48,-4.8
+75,East Harlem South,Manhattan,yellow_taxi,186395,52.32,53.3,1.9
+231,TriBeCa/Civic Center,Manhattan,yellow_taxi,174887,58.27,52.28,-10.3
+114,Greenwich Village South,Manhattan,yellow_taxi,144067,43.83,46.14,5.3
+50,Clinton West,Manhattan,yellow_taxi,106060,33.71,34.06,1.0
+148,Lower East Side,Manhattan,yellow_taxi,104696,26.49,29.41,11.0
+144,Little Italy/NoLiTa,Manhattan,yellow_taxi,100329,32.3,34.3,6.2
+166,Morningside Heights,Manhattan,yellow_taxi,94686,28.96,28.33,-2.2
+74,East Harlem North,Manhattan,yellow_taxi,89491,24.5,24.14,-1.5
+211,SoHo,Manhattan,yellow_taxi,86184,27.69,28.49,2.9
+41,Central Harlem,Manhattan,yellow_taxi,85097,24.2,23.98,-0.9
+158,Meatpacking/West Village West,Manhattan,yellow_taxi,80225,26.89,27.5,2.2
+87,Financial District North,Manhattan,yellow_taxi,67281,23.2,21.13,-8.9
+13,Battery Park City,Manhattan,yellow_taxi,66164,25.61,22.45,-12.3
+125,Hudson Sq,Manhattan,yellow_taxi,63122,19.73,18.85,-4.4
+24,Bloomingdale,Manhattan,yellow_taxi,61460,19.01,18.95,-0.3
+261,World Trade Center,Manhattan,yellow_taxi,52797,19.27,17.03,-11.6
+42,Central Harlem North,Manhattan,yellow_taxi,40911,11.03,10.67,-3.2
+88,Financial District South,Manhattan,yellow_taxi,33116,11.63,10.54,-9.3
+232,Two Bridges/Seward Park,Manhattan,yellow_taxi,31637,11.67,11.26,-3.5
+70,East Elmhurst,Queens,yellow_taxi,31533,10.19,8.78,-13.8
+244,Washington Heights South,Manhattan,yellow_taxi,27444,7.32,7.28,-0.5
+116,Hamilton Heights,Manhattan,yellow_taxi,24839,6.98,6.09,-12.7
+224,Stuy Town/Peter Cooper Village,Manhattan,yellow_taxi,24813,7.59,7.72,1.8
+209,Seaport,Manhattan,yellow_taxi,22383,7.51,6.84,-8.9
+152,Manhattanville,Manhattan,yellow_taxi,18330,5.1,4.9,-3.9
+45,Chinatown,Manhattan,yellow_taxi,17284,5.82,5.88,0.9
+4,Alphabet City,Manhattan,yellow_taxi,16121,4.54,4.92,8.3
+226,Sunnyside,Queens,yellow_taxi,15892,4.18,3.24,-22.4
+7,Astoria,Queens,yellow_taxi,13671,3.49,3.31,-5.1
+65,Downtown Brooklyn/MetroTech,Brooklyn,yellow_taxi,11942,3.82,3.41,-10.7
+97,Fort Greene,Brooklyn,yellow_taxi,10349,2.73,2.79,2.2
+33,Brooklyn Heights,Brooklyn,yellow_taxi,10033,3.19,2.72,-14.5
+146,Long Island City/Queens Plaza,Queens,yellow_taxi,9773,2.71,2.27,-16.3
+76,East New York,Brooklyn,yellow_taxi,9010,1.9,1.79,
+61,Crown Heights North,Brooklyn,yellow_taxi,8946,2.09,1.94,-7.3
+25,Boerum Hill,Brooklyn,yellow_taxi,8357,2.43,2.44,0.5
+181,Park Slope,Brooklyn,yellow_taxi,7885,2.08,2.08,-0.2
+188,Prospect-Lefferts Gardens,Brooklyn,yellow_taxi,6325,1.42,1.37,
+145,Long Island City/Hunters Point,Queens,yellow_taxi,6027,1.74,1.82,
+35,Brownsville,Brooklyn,yellow_taxi,5870,1.23,1.18,
+168,Mott Haven/Port Morris,Bronx,yellow_taxi,5658,1.37,1.22,
+256,Williamsburg (South Side),Brooklyn,yellow_taxi,5599,1.24,1.39,
+39,Canarsie,Brooklyn,yellow_taxi,5559,1.15,1.02,
+89,Flatbush/Ditmas Park,Brooklyn,yellow_taxi,5521,1.29,1.17,
+129,Jackson Heights,Queens,yellow_taxi,5437,1.3,1.2,
+225,Stuyvesant Heights,Brooklyn,yellow_taxi,5230,1.19,1.25,
+17,Bedford,Brooklyn,yellow_taxi,5100,1.18,1.14,
+193,Queensbridge/Ravenswood,Queens,yellow_taxi,4964,1.25,1.12,
+179,Old Astoria,Queens,yellow_taxi,4865,1.27,1.18,
+260,Woodside,Queens,yellow_taxi,4831,1.16,1.12,
+255,Williamsburg (North Side),Brooklyn,yellow_taxi,4636,1.05,1.24,
+243,Washington Heights North,Manhattan,yellow_taxi,4581,1.37,1.24,
+10,Baisley Park,Queens,yellow_taxi,4574,1.37,0.99,
+37,Bushwick South,Brooklyn,yellow_taxi,4538,0.95,0.89,
+49,Clinton Hill,Brooklyn,yellow_taxi,4328,1.11,1.06,
+223,Steinway,Queens,yellow_taxi,4240,1.18,1.07,
+159,Melrose South,Bronx,yellow_taxi,4121,0.87,0.84,
+247,West Concourse,Bronx,yellow_taxi,4073,1.03,0.93,
+52,Cobble Hill,Brooklyn,yellow_taxi,4031,1.36,1.06,
+213,Soundview/Castle Hill,Bronx,yellow_taxi,4027,0.89,0.68,
+82,Elmhurst,Queens,yellow_taxi,3976,0.89,0.77,
+95,Forest Hills,Queens,yellow_taxi,3943,1.0,0.89,
+130,Jamaica,Queens,yellow_taxi,3924,0.95,0.84,
+12,Battery Park,Manhattan,yellow_taxi,3915,1.74,1.1,
+228,Sunset Park West,Brooklyn,yellow_taxi,3908,0.95,1.0,
+242,Van Nest/Morris Park,Bronx,yellow_taxi,3852,0.86,0.69,
+51,Co-Op City,Bronx,yellow_taxi,3824,0.87,0.76,
+72,East Flatbush/Remsen Village,Brooklyn,yellow_taxi,3716,0.84,0.76,
+205,Saint Albans,Queens,yellow_taxi,3677,0.82,0.71,
+69,East Concourse/Concourse Village,Bronx,yellow_taxi,3661,0.86,0.92,
+197,Richmond Hill,Queens,yellow_taxi,3587,0.88,0.87,
+91,Flatlands,Brooklyn,yellow_taxi,3516,0.81,0.68,
+80,East Williamsburg,Brooklyn,yellow_taxi,3503,0.68,0.72,
+66,DUMBO/Vinegar Hill,Brooklyn,yellow_taxi,3491,1.19,1.07,
+216,South Ozone Park,Queens,yellow_taxi,3375,0.74,0.66,
+254,Williamsbridge/Olinville,Bronx,yellow_taxi,3230,0.7,0.61,
+55,Coney Island,Brooklyn,yellow_taxi,3218,0.79,0.61,
+47,Claremont/Bathgate,Bronx,yellow_taxi,3106,0.77,0.63,
+215,South Jamaica,Queens,yellow_taxi,3027,0.75,0.53,
+235,University Heights/Morris Heights,Bronx,yellow_taxi,3000,0.67,0.58,
+177,Ocean Hill,Brooklyn,yellow_taxi,2948,0.67,0.56,
+40,Carroll Gardens,Brooklyn,yellow_taxi,2918,0.92,0.67,
+112,Greenpoint,Brooklyn,yellow_taxi,2849,0.63,0.77,
+174,Norwood,Bronx,yellow_taxi,2843,0.58,0.68,
+71,East Flatbush/Farragut,Brooklyn,yellow_taxi,2832,0.65,0.57,
+14,Bay Ridge,Brooklyn,yellow_taxi,2807,0.68,0.59,
+218,Springfield Gardens North,Queens,yellow_taxi,2630,0.57,0.47,
+92,Flushing,Queens,yellow_taxi,2609,0.66,0.57,
+26,Borough Park,Brooklyn,yellow_taxi,2575,0.6,0.56,
+169,Mount Hope,Bronx,yellow_taxi,2473,0.6,0.5,
+127,Inwood,Manhattan,yellow_taxi,2471,0.61,0.59,
+167,Morrisania/Melrose,Bronx,yellow_taxi,2467,0.54,0.46,
+62,Crown Heights South,Brooklyn,yellow_taxi,2450,0.57,0.47,
+222,Starrett City,Brooklyn,yellow_taxi,2441,0.59,0.43,
+189,Prospect Heights,Brooklyn,yellow_taxi,2419,0.66,0.7,
+155,Marine Park/Mill Basin,Brooklyn,yellow_taxi,2395,0.52,0.45,
+165,Midwood,Brooklyn,yellow_taxi,2363,0.57,0.45,
+78,East Tremont,Bronx,yellow_taxi,2276,0.45,0.44,
+196,Rego Park,Queens,yellow_taxi,2275,0.58,0.47,
+77,East New York/Pennsylvania Avenue,Brooklyn,yellow_taxi,2256,0.49,0.43,
+210,Sheepshead Bay,Brooklyn,yellow_taxi,2217,0.57,0.37,
+219,Springfield Gardens South,Queens,yellow_taxi,2214,0.51,0.48,
+136,Kingsbridge Heights,Bronx,yellow_taxi,2132,0.47,0.53,
+36,Bushwick North,Brooklyn,yellow_taxi,2103,0.41,0.41,
+182,Parkchester,Bronx,yellow_taxi,2094,0.43,0.35,
+119,Highbridge,Bronx,yellow_taxi,2093,0.46,0.51,
+18,Bedford Park,Bronx,yellow_taxi,2001,0.44,0.36,
+220,Spuyten Duyvil/Kingsbridge,Bronx,yellow_taxi,1950,0.52,0.52,
+85,Erasmus,Brooklyn,yellow_taxi,1884,0.4,0.31,
+22,Bensonhurst West,Brooklyn,yellow_taxi,1824,0.4,0.4,
+56,Corona,Queens,yellow_taxi,1753,0.41,0.38,
+56,Corona,Queens,yellow_taxi,1753,0.41,0.38,
+248,West Farms/Bronx River,Bronx,yellow_taxi,1737,0.4,0.36,
+81,Eastchester,Bronx,yellow_taxi,1732,0.36,0.37,
+121,Hillcrest/Pomonok,Queens,yellow_taxi,1727,0.42,0.31,
+185,Pelham Parkway,Bronx,yellow_taxi,1722,0.34,0.4,
+123,Homecrest,Brooklyn,yellow_taxi,1693,0.41,0.39,
+250,Westchester Village/Unionport,Bronx,yellow_taxi,1678,0.35,0.31,
+63,Cypress Hills,Brooklyn,yellow_taxi,1639,0.32,0.29,
+135,Kew Gardens Hills,Queens,yellow_taxi,1629,0.36,0.29,
+32,Bronxdale,Bronx,yellow_taxi,1626,0.34,0.28,
+149,Madison,Brooklyn,yellow_taxi,1624,0.38,0.32,
+212,Soundview/Bruckner,Bronx,yellow_taxi,1615,0.29,0.28,
+139,Laurelton,Queens,yellow_taxi,1607,0.4,0.29,
+117,Hammels/Arverne,Queens,yellow_taxi,1597,0.41,0.39,
+28,Briarwood/Jamaica Hills,Queens,yellow_taxi,1556,0.37,0.29,
+198,Ridgewood,Queens,yellow_taxi,1555,0.37,0.33,
+259,Woodlawn/Wakefield,Bronx,yellow_taxi,1545,0.34,0.36,
+208,Schuylerville/Edgewater Park,Bronx,yellow_taxi,1535,0.36,0.32,
+131,Jamaica Estates,Queens,yellow_taxi,1532,0.39,0.27,
+191,Queens Village,Queens,yellow_taxi,1526,0.34,0.36,
+106,Gowanus,Brooklyn,yellow_taxi,1503,0.37,0.4,
+134,Kew Gardens,Queens,yellow_taxi,1501,0.42,0.4,
+241,Van Cortlandt Village,Bronx,yellow_taxi,1485,0.37,0.29,
+86,Far Rockaway,Queens,yellow_taxi,1481,0.39,0.31,
+29,Brighton Beach,Brooklyn,yellow_taxi,1402,0.33,0.3,
+227,Sunset Park East,Brooklyn,yellow_taxi,1279,0.31,0.27,
+147,Longwood,Bronx,yellow_taxi,1271,0.27,0.24,
+195,Red Hook,Brooklyn,yellow_taxi,1242,0.34,0.41,
+93,Flushing Meadows-Corona Park,Queens,yellow_taxi,1205,0.34,0.3,
+20,Belmont,Bronx,yellow_taxi,1188,0.28,0.24,
+3,Allerton/Pelham Gardens,Bronx,yellow_taxi,1187,0.26,0.22,
+126,Hunts Point,Bronx,yellow_taxi,1185,0.25,0.24,
+21,Bensonhurst East,Brooklyn,yellow_taxi,1179,0.28,0.27,
+133,Kensington,Brooklyn,yellow_taxi,1174,0.3,0.29,
+217,South Williamsburg,Brooklyn,yellow_taxi,1153,0.28,0.25,
+157,Maspeth,Queens,yellow_taxi,1150,0.31,0.23,
+258,Woodhaven,Queens,yellow_taxi,1145,0.27,0.21,
+108,Gravesend,Brooklyn,yellow_taxi,1137,0.28,0.24,
+83,Elmhurst/Maspeth,Queens,yellow_taxi,1110,0.27,0.25,
+60,Crotona Park East,Bronx,yellow_taxi,1092,0.25,0.24,
+16,Bayside,Queens,yellow_taxi,1080,0.28,0.27,
+94,Fordham South,Bronx,yellow_taxi,1061,0.24,0.25,
+203,Rosedale,Queens,yellow_taxi,1039,0.2,0.18,
+200,Riverdale/North Riverdale/Fieldston,Bronx,yellow_taxi,1033,0.27,0.2,
+171,Murray Hill-Queens,Queens,yellow_taxi,990,0.26,0.19,
+38,Cambria Heights,Queens,yellow_taxi,955,0.19,0.18,
+9,Auburndale,Queens,yellow_taxi,944,0.26,0.21,
+183,Pelham Bay,Bronx,yellow_taxi,929,0.2,0.17,
+124,Howard Beach,Queens,yellow_taxi,916,0.22,0.15,
+102,Glendale,Queens,yellow_taxi,879,0.19,0.16,
+257,Windsor Terrace,Brooklyn,yellow_taxi,854,0.2,0.24,
+202,Roosevelt Island,Manhattan,yellow_taxi,836,0.24,0.22,
+173,North Corona,Queens,yellow_taxi,788,0.16,0.15,
+64,Douglaston,Queens,yellow_taxi,767,0.17,0.23,
+122,Hollis,Queens,yellow_taxi,766,0.18,0.17,
+194,Randalls Island,Manhattan,yellow_taxi,725,0.22,0.2,
+44,Charleston/Tottenville,Staten Island,yellow_taxi,696,0.16,0.12,
+192,Queensboro Hill,Queens,yellow_taxi,689,0.18,0.13,
+160,Middle Village,Queens,yellow_taxi,667,0.16,0.14,
+67,Dyker Heights,Brooklyn,yellow_taxi,659,0.15,0.12,
+150,Manhattan Beach,Brooklyn,yellow_taxi,632,0.18,0.09,
+19,Bellerose,Queens,yellow_taxi,623,0.13,0.14,
+101,Glen Oaks,Queens,yellow_taxi,617,0.17,0.13,
+11,Bath Beach,Brooklyn,yellow_taxi,597,0.12,0.12,
+201,Rockaway Park,Queens,yellow_taxi,584,0.14,0.18,
+15,Bay Terrace/Fort Totten,Queens,yellow_taxi,540,0.16,0.11,
+252,Whitestone,Queens,yellow_taxi,539,0.14,0.08,
+153,Marble Hill,Manhattan,yellow_taxi,528,0.11,0.14,
+98,Fresh Meadows,Queens,yellow_taxi,526,0.12,0.13,
+53,College Point,Queens,yellow_taxi,506,0.12,0.12,
+190,Prospect Park,Brooklyn,yellow_taxi,491,0.15,0.1,
+180,Ozone Park,Queens,yellow_taxi,464,0.1,0.18,
+23,Bloomfield/Emerson Hill,Staten Island,yellow_taxi,403,0.07,0.06,
+34,Brooklyn Navy Yard,Brooklyn,yellow_taxi,387,0.13,0.09,
+175,Oakland Gardens,Queens,yellow_taxi,360,0.09,0.1,
+128,Inwood Hill Park,Manhattan,yellow_taxi,357,0.1,0.12,
+178,Ocean Parkway South,Brooklyn,yellow_taxi,350,0.08,0.06,
+31,Bronx Park,Bronx,yellow_taxi,337,0.13,0.06,
+54,Columbia Street,Brooklyn,yellow_taxi,335,0.09,0.18,
+240,Van Cortlandt Park,Bronx,yellow_taxi,335,0.06,0.09,
+207,Saint Michaels Cemetery/Woodside,Queens,yellow_taxi,324,0.1,0.09,
+73,East Flushing,Queens,yellow_taxi,248,0.06,0.08,
+46,City Island,Bronx,yellow_taxi,216,0.07,0.06,
+120,Highbridge Park,Manhattan,yellow_taxi,188,0.05,0.04,
+115,Grymes Hill/Clifton,Staten Island,yellow_taxi,169,0.02,0.02,
+118,Heartland Village/Todt Hill,Staten Island,yellow_taxi,129,0.03,0.07,
+8,Astoria Park,Queens,yellow_taxi,121,0.04,0.02,
+96,Forest Park/Highland Park,Queens,yellow_taxi,112,0.02,0.02,
+184,Pelham Bay Park,Bronx,yellow_taxi,98,0.03,0.01,
+58,Country Club,Bronx,yellow_taxi,95,0.02,0.02,
+5,Arden Heights,Staten Island,yellow_taxi,95,0.02,0.02,
+154,Marine Park/Floyd Bennett Field,Brooklyn,yellow_taxi,90,0.03,0.02,
+253,Willets Point,Queens,yellow_taxi,79,0.02,0.04,
+206,Saint George/New Brighton,Staten Island,yellow_taxi,78,0.02,0.01,
+1,Newark Airport,EWR,yellow_taxi,66,0.03,0.01,
+221,Stapleton,Staten Island,yellow_taxi,62,0.02,0.01,
+59,Crotona Park,Bronx,yellow_taxi,62,0.02,0.01,
+27,Breezy Point/Fort Tilden/Riis Beach,Queens,yellow_taxi,55,0.01,0.0,
+156,Mariners Harbor,Staten Island,yellow_taxi,53,0.01,0.01,
+187,Port Richmond,Staten Island,yellow_taxi,50,0.01,0.02,
+84,Eltingville/Annadale/Prince's Bay,Staten Island,yellow_taxi,42,0.01,0.01,
+172,New Dorp/Midland Beach,Staten Island,yellow_taxi,41,0.01,0.01,
+214,South Beach/Dongan Hills,Staten Island,yellow_taxi,37,0.01,0.01,
+6,Arrochar/Fort Wadsworth,Staten Island,yellow_taxi,29,0.01,0.01,
+251,Westerleigh,Staten Island,yellow_taxi,27,0.0,0.0,
+204,Rossville/Woodrow,Staten Island,yellow_taxi,26,0.0,0.0,
+99,Freshkills Park,Staten Island,yellow_taxi,25,0.0,0.0,
+109,Great Kills,Staten Island,yellow_taxi,24,0.0,0.0,
+30,Broad Channel,Queens,yellow_taxi,19,0.01,0.0,
+111,Green-Wood Cemetery,Brooklyn,yellow_taxi,19,0.01,0.0,
+245,West Brighton,Staten Island,yellow_taxi,11,0.0,0.01,
+2,Jamaica Bay,Queens,yellow_taxi,10,0.0,0.0,
+176,Oakwood,Staten Island,yellow_taxi,8,0.0,0.0,
+199,Rikers Island,Bronx,yellow_taxi,6,0.0,0.0,
+110,Great Kills Park,Staten Island,yellow_taxi,1,0.0,0.0,

@@ -27,7 +27,13 @@ TRON-styled interactive 3D map of every street and building in the city.
 Live page (Claude artifact): https://claude.ai/artifact/SSmA4eTmPEpaepYxeN8gMk
 
 Map code: `web/page2/index.html` (page, side menu, features) and `web/page2/map3d.js` (WebGL renderer).
-The binary map assets are in `web/assets` (about 72 MB). Raw data and DuckDB warehouses (`data/`, about 9 GB) are not in the repo, since GitHub caps files at 100 MB; the pipeline rebuilds them.
+## Where the data is
+- **`warehouse/`**: every warehouse table as Parquet, 3.92 billion trips aggregated by hour, month, zone, route and station, plus hourly weather. See [warehouse/README.md](warehouse/README.md).
+- **`web/data/`**: page-ready datasets (monthly trips by mode, zone activity, stations, top routes, weather effects, taxi-zone map).
+- **`analysis/output/`**: weather-elasticity model results per mode and year.
+- **`web/assets/`**: binary map data (streets, traffic per street, building tiles).
+
+Raw monthly trip files and the DuckDB files (`data/`, about 9 GB) are not stored; `pipeline/history/process.py` rebuilds them.
 
 ## 2021 pilot pipeline
 
