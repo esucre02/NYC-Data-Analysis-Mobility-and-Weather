@@ -14,7 +14,8 @@
   const HUBS = { Manhattan: [-73.982, 40.752, 0.5], Brooklyn: [-73.988, 40.693, 0.3], Queens: [-73.942, 40.748, -0.4], Bronx: [-73.918, 40.818, 0.2], 'Staten Island': [-74.078, 40.640, 0.6] };
   const BLDG_DIST = 11;                                       // buildings show below this camera distance (km)
   NM.HOME = HOME;
-  NM.PULSE_COLORS = { yellow_taxi: '#ffd400', green_taxi: '#2dff7a', uber: '#19e6ff', lyft: '#ff2bd6', other_app: '#a070ff', citi_bike: '#3d6bff' };
+  // colour-blind safe (Okabe-Ito hues, lifted slightly for the dark map): no pair relies on red versus green
+  NM.PULSE_COLORS = { yellow_taxi: '#F0E442', green_taxi: '#1DB88E', uber: '#56B4E9', lyft: '#CC79A7', other_app: '#BBBBBB', citi_bike: '#E8730C' };
   NM.cam = NM.cam || Object.assign({}, HOME);
   const A = () => window.NM_ASSETS || {};
 
@@ -22,7 +23,11 @@
   const cache = new Map();
   NM.asset = (url) => {
     if (!cache.has(url)) {
-      cache.set(url, fetch(url).then((r) => { if (!r.ok) throw new Error('HTTP ' + r.status); return r.arrayBuffer(); }).then((ab) => {
+      cache.set(url, fetch(url).then((r) => {
+        if (!r.ok) throw new Error('HTTP ' + r.status);
+        // the public demo ships gzip-compressed assets (about half the bytes) and unpacks them here
+        return url.endsWith('.gz') ? new Response(r.body.pipeThrough(new DecompressionStream('gzip'))).arrayBuffer() : r.arrayBuffer();
+      }).then((ab) => {
         const dv = new DataView(ab), jl = dv.getUint32(12, true);
         const json = JSON.parse(new TextDecoder().decode(new Uint8Array(ab, 20, jl)));
         const bl = dv.getUint32(20 + jl, true);
@@ -433,8 +438,8 @@
           for (let k = 1; k < 256; k++) { cum += hist[k]; rank[k] = Math.max(1, Math.round(255 * (cum - hist[k] / 2) / T)); }
           const qt = new Uint8Array(E), cr = new Float32Array(E), cg = new Float32Array(E), cbl = new Float32Array(E), ws = new Float32Array(E);
           if (cy) {
-            // change against the compare year: green where traffic grew, red where it fell, white where steady
-            const up = d3.rgb('#2dff9a'), dn = d3.rgb('#ff3b5c');
+            // change against the compare year: blue where traffic grew, orange where it fell, white where steady (colour-blind safe)
+            const up = d3.rgb('#4FA8FF'), dn = d3.rgb('#FFA41B');
             for (let e = 0; e < E; e++) {
               qt[e] = qb[e]; if (!qb[e]) continue;
               const c = Math.log2((totA[e] + 50) / (totB[e] + 50)), s = Math.min(1, Math.abs(c) / 0.8), t = c >= 0 ? up : dn;
@@ -498,13 +503,13 @@
           if (S.routeStyle === 'arcs' && from && to) {
             const d = Math.hypot(to[0] - from[0], to[1] - from[1]), pts = [];
             for (let i = 0; i <= 48; i++) { const t = i / 48; pts.push([from[0] + (to[0] - from[0]) * t, from[1] + (to[1] - from[1]) * t, (0.25 + 0.35 * d) * 4 * t * (1 - t)]); }
-            const c = hi ? [1, 0.75, 0.3, 1] : [1, 0.54, 0.12, 0.4 + 0.5 * share];
+            const c = hi ? [1, 1, 1, 1] : [0.93, 0.96, 1, 0.35 + 0.5 * share];   // white: stays distinct from every mode colour
             for (let i = 0; i < pts.length - 1; i++) arcs.push(...pts[i], ...c, ...pts[i + 1], ...c);
           } else {
             (NM.routeGeo(r[0]) || []).forEach((fl) => {
               let pts = NM.decode(fl).map((p) => W2(p[0], p[1]));
               if (from) { const a = pts[0], b = pts[pts.length - 1]; if (Math.hypot(a[0] - from[0], a[1] - from[1]) > Math.hypot(b[0] - from[0], b[1] - from[1])) pts = pts.reverse(); }
-              ribbon(rv, pts, (hi ? 0.05 : 0.018 + 0.03 * share) * (S.mode === 'citi_bike' ? 1.3 : 1), 0.0015, hi ? [1, 0.75, 0.3, 1] : [1, 0.54, 0.12, 0.45 + 0.45 * share]);
+              ribbon(rv, pts, (hi ? 0.05 : 0.018 + 0.03 * share) * (S.mode === 'citi_bike' ? 1.3 : 1), 0.0015, hi ? [1, 1, 1, 1] : [0.93, 0.96, 1, 0.4 + 0.45 * share]);
             });
           }
         });

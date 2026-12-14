@@ -1,0 +1,25 @@
+series,term,hi_central_park,hi_three_stations,lo_central_park,lo_three_stations,pct_central_park,pct_three_stations
+citi_bike,Heavy rain,-64.3,-65.9,-71.2,-74.6,-68.0,-70.6
+citi_bike,Light rain,-43.0,-48.5,-46.9,-52.1,-45.0,-50.3
+citi_bike,Moderate rain,-65.9,-66.6,-70.9,-72.2,-68.5,-69.6
+citi_bike,Snowing,-48.1,-43.9,-56.3,-55.7,-52.3,-50.1
+green_taxi,Heavy rain,6.4,6.2,-4.3,-4.4,0.9,0.8
+green_taxi,Light rain,3.7,2.7,0.4,-1.5,2.0,0.6
+green_taxi,Moderate rain,7.8,6.7,2.0,0.9,4.8,3.8
+green_taxi,Snowing,-9.0,-8.6,-16.6,-18.0,-12.9,-13.4
+lyft,Heavy rain,17.9,19.5,8.9,7.9,13.3,13.5
+lyft,Light rain,8.7,9.2,5.2,5.4,6.9,7.3
+lyft,Moderate rain,17.9,17.2,11.7,11.7,14.7,14.5
+lyft,Snowing,0.0,0.9,-5.2,-5.1,-2.6,-2.2
+other_app,Heavy rain,8.8,11.8,-1.1,-4.0,3.7,3.6
+other_app,Light rain,7.0,6.4,-0.4,-1.6,3.2,2.3
+other_app,Moderate rain,12.9,13.3,-1.0,-0.3,5.7,6.3
+other_app,Snowing,-1.1,-1.1,-15.1,-18.5,-8.3,-10.2
+uber,Heavy rain,23.2,26.1,14.9,13.3,19.0,19.5
+uber,Light rain,8.9,9.4,5.6,5.4,7.2,7.4
+uber,Moderate rain,20.3,20.6,13.5,13.5,16.8,17.0
+uber,Snowing,2.0,1.6,-4.4,-4.5,-1.2,-1.5
+yellow_taxi,Heavy rain,2.0,1.2,-4.7,-5.7,-1.4,-2.3
+yellow_taxi,Light rain,2.9,1.9,-0.0,-1.4,1.4,0.2
+yellow_taxi,Moderate rain,3.4,3.0,-0.5,-1.0,1.4,1.0
+yellow_taxi,Snowing,-5.9,-6.0,-12.4,-13.2,-9.2,-9.7

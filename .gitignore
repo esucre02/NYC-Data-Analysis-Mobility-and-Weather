@@ -4,3 +4,9 @@ __pycache__/
 *.pyc
 *.duckdb
 .env
+/site/
+dbt/target/
+dbt/logs/
+dbt/.user.yml
+.tmp_dagster_home_*/
+/analysis/output_v1_backup/

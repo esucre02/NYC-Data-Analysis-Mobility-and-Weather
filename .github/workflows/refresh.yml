@@ -1,0 +1,57 @@
+name: Monthly data refresh
+
+# TLC posts each month's trip files about two months later, usually mid-month.
+on:
+  schedule:
+    - cron: "0 11 20 * *"   # 20th of each month, 11:00 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: write   # commit the refreshed tables and replace the pipeline-state release asset
+
+concurrency: refresh
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    env:
+      GH_TOKEN: ${{ github.token }}
+      NM_RULES: v2
+      NM_WORKERS: "2"
+      DAGSTER_HOME: ${{ github.workspace }}/data/dagster
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+          cache: pip
+      - run: pip install -r requirements.txt
+
+      # The per-month aggregates (about 400 MB) are the pipeline's state. They live in a release asset, not in git,
+      # so each run only downloads and processes the months that are new.
+      - name: Restore pipeline state
+        run: |
+          gh release download pipeline-state -p pipeline-state.tar.zst
+          tar --zstd -xf pipeline-state.tar.zst && rm pipeline-state.tar.zst
+
+      - name: Run the pipeline (new months -> dbt build and tests -> analyses -> exports)
+        run: |
+          mkdir -p "$DAGSTER_HOME"
+          cd dbt && dbt parse --profiles-dir . && cd ..
+          dagster job execute -f orchestration/definitions.py -j monthly_refresh
+
+      - name: Save pipeline state
+        run: |
+          tar --zstd -cf pipeline-state.tar.zst data/agg_v2 data/done_v2 data/raw/ghcnh data/raw/ghcnd data/ref/citibike_keys.txt \
+            data/ref/cell_zone.parquet data/ref/dim_zone.parquet data/ref/taxi_zones.geojson data/ref/tlc data/ref/equity
+          gh release upload pipeline-state pipeline-state.tar.zst --clobber
+
+      - name: Commit refreshed tables and results
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add warehouse web/data analysis/output
+          if git diff --cached --quiet; then echo "No new data this month"; exit 0; fi
+          git commit -m "Monthly data refresh $(date -u +%Y-%m-%d)"
+          git push

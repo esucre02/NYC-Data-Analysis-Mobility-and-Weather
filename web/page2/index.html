@@ -119,6 +119,21 @@ details.nm-details li { color: var(--color-fg-muted); font-size: var(--cds-font-
 .nm-hourlab { min-width: 4.5em; font-size: var(--cds-font-size-caption); color: #19e6ff; font-variant-numeric: tabular-nums; }
 .nm-saverow { display: flex; gap: 6px; }
 #search-clear { margin-top: 6px; }
+.nm-storybtn { margin-top: 10px; width: 100%; font: inherit; font-size: 13px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; padding: 8px 12px; border-radius: 8px; border: 1px solid #19e6ff; background: rgba(25,230,255,.12); color: #19e6ff; cursor: pointer; box-shadow: 0 0 10px rgba(25,230,255,.25); }
+.nm-storybtn:hover { background: rgba(25,230,255,.22); }
+.nm-story { position: absolute; left: 50%; bottom: 22px; transform: translateX(-50%); z-index: 8; width: min(560px, calc(100% - 28px)); background: rgba(4,10,20,.92); border: 1px solid rgba(25,230,255,.5); border-radius: 12px; padding: 16px 18px 12px; color: #e8f7ff; box-shadow: 0 0 28px rgba(25,230,255,.2); backdrop-filter: blur(6px); }
+.nm-story[hidden] { display: none; }
+.nm-stage.nm-touring .nm-ovlegend { display: none; }
+.nm-story-step { font-size: 11px; letter-spacing: .16em; text-transform: uppercase; color: #19e6ff; }
+.nm-story h3 { margin: 4px 0 6px; font-size: 19px; font-weight: 600; }
+.nm-story p { margin: 0 0 6px; font-size: 14px; line-height: 1.5; color: #cfe3f2; }
+.nm-story .nm-story-src { font-size: 12px; color: #93a9bf; }
+.nm-story-nav { display: flex; gap: 8px; justify-content: flex-end; margin-top: 10px; }
+.nm-story-nav .nm-btn { background: rgba(4,10,20,.6); color: #e8f7ff; border-color: rgba(25,230,255,.45); }
+.nm-story-nav .nm-btn.nm-primary { background: #19e6ff; color: #03060c; border-color: #19e6ff; font-weight: 600; }
+.nm-story-dots { display: flex; gap: 5px; margin-right: auto; align-items: center; }
+.nm-story-dots span { width: 7px; height: 7px; border-radius: 50%; background: rgba(25,230,255,.25); }
+.nm-story-dots span.on { background: #19e6ff; }
 </style>
 
 <div class="nm">
@@ -129,6 +144,7 @@ details.nm-details li { color: var(--color-fg-muted); font-size: var(--cds-font-
       <header class="nm-side-head">
         <h1 class="nm-title">NYC mobility grid</h1>
         <p class="nm-sub">Taxi, Uber, Lyft, other app rides and Citi Bike, every month 2009 to 2026, on every street and building</p>
+        <button class="nm-storybtn" type="button" id="story-start">&#9654; Take the 2-minute tour</button>
       </header>
 
       <div class="nm-sec">
@@ -202,18 +218,18 @@ details.nm-details li { color: var(--color-fg-muted); font-size: var(--cds-font-
         <div class="nm-sec-h">Compare years</div>
         <label class="nm-inline">Compare with
           <select class="dash-select" id="ctl-compare" data-draw="cmpyears" aria-label="Compare streets with year"></select></label>
-        <p class="nm-note">Streets turn green where traffic grew from the chosen year to the map's year, and red where it fell. The borough figures compare the same month.</p>
+        <p class="nm-note">Streets turn blue where traffic grew from the chosen year to the map's year, and orange where it fell. The borough figures compare the same month.</p>
       </div>
 
       <div class="nm-sec">
         <div class="nm-sec-h">Street pulse colours</div>
         <div class="nm-layers nm-pulsemodes" id="pulse-modes" role="group" aria-label="Modes shown in the street pulse">
-          <label><input type="checkbox" data-mode="yellow_taxi" checked><span class="nm-sw" style="background:#ffd400"></span> Yellow taxi</label>
-          <label><input type="checkbox" data-mode="green_taxi" checked><span class="nm-sw" style="background:#2dff7a"></span> Green taxi</label>
-          <label><input type="checkbox" data-mode="uber" checked><span class="nm-sw" style="background:#19e6ff"></span> Uber</label>
-          <label><input type="checkbox" data-mode="lyft" checked><span class="nm-sw" style="background:#ff2bd6"></span> Lyft</label>
-          <label><input type="checkbox" data-mode="other_app" checked><span class="nm-sw" style="background:#a070ff"></span> Other apps</label>
-          <label><input type="checkbox" data-mode="citi_bike" checked><span class="nm-sw" style="background:#3d6bff"></span> Citi Bike</label>
+          <label><input type="checkbox" data-mode="yellow_taxi" checked><span class="nm-sw" style="background:#F0E442"></span> Yellow taxi</label>
+          <label><input type="checkbox" data-mode="green_taxi" checked><span class="nm-sw" style="background:#1DB88E"></span> Green taxi</label>
+          <label><input type="checkbox" data-mode="uber" checked><span class="nm-sw" style="background:#56B4E9"></span> Uber</label>
+          <label><input type="checkbox" data-mode="lyft" checked><span class="nm-sw" style="background:#CC79A7"></span> Lyft</label>
+          <label><input type="checkbox" data-mode="other_app" checked><span class="nm-sw" style="background:#BBBBBB"></span> Other apps</label>
+          <label><input type="checkbox" data-mode="citi_bike" checked><span class="nm-sw" style="background:#E8730C"></span> Citi Bike</label>
         </div>
       </div>
 
@@ -267,6 +283,18 @@ details.nm-details li { color: var(--color-fg-muted); font-size: var(--cds-font-
       </div>
     </aside>
     <div class="nm-legend nm-ovlegend" data-draw="maplegend"></div>
+    <div class="nm-story" id="story" role="dialog" aria-label="Guided tour" aria-live="polite" hidden>
+      <div class="nm-story-step" id="story-step"></div>
+      <h3 id="story-title"></h3>
+      <p id="story-text"></p>
+      <p class="nm-story-src" id="story-src"></p>
+      <div class="nm-story-nav">
+        <div class="nm-story-dots" id="story-dots" aria-hidden="true"></div>
+        <button class="nm-btn" type="button" id="story-exit">Exit</button>
+        <button class="nm-btn" type="button" id="story-back">Back</button>
+        <button class="nm-btn nm-primary" type="button" id="story-next">Next</button>
+      </div>
+    </div>
   </section>
 
   <header id="top">
@@ -298,7 +326,7 @@ details.nm-details li { color: var(--color-fg-muted); font-size: var(--cds-font-
 
   <section class="nm-card" id="trend-section">
     <h2 class="nm-h2">Monthly trips by mode</h2>
-    <p class="nm-note">Uber and Lyft data start in February 2019, when TLC began publishing high-volume for-hire trips. Green taxis start in 2014 in these files, Citi Bike in 2013.</p>
+    <p class="nm-note">App rides from 2015 to January 2019 come from TLC's base-level for-hire files (Uber, Lyft, Via and Juno bases, no drop-off details); from February 2019 from the high-volume files, so the series has a definition break there. Green taxis start in 2014 in these files, Citi Bike in 2013.</p>
     <div class="nm-chart dash-skeleton" id="trend-chart" data-draw="trend" data-source="monthly_trips"></div>
     <div class="nm-legend" data-draw="legend"></div>
   </section>
@@ -348,14 +376,14 @@ details.nm-details li { color: var(--color-fg-muted); font-size: var(--cds-font-
   <details class="nm-details" id="methods">
     <summary>Data, pipeline and method</summary>
     <ul>
-      <li>Sources: NYC TLC trip record files for yellow taxi (2009 onward), green taxi (2014 onward) and high-volume for-hire vehicles (Uber, Lyft, Juno, Via; February 2019 onward); Citi Bike system data (2013 onward); NOAA GHCNh hourly observations and GHCN-Daily snow depth for Central Park (USW00094728); TLC taxi zones; Overture Maps road segments.</li>
-      <li>Pipeline: each monthly file is downloaded, cleaned and aggregated in DuckDB (hourly counts, zone by hour, zone-to-zone flows, Citi Bike station flows) and then discarded, so about 3 billion trips fit on one machine. Marts and automated tests run on the aggregates.</li>
-      <li>Cleaning: trips kept if they start inside their file's month and last 1 minute to 3 hours; taxi and app trips also need a distance of 0 to 100 miles and a known pickup zone. 2009 and 2010 yellow trips and all Citi Bike trips have coordinates, which are mapped to taxi zones on a 0.001° grid.</li>
+      <li>Sources: NYC TLC trip record files for yellow taxi (2009 onward), green taxi (2014 onward) and for-hire vehicles (Uber, Lyft, Juno, Via: base-level files 2015 to January 2019, matched to apps by base licence; high-volume files from February 2019); Citi Bike system data (2013 onward); NOAA GHCNh hourly observations for Central Park, JFK and LaGuardia and GHCN-Daily snow depth for Central Park; TLC taxi zones; Overture Maps road segments.</li>
+      <li>Pipeline: each monthly file is downloaded, cleaned and aggregated in DuckDB (hourly counts, zone by hour, zone-to-zone flows, Citi Bike station flows) and then discarded, so 4.5 billion raw records fit on one machine. A dbt project builds the warehouse and its tests, Dagster orchestrates the steps, and a monthly GitHub Actions run adds new months.</li>
+      <li>Cleaning (logged per file and rule): trips are dropped if they start outside their file's month, last under 1 minute or over 3 hours, have a taxi distance outside 0 to 100 miles or an unknown pickup zone, imply a taxi speed over 80 mph (25 mph straight-line for bikes), carry a negative taxi fare, or exactly duplicate another record. 1.6% of 4.53 billion raw records were removed. 2009 and 2010 yellow trips and all Citi Bike trips have coordinates, which are mapped to taxi zones on a 0.001° grid.</li>
       <li>Routes: zone centres (and Citi Bike stations) are snapped to the street graph, and the busiest routes follow the shortest street path.</li>
       <li>Traffic on every street: each year's zone-to-zone trips are spread over the whole street network. Half of each trip starts at one of 16 sample street points in its pickup zone and ends at any street point in its drop-off zone, and the other half runs the other way, each on the shortest street path. Summed over 4,134 car and 3,264 bike source points, this gives modelled yearly trips on every one of the 381,591 street segments. One-way streets, turn rules and congestion are not modelled, so these are estimates of where trips travel, not GPS traces or traffic counts.</li>
       <li>Buildings: 1,091,749 footprints and heights from Overture Maps (OpenStreetMap, Microsoft and other sources), simplified to about half a metre. Buildings without a known height use 3.2 m per floor, or 8 m.</li>
       <li>Model: per mode and calendar year, a negative binomial (NB2) regression of hourly trips on rain and snow class, temperature band, snow on the ground and wind, with hour of day by weekday or weekend and ISO week fixed effects. Hourly counts are heavily overdispersed (Pearson dispersion 12 to 420) and serially correlated (lag-1 residual autocorrelation about 0.8), so standard errors are clustered by ISO week. Yearly effects are pooled with a DerSimonian-Laird random-effects model, because the effects change from year to year. Effects are percent changes, exp(b) − 1.</li>
-      <li>Limits: one weather station for the whole city; completed trips reflect supply as well as demand; pre-2019 for-hire trips (including early Uber) are not in the high-volume files and are left out.</li>
+      <li>Limits: the main model classes weather by Central Park (a three-station check is in the repository); completed trips reflect supply as well as demand; 2015 to 2018 app trips come from less detailed files; street traffic is modelled from routing, not counted.</li>
     </ul>
   </details>
 </div>
@@ -365,7 +393,7 @@ window.NM = {
   modes: ['yellow_taxi', 'green_taxi', 'uber', 'lyft', 'other_app', 'citi_bike'],
   carModes: ['yellow_taxi', 'green_taxi', 'uber', 'lyft', 'other_app'],
   label: { yellow_taxi: 'Yellow taxi', green_taxi: 'Green taxi', uber: 'Uber', lyft: 'Lyft', other_app: 'Other apps', citi_bike: 'Citi Bike', all_car: 'All taxi and app rides' },
-  color: (m) => dash.colors[Math.max(0, NM.modes.indexOf(m)) % dash.colors.length],
+  color: (m) => (NM.PULSE_COLORS && NM.PULSE_COLORS[m]) || dash.colors[Math.max(0, NM.modes.indexOf(m)) % dash.colors.length],
   pct: (v) => (v > 0 ? '+' : '') + (+v).toFixed(1) + '%',
   short: d3.format('.3~s'),
   comma: d3.format(','),
@@ -769,10 +797,10 @@ dash.draw('maplegend', (el) => {
   const mk = (color, text, h) => { const s = document.createElement('span'), sw = document.createElement('span'); sw.className = 'nm-sw'; sw.style.background = color; if (h) sw.style.height = h; s.append(sw, text); return s; };
   const items = [];
   const lg = (NM.map3d && NM.map3d.legend) || { cool: '#0b5f7a', mid: '#19e6ff', hot: '#ff8a1f' };
-  if (S.routes) items.push(mk('#ff8a1f', 'Busiest routes, width by trips', '3px'));
+  if (S.routes) items.push(mk('#eef4ff', 'Busiest routes, width by trips', '3px'));
   const fi0 = NM.map3d && NM.map3d.flowInfo;
   if (S.volume && fi0 && fi0.cmp) {
-    items.push(mk('#2dff9a', `More traffic than ${fi0.cmp}`), mk('#ff3b5c', `Less traffic than ${fi0.cmp}`), mk('#ffffff', 'About the same'), mk('transparent', 'Brighter = busier street'));
+    items.push(mk('#4FA8FF', `More traffic than ${fi0.cmp}`), mk('#FFA41B', `Less traffic than ${fi0.cmp}`), mk('#ffffff', 'About the same'), mk('transparent', 'Brighter = busier street'));
   } else if (S.volume) {
     const scen = [S.hour != null ? NM.hourLabel(S.hour) : '', S.weather, S.temp ? S.temp.replace('F', '°F') : ''].filter(Boolean);
     if (scen.length) items.push(mk('transparent', 'Scenario: ' + scen.join(', ')));
@@ -913,6 +941,71 @@ dash.draw('byyear', (el) => {
       .on('pointerleave', () => { tip.hidden = true; });
   });
 });
+</script>
+<script>
+// ---------- guided tour: each step sets a map view and explains one finding ----------
+(() => {
+  const ALL = ['yellow_taxi', 'green_taxi', 'uber', 'lyft', 'other_app', 'citi_bike'];
+  const MIDTOWN = [-3.365, 3.901, 4.2, 1, 0.5];
+  const STEPS = [
+    { title: 'Every trip in New York since 2009',
+      text: '4.5 billion taxi, Uber, Lyft and Citi Bike trips, joined to hourly weather. Each street pulses with the trips routed along it: faster means busier.',
+      src: 'Street traffic is modelled: zone-to-zone trips assigned to shortest street paths, not measured counts.',
+      v: { c: [-2.2, 1.6, 15, 0.75, 0.35], m: 'all_car', t: '2026-10', p: ALL, l: '11110' } },
+    { title: 'The yellow cab lost the city',
+      text: 'Yellow taxis carried about 14 million trips a month until 2014 and about 4 million in 2024. Blue streets gained taxi traffic since 2012, orange streets lost it.',
+      src: 'TLC trip records, cleaned; same month compared across years.',
+      v: { c: [-3.5, 3.3, 7.5, 0.85, 0.45], m: 'yellow_taxi', t: '2019-10', x: '2012', p: ['yellow_taxi'], l: '01110' } },
+    { title: 'Apps took over, most of all outside Manhattan',
+      text: 'By October 2026 Uber and Lyft made 71% of all trips here, taxis 13% and Citi Bike 16%. Their busiest streets are in Queens and Brooklyn, where yellow cabs rarely went.',
+      src: 'App rides before February 2019 come from less detailed base-level records.',
+      v: { c: [-1.6, 0.4, 11, 0.8, -0.2], m: 'uber', t: '2026-10', p: ['uber', 'lyft'], l: '11110' } },
+    { title: 'Rain empties the bike lanes and fills the cars',
+      text: 'In heavy rain, Citi Bike trips fall by about 68% against a dry hour at the same time, day type and week. Uber trips rise by about 17%. Yellow taxi changes are not statistically significant.',
+      src: 'Negative binomial models per mode and year, week-clustered errors, pooled by random effects.',
+      v: { c: MIDTOWN, m: 'citi_bike', t: '2024-06', w: 'Heavy rain', p: ['citi_bike', 'uber'], l: '01111' } },
+    { title: 'Congestion pricing, January 2025',
+      text: 'Compared with Upper Manhattan, which pays no charge, Citi Bike trips in the zone below 60th Street rose by about 10%, a result that holds across every check. The drop in app rides disappears once trends are allowed for. Traffic speeds rose about 2% at first and the gain had faded by 2026.',
+      src: 'Difference-in-differences with zone and month fixed effects; outer boroughs fail the parallel-trends check, so Upper Manhattan is the control.',
+      v: { c: [-3.75, 3.0, 5.5, 0.95, 0.6], b: 'Manhattan', m: 'all_car', t: '2025-10', p: ALL, l: '11110' } },
+    { title: 'Rush hour, street by street',
+      text: 'At 8 AM the pulse follows the commute into Midtown. Drag the hour slider in the menu to watch a whole day, or press Play to run through the months.',
+      src: 'Each zone’s hour-of-day pattern for that year scales its streets.',
+      v: { c: [-3.3, 3.95, 1.6, 1.12, 0.9], m: 'all_car', t: '2026-10', h: 8, p: ALL, l: '01110' } },
+    { title: 'Now explore',
+      text: 'Pick a borough, a mode, a month, the weather or an hour, compare two years, or search for a street. Every view has its own link you can share.',
+      src: 'Methods, caveats and code are in the GitHub repository.',
+      v: { c: MIDTOWN, m: 'all_car', t: '2026-10', p: ALL, l: '11110' } },
+  ];
+  const enc = (v) => btoa(unescape(encodeURIComponent(JSON.stringify(v)))).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '');
+  let i = 0, before = null;
+  const $ = (id) => document.getElementById(id);
+  const show = () => {
+    const s = STEPS[i];
+    $('story-step').textContent = `Step ${i + 1} of ${STEPS.length}`;
+    $('story-title').textContent = s.title; $('story-text').textContent = s.text; $('story-src').textContent = s.src;
+    $('story-dots').replaceChildren(...STEPS.map((_, k) => { const d = document.createElement('span'); if (k === i) d.className = 'on'; return d; }));
+    $('story-back').disabled = i === 0;
+    $('story-next').textContent = i === STEPS.length - 1 ? 'Finish' : 'Next';
+    NM.applyView(enc(s.v));
+  };
+  const open = () => {
+    before = NM.viewCode(); i = 0; $('story').hidden = false; $('map-section').classList.add('nm-touring');
+    const st = $('map-section'); if (st && innerWidth < 900 && !st.classList.contains('nm-closed')) $('side-toggle').click();   // room for the map on small screens
+    show(); $('story-next').focus({ preventScroll: true });
+  };
+  const close = (restore) => { $('story').hidden = true; $('map-section').classList.remove('nm-touring'); if (restore && before) NM.applyView(before); $('story-start').focus(); };
+  $('story-start').addEventListener('click', open);
+  $('story-next').addEventListener('click', () => { if (i < STEPS.length - 1) { i++; show(); } else close(false); });
+  $('story-back').addEventListener('click', () => { if (i > 0) { i--; show(); } });
+  $('story-exit').addEventListener('click', () => close(true));
+  $('story').addEventListener('keydown', (e) => {
+    if (e.key === 'Escape') close(true);
+    else if (e.key === 'ArrowRight') $('story-next').click();
+    else if (e.key === 'ArrowLeft') $('story-back').click();
+  });
+  NM.story = { open, steps: STEPS };
+})();
 </script>
 <script src="assets.js"></script>
 <script src="map3d.js"></script>

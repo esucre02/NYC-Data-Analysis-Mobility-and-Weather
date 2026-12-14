@@ -1,0 +1,39 @@
+version: 2
+models:
+  - name: dim_weather_hour
+    description: One row per local hour, Central Park weather, 2009 onward.
+    columns:
+      - name: hour_local
+        tests: [unique, not_null]
+      - name: temp_f
+        tests: [not_null]
+      - name: precip_class
+        tests:
+          - accepted_values:
+              arguments: {values: [dry, light_rain, moderate_rain, heavy_rain, snow]}
+  - name: dim_weather_hour_stations
+    description: Central Park class vs a three-station (Central Park, JFK, LaGuardia) city class per hour.
+    columns:
+      - name: hour_local
+        tests: [unique, not_null]
+  - name: fct_hourly
+    description: Trips per hour and mode, from the per-file aggregates.
+    columns:
+      - name: mode
+        tests:
+          - not_null
+          - accepted_values:
+              arguments: {values: [yellow_taxi, green_taxi, uber, lyft, other_app, citi_bike]}
+      - name: trips
+        tests: [not_null]
+  - name: mart_hourly_mode
+    description: Hour x mode joined to weather; the elasticity model table.
+  - name: mart_zone_month
+    columns:
+      - name: zone_id
+        tests: [not_null]
+  - name: mart_data_quality
+    description: Rows removed by each cleaning rule per source file and month.
+    columns:
+      - name: job
+        tests: [not_null]

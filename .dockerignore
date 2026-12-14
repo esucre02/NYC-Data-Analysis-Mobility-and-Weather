@@ -1,0 +1,8 @@
+data/
+warehouse/
+web/
+docs/
+**/__pycache__
+dbt/target/
+dbt/logs/
+*.duckdb

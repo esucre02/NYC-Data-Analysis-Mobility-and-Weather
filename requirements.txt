@@ -1,0 +1,21 @@
+# Pinned versions used to produce the published results (Python 3.13).
+duckdb==2.0.1
+pandas==3.0.5
+numpy==2.5.3
+pyarrow==26.0.1
+scipy==1.18.1
+statsmodels==0.15.0
+pyfixest==0.70.1
+lightgbm==4.7.0
+scikit-learn==1.10.0
+matplotlib==3.11.2
+shapely==2.2.0
+pyproj==3.8.0
+networkx==3.7
+dbt-core==1.12.8
+dbt-duckdb==1.11.1
+dagster==1.13.33
+dagster-dbt==0.29.33
+dagster-webserver==1.13.33
+protobuf>=6,<7   # dbt needs protobuf 6; dagster accepts it
+grpcio-health-checking==1.74.0   # newer builds need protobuf 7

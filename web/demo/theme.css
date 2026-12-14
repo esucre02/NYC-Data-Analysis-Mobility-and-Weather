@@ -1,0 +1,20 @@
+/* Theme variables for the stand-alone demo: the dark TRON look of the map, with text contrast of at least 4.5:1 (WCAG AA). */
+:root {
+  color-scheme: dark;
+  --color-bg: #05080f; --color-panel: #0b1220; --color-fg: #e8eef7; --color-fg-muted: #a3b1c6;
+  --color-border-line: #23324a; --color-bad: #ff8a80; --color-warn: #ffd166;
+  --cds-surface-popover: #0e1728; --cds-border: #2a3b57; --cds-shadow-popover: 0 6px 24px rgba(0,0,0,.5);
+  --cds-text-secondary: #a3b1c6; --cds-chart-axis: #3a4c69; --cds-chart-grid: #1b2840; --cds-chart-reference: #6b7d99;
+  --cds-font-size-caption: 12.5px; --cds-font-size-body: 15px; --cds-font-size-heading: 17px; --cds-font-size-title: 28px;
+  --cds-font-weight-medium: 600; --cds-radius: 8px;
+  --cds-gap-xs: 4px; --cds-gap-sm: 8px; --cds-gap-md: 12px; --cds-gap-lg: 18px; --cds-gap-xl: 28px;
+  --cds-pad-sm: 6px; --cds-pad-md: 10px; --cds-pad-lg: 16px;
+  --font-anthropic-serif: Georgia, "Times New Roman", serif;
+}
+html, body { margin: 0; background: var(--color-bg); color: var(--color-fg); font: 15px/1.45 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+body > .nm { max-width: 1400px; margin: 0 auto; padding: 20px; }
+.dash-select, .nm-input { font: inherit; font-size: 13px; color: var(--color-fg); background: var(--color-panel); border: 1px solid var(--color-border-line); border-radius: 6px; padding: 5px 8px; }
+.dash-skeleton { opacity: .6; }
+a { color: #56B4E9; }
+:focus-visible { outline: 2px solid #56B4E9; outline-offset: 2px; }
+.nm-demo-bar { font-size: 13px; color: var(--color-fg-muted); padding: 8px 20px; border-bottom: 1px solid var(--color-border-line); }

@@ -19,7 +19,7 @@ Jan 2022 to Oct 2026. Code: [`analysis/congestion_pricing.py`](../congestion_pri
 |---|---|---|---|---|
 | Citi Bike trips starting in the zone | **+9.8%** [+6.7, +13.0] | +9.9% [+6.8, +13.2] | +8.2% [+4.9, +11.7] | Robust: about +8 to +10% |
 | App-ride (Uber + Lyft) pickups | −4.5% [−6.8, −2.1] | −4.5% [−6.8, −2.0] | −0.5% [−2.1, +1.0] | Fragile: small drop, or none once the pre-existing trend is allowed for |
-| Yellow taxi pickups | −4.0% [−12.7, +5.7] | −4.0% [−12.8, +5.6] | −8.1% [−16.6, +1.3] | No clear effect |
+| Yellow taxi pickups | −3.0% [−10.5, +5.2] | −3.0% [−10.6, +5.2] | −7.4% [−15.1, +1.0] | No clear effect |
 | Taxi and app-ride speed in the zone | +1.8% [+1.4, +2.2] | +1.8% [+1.5, +2.2] | +7.1% to +10.7% | Faster, size depends on assumptions; gain faded in 2026 |
 
 Average speed inside the zone (mph): 2022 9.00, 2023 8.49, 2024 8.24, **2025 8.32**, 2026 7.99. Upper Manhattan: 11.41, 11.34, 11.27, 11.08, 10.93.
@@ -34,3 +34,5 @@ Inside the zone, the long slowdown paused in 2025 (+1.0% vs 2024, while the cont
   expanded, apps began dispatching yellow cabs), so those estimates are reported in the CSV but not used.
 - **Limits:** door-to-door trip speed includes pickup and drop-off behaviour on local streets, not traffic speed on corridors; Upper
   Manhattan may itself be affected (spillover), which would bias effects toward zero; the 2026 data ends in October.
+
+Rerun on the cleaned (v2) data: the Citi Bike, app-ride and speed estimates are unchanged to one decimal; the yellow-taxi estimate moved from −4.0% to −3.0% and stays insignificant.

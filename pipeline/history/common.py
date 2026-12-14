@@ -5,10 +5,11 @@ import subprocess
 
 ROOT = pathlib.Path(__file__).resolve().parents[2]
 DATA = ROOT / "data"
-AGG = DATA / "agg"            # per source-month aggregate parquet files
+RULES = os.environ.get("NM_RULES", "v1")   # v1 = original cleaning, v2 = stricter rules + data-quality audit
+AGG = DATA / ("agg" if RULES == "v1" else f"agg_{RULES}")   # per source-month aggregate parquet files
 TMP = DATA / "tmp"            # transient downloads, deleted after each job
 REF = DATA / "ref"
-DONE = DATA / "done"          # one marker file per finished job
+DONE = DATA / ("done" if RULES == "v1" else f"done_{RULES}")   # one marker file per finished job
 LOG = DATA / "logs"
 for p in (AGG, TMP, REF, DONE, LOG):
     p.mkdir(parents=True, exist_ok=True)
@@ -22,7 +23,7 @@ CELL = 1000
 
 HV_LICENSES = {"HV0003": "uber", "HV0005": "lyft", "HV0002": "other_app", "HV0004": "other_app"}
 
-AGG_TABLES = ("hourly", "zone_hod", "od", "station", "station_od")
+AGG_TABLES = ("hourly", "zone_hod", "od", "station", "station_od", "dq")
 
 
 def download(url, dest, retries=4):

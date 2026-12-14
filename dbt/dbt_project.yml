@@ -1,0 +1,16 @@
+name: nyc_mobility
+version: "2.0.0"
+config-version: 2
+profile: nyc_mobility
+model-paths: ["models"]
+test-paths: ["tests"]
+macro-paths: ["macros"]
+vars:
+  raw_path: "../data/raw"          # NOAA weather files
+  agg_path: "../data/agg_v2"       # per source-month aggregates from pipeline/history/process.py (NM_RULES=v2)
+  start_ts: "2009-01-01 00:00:00"
+models:
+  nyc_mobility:
+    +materialized: table
+flags:
+  send_anonymous_usage_stats: false

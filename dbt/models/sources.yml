@@ -1,0 +1,10 @@
+version: 2
+# Files written outside dbt. Models read them with read_parquet/read_csv; the sources exist so that the
+# lineage graph (dbt docs, Dagster) shows where the data comes from.
+sources:
+  - name: raw
+    tables:
+      - name: trip_aggregates
+        description: Per source-month aggregate Parquet files from pipeline/history/process.py (TLC taxi, Uber/Lyft, Citi Bike).
+      - name: noaa_weather
+        description: NOAA GHCNh hourly (Central Park, JFK, LaGuardia) and GHCN-Daily snow depth, from pipeline/history/fetch_weather.py.

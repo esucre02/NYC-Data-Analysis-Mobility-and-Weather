@@ -1,5 +1,9 @@
 """Download one source file at a time, aggregate it with DuckDB, keep only aggregates.
 
+Rules (NM_RULES env var): v1 = original cleaning. v2 = v1 plus: speed under 80 mph (bikes: 25 mph straight line),
+no negative fares, exact duplicates removed, and a data-quality audit per source-month (data/agg_v2/dq) that counts
+raw rows and the rows failing each rule. v2 also adds FHV-base app trips (Uber, Lyft, Juno, Via) for 2015-01 to 2019-01.
+
 Jobs: tlc:<kind>:<YYYY-MM> (kind = yellow | green | fhvhv) and citibike:<zip key>.
 Run all pending jobs:  python process.py [--workers 2] [--only yellow,fhvhv] [--limit N]
 Each finished job leaves data/done/<job>; re-running skips those, so it is resumable.
@@ -7,6 +11,7 @@ Each finished job leaves data/done/<job>; re-running skips those, so it is resum
 import argparse
 import datetime as dt
 import io
+import os
 import re
 import shutil
 import sys
@@ -17,10 +22,15 @@ from concurrent.futures import ProcessPoolExecutor, as_completed
 
 import duckdb
 
-from common import (AGG_TABLES, CITIBIKE, DONE, HV_LICENSES, LOG, REF, TLC, TMP, download, out_path)
+from common import (AGG_TABLES, CITIBIKE, DONE, HV_LICENSES, LOG, REF, RULES, TLC, TMP, download, out_path)
 
 FIRST = {"yellow": "2009-01", "green": "2014-01", "fhvhv": "2019-02"}
-LAST = "2026-11"  # newest month to try; missing months are recorded as absent
+if RULES != "v1":
+    FIRST["fhv"] = "2015-01"          # app trips dispatched through FHV bases, before the HVFHV files exist
+LAST_BY_KIND = {"fhv": "2019-01"}
+# newest month to try (default: last month); a month not yet published is recorded as absent and retried later
+LAST = os.environ.get("NM_LAST_MONTH") or (dt.date.today().replace(day=1) - dt.timedelta(days=1)).strftime("%Y-%m")
+RETRY_ABSENT_MONTHS = 4   # TLC publishes about two months late: absent markers this recent are retried on every run
 
 
 def months(a, b):
@@ -49,18 +59,28 @@ def connect():
 # ---------------------------------------------------------------- normalise each source to `trips`
 def tlc_view(con, kind, path, ym):
     cols = {r[0] for r in con.execute(f"DESCRIBE SELECT * FROM read_parquet('{path}')").fetchall()}
+    fare = next((c for c in ("fare_amount", "base_passenger_fare", "Fare_Amt") if c in cols), None)
+    fare = f"try_cast({fare} AS DOUBLE)" if fare else "NULL::DOUBLE"
+    if kind == "fhv":
+        con.execute(f"CREATE OR REPLACE TEMP TABLE bases AS SELECT * FROM read_csv('{REF}/tlc/fhv_base_app.csv')")
+        con.execute(f"""
+            CREATE OR REPLACE TEMP VIEW trips AS
+            SELECT b.mode, t.pickup_datetime::TIMESTAMP AS pickup_at, t.dropOff_datetime::TIMESTAMP AS dropoff_at,
+                   NULL::DOUBLE AS distance_mi, t.PUlocationID::INT AS pu_zone, t.DOlocationID::INT AS do_zone, NULL::DOUBLE AS fare
+            FROM read_parquet('{path}') t JOIN bases b ON upper(trim(t.dispatching_base_num)) = b.base_number""")
+        return
     if kind == "fhvhv":
         lic = " ".join(f"WHEN '{k}' THEN '{v}'" for k, v in HV_LICENSES.items())
         sel = f"""
             CASE hvfhs_license_num {lic} ELSE 'other_app' END AS mode,
             pickup_datetime::TIMESTAMP AS pickup_at, dropoff_datetime::TIMESTAMP AS dropoff_at,
-            trip_miles::DOUBLE AS distance_mi, PULocationID::INT AS pu_zone, DOLocationID::INT AS do_zone"""
+            trip_miles::DOUBLE AS distance_mi, PULocationID::INT AS pu_zone, DOLocationID::INT AS do_zone, {fare} AS fare"""
     elif "PULocationID" in cols:
         p = "tpep" if kind == "yellow" else "lpep"
         sel = f"""
             '{kind}_taxi' AS mode,
             {p}_pickup_datetime::TIMESTAMP AS pickup_at, {p}_dropoff_datetime::TIMESTAMP AS dropoff_at,
-            trip_distance::DOUBLE AS distance_mi, PULocationID::INT AS pu_zone, DOLocationID::INT AS do_zone"""
+            trip_distance::DOUBLE AS distance_mi, PULocationID::INT AS pu_zone, DOLocationID::INT AS do_zone, {fare} AS fare"""
     else:  # 2009-2010 yellow: coordinates, string timestamps, two naming schemes
         if "Trip_Pickup_DateTime" in cols:
             pu, do, dist, plo, pla, dlo, dla = ("Trip_Pickup_DateTime", "Trip_Dropoff_DateTime", "Trip_Distance",
@@ -71,14 +91,14 @@ def tlc_view(con, kind, path, ym):
         con.execute(f"""
             CREATE OR REPLACE TEMP TABLE raw AS
             SELECT try_cast({pu} AS TIMESTAMP) AS pickup_at, try_cast({do} AS TIMESTAMP) AS dropoff_at,
-                   {dist}::DOUBLE AS distance_mi,
+                   {dist}::DOUBLE AS distance_mi, {fare} AS fare,
                    round({pla} * 1000)::INT AS pla, round({plo} * 1000)::INT AS plo,
                    round({dla} * 1000)::INT AS dla, round({dlo} * 1000)::INT AS dlo
             FROM read_parquet('{path}')""")
         con.execute("""
             CREATE OR REPLACE TEMP VIEW trips AS
             SELECT 'yellow_taxi' AS mode, r.pickup_at, r.dropoff_at, r.distance_mi,
-                   p.zone_id::INT AS pu_zone, d.zone_id::INT AS do_zone
+                   p.zone_id::INT AS pu_zone, d.zone_id::INT AS do_zone, r.fare
             FROM raw r
             LEFT JOIN cell_zone p ON p.cell_lat = r.pla AND p.cell_lng = r.plo
             LEFT JOIN cell_zone d ON d.cell_lat = r.dla AND d.cell_lng = r.dlo""")
@@ -113,7 +133,7 @@ def bike_view(con, csvs):
         FROM braw""")
     con.execute("""
         CREATE OR REPLACE TEMP VIEW trips AS
-        SELECT 'citi_bike' AS mode, b.pickup_at, b.dropoff_at,
+        SELECT 'citi_bike' AS mode, b.pickup_at, b.dropoff_at, NULL::DOUBLE AS fare,
                2 * 3958.8 * asin(sqrt(pow(sin(radians(b.elat - b.slat) / 2), 2) +
                    cos(radians(b.slat)) * cos(radians(b.elat)) * pow(sin(radians(b.elng - b.slng) / 2), 2))) AS distance_mi,
                p.zone_id::INT AS pu_zone, d.zone_id::INT AS do_zone,
@@ -125,15 +145,47 @@ def bike_view(con, csvs):
 
 
 # ---------------------------------------------------------------- shared cleaning + aggregation
-def aggregate(con, job, ym, bike=False):
+def aggregate(con, job, ym, bike=False, fhv=False):
     s, e = month_bounds(ym)
     taxi_rules = "" if bike else "AND distance_mi > 0 AND distance_mi <= 100 AND pu_zone BETWEEN 1 AND 263"
-    con.execute(f"""
-        CREATE OR REPLACE TEMP TABLE clean AS
-        SELECT *, date_diff('second', pickup_at, dropoff_at) / 60.0 AS duration_min
-        FROM trips
-        WHERE pickup_at >= TIMESTAMP '{s}' AND pickup_at < TIMESTAMP '{e}'
-          AND date_diff('second', pickup_at, dropoff_at) BETWEEN 60 AND 10800 {taxi_rules}""")
+    if RULES == "v1":
+        con.execute(f"""
+            CREATE OR REPLACE TEMP TABLE clean AS
+            SELECT *, date_diff('second', pickup_at, dropoff_at) / 60.0 AS duration_min
+            FROM trips
+            WHERE pickup_at >= TIMESTAMP '{s}' AND pickup_at < TIMESTAMP '{e}'
+              AND date_diff('second', pickup_at, dropoff_at) BETWEEN 60 AND 10800 {taxi_rules}""")
+    else:
+        dur = "date_diff('second', pickup_at, dropoff_at)"
+        speed_cap = 25 if bike else 80
+        con.execute(f"""
+            CREATE OR REPLACE TEMP TABLE flagged AS
+            SELECT *, {dur} / 60.0 AS duration_min,
+                   NOT coalesce(pickup_at >= TIMESTAMP '{s}' AND pickup_at < TIMESTAMP '{e}', false) AS f_month,
+                   {"(dropoff_at >= TIMESTAMP '2000-01-01' AND NOT coalesce(" + dur + " BETWEEN 60 AND 10800, false))" if fhv
+                     else "NOT coalesce(" + dur + " BETWEEN 60 AND 10800, false)"} AS f_duration,
+                   {"false" if (bike or fhv) else "NOT coalesce(distance_mi > 0 AND distance_mi <= 100, false)"} AS f_distance,
+                   {"false" if bike else ("(pu_zone IS NOT NULL AND NOT pu_zone BETWEEN 1 AND 263)" if fhv else "NOT coalesce(pu_zone BETWEEN 1 AND 263, false)")} AS f_zone,
+                   {"false" if fhv else f"coalesce(distance_mi / nullif({dur} / 3600.0, 0) > {speed_cap}, false)"} AS f_speed,
+                   coalesce(fare < 0 AND mode LIKE '%taxi', false) AS f_fare,
+                   coalesce(fare < 0 AND mode NOT LIKE '%taxi', false) AS i_neg_app_fare,
+                   row_number() OVER (PARTITION BY mode, pickup_at, dropoff_at, pu_zone, do_zone, distance_mi, fare) > 1
+                   -- 2015-19 FHV files: Via and Juno times are rounded to the minute, so two real trips from one zone in the
+                   -- same minute look identical; only rows with second-level times can be called duplicates
+                   AND NOT ({fhv} AND second(pickup_at) = 0) AS f_dup
+            FROM trips""")
+        con.execute(f"""COPY (SELECT DATE '{ym}-01' AS month, '{job}' AS job, mode, count(*) AS raw_rows,
+                  count(*) FILTER (WHERE f_month) AS fail_month, count(*) FILTER (WHERE f_duration) AS fail_duration,
+                  count(*) FILTER (WHERE f_distance) AS fail_distance, count(*) FILTER (WHERE f_zone) AS fail_zone,
+                  count(*) FILTER (WHERE f_speed) AS fail_speed, count(*) FILTER (WHERE f_fare) AS fail_fare,
+                  count(*) FILTER (WHERE f_dup) AS duplicates, count(*) FILTER (WHERE i_neg_app_fare) AS info_negative_app_fare,
+                  count(*) FILTER (WHERE pu_zone IS NULL) AS info_missing_pickup_zone,
+                  count(*) FILTER (WHERE NOT (f_month OR f_duration OR f_distance OR f_zone)) AS kept_v1_rules,
+                  count(*) FILTER (WHERE NOT (f_month OR f_duration OR f_distance OR f_zone OR f_speed OR f_fare OR f_dup)) AS kept
+                 FROM flagged GROUP BY mode) TO '{out_path("dq", job)}' (FORMAT parquet)""")
+        con.execute("""CREATE OR REPLACE TEMP TABLE clean AS SELECT * EXCLUDE (f_month, f_duration, f_distance, f_zone, f_speed, f_fare, f_dup, i_neg_app_fare)
+                       FROM flagged WHERE NOT (f_month OR f_duration OR f_distance OR f_zone OR f_speed OR f_fare OR f_dup)""")
+        con.execute("DROP TABLE flagged")
     n = con.execute("SELECT count(*) FROM clean").fetchall()[0][0]
     month = f"DATE '{ym}-01'"
     q = {
@@ -173,7 +225,7 @@ def run_tlc(kind, ym):
     con = connect()
     try:
         tlc_view(con, kind, path, ym)
-        n = aggregate(con, job, ym)
+        n = aggregate(con, job, ym, fhv=(kind == "fhv"))
     finally:
         con.close()
         path.unlink(missing_ok=True)
@@ -260,7 +312,7 @@ def run(job):
 def all_jobs(citibike_keys):
     jobs = []
     for kind, first in FIRST.items():
-        jobs += [f"tlc:{kind}:{ym}" for ym in months(first, LAST)]
+        jobs += [f"tlc:{kind}:{ym}" for ym in months(first, LAST_BY_KIND.get(kind, LAST))]
     jobs += [f"citibike:{k}" for k in citibike_keys]
     return jobs
 
@@ -272,6 +324,10 @@ if __name__ == "__main__":
     ap.add_argument("--limit", type=int, default=0)
     a = ap.parse_args()
     keys = [l.split()[0] for l in (REF / "citibike_keys.txt").read_text().split("\n") if l.strip()]
+    recent = set(months((dt.date.today().replace(day=1) - dt.timedelta(days=31 * RETRY_ABSENT_MONTHS)).strftime("%Y-%m"), LAST))
+    for marker in DONE.glob("tlc_*"):   # forget absent markers for recent months so they are tried again
+        if marker.name.rsplit("_", 1)[-1] in recent and marker.read_text().startswith("absent"):
+            marker.unlink()
     jobs = [j for j in all_jobs(keys) if not (DONE / j.replace(":", "_")).exists()]
     if a.only:
         jobs = [j for j in jobs if any(f":{o}" in j or j.startswith(o) for o in a.only.split(","))]

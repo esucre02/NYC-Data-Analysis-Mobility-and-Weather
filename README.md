@@ -1,92 +1,83 @@
-# NYC Multimodal Urban Mobility & Weather Elasticity
+# NYC mobility and weather, 2009 to 2026
 
-An end-to-end data engineering and analytics project on **3.9 billion NYC trips from 2009 to 2026**: yellow and green taxis,
-Uber, Lyft and Juno/Via (TLC FHVHV), and Citi Bike, joined to NOAA Central Park hourly weather. It ends in a full-screen,
-TRON-styled interactive 3D map of every street and building in the city.
+Every recorded taxi, Uber, Lyft, Via/Juno and Citi Bike trip in New York City since 2009 (**4.53 billion raw records,
+4.45 billion after cleaning**), joined to hourly weather from three NOAA stations, modelled, and drawn on an
+interactive 3D map of every street and building in the city.
 
-![Default view: Midtown in 3D](docs/screenshots/default_view.png)
+**[Open the live demo](https://esucre02.github.io/NYC-Data-Analysis-Mobility-and-Weather/)** (WebGL; desktop browser
+recommended) and press *Take the 2-minute tour*. [Tour video (MP4)](docs/media/tour.mp4).
 
-## The 3D map
-- Every street (381k edges, Overture Maps) carries modelled traffic routed on shortest street paths. Each one pulses like a heartbeat: busy streets beat fast, quiet ones slowly.
-- Every building (Overture footprints and heights), streamed as tiles.
-- Each mode has its own pulse colour, and selected modes blend.
-- A glass side menu holds all controls. A borough picker flies to any of the five boroughs and filters stats and the top 15 routes.
-- **Weather mode:** rain, snow, heat or cold rescale every street using the fitted weather elasticities for that mode and year. Rain and snow also fall across the city as animated neon streaks and drifting flakes, hidden behind buildings.
-- **Time of day:** an hour slider with playback, based on each zone's hour-of-day profile.
-- **Compare:** any two years, with streets coloured green for growth and red for decline.
-- **Search:** any NYC street or taxi zone. The map flies to street level and highlights it.
-- **Shareable links and saved views:** the link keeps the view. Views can be saved privately or shared.
+![The guided tour](docs/media/tour.gif)
+
+## Findings
+| Question | Answer | Report |
+|---|---|---|
+| Did congestion pricing (Jan 2025) change travel in the zone? | Citi Bike trips in the zone rose **about 10%** against Upper Manhattan, in every specification. The drop in app rides (−4.5%) disappears once pre-existing trends are allowed for. Traffic speeds rose about 2% at first; the gain had faded by 2026. | [congestion_pricing.md](analysis/reports/congestion_pricing.md) |
+| How does weather change demand? | Heavy rain cuts Citi Bike trips by **68%** [64, 71] and raises Uber trips by **19%** [15, 23]. Yellow-taxi rain effects are not significant once the model is corrected for overdispersion and serial correlation. Holds with a three-station rain measure. | [weather_elasticity.md](analysis/reports/weather_elasticity.md) |
+| Who gained service? | In 2012 the poorest fifth of neighbourhoods took **1/68th** of the taxi trips per resident of the richest fifth. App rides cut the gap to **1/3** by 2025, and make up 97% of car-hire trips there. Citi Bike stays concentrated in richer areas. | [equity.md](analysis/reports/equity.md) |
+| Can daily demand be forecast? | LightGBM beats "same day last week" by 14-49% MAPE over a 46-month rolling backtest (Citi Bike 13% vs 26%), most on bad-weather days. | [demand_forecast.md](analysis/reports/demand_forecast.md) |
+| How clean is the raw data? | 1.6% of rows removed, each traced to a file and a rule. Found 1.7M duplicated rows in Sept 2010 and a surge of fare-reversal rows in 2025. | [data_quality.md](analysis/reports/data_quality.md) |
+| Does the street map show real traffic? | Only partly. Against 2,142 NYC DOT counted street-years, the modelled volumes rank-correlate at 0.36, and add little beyond road class (cross-validated R² 0.41 → 0.44). The map shows where TLC trips are routed, not total traffic. | [street_model_validation.md](analysis/reports/street_model_validation.md) |
+
+These are associations and quasi-experimental estimates with stated assumptions, not proof of cause; each report lists its limits.
+
+## Architecture
+```
+TLC trip files (557 months)  ─┐                                     ┌─ analyses: weather NB2 models, congestion DiD,
+Citi Bike system data         ├─ process.py ── per-month aggregates ─┤  LightGBM backtest, equity, DOT validation
+NOAA GHCNh (3 stations)       ┘  download → clean (7 logged rules)   └─ dbt warehouse (DuckDB, 17 tests) ─┬─ warehouse/ Parquet
+                                 → DuckDB aggregate → delete raw                                         └─ web/data + map assets
+Orchestration: Dagster asset graph (orchestration/definitions.py), monthly schedule
+CI: GitHub Actions runs lint, dbt build and tests on a June 2024 sample, and builds the Docker image
+Refresh: a monthly GitHub Actions run adds new months and commits the updated tables
+```
+- **Scale on one machine:** each raw month (up to 20M rows) is downloaded, cleaned and aggregated in DuckDB, then deleted,
+  so the full history fits in under 1 GB of aggregates instead of the raw files. Resumable by design.
+- **dbt** ([`dbt/`](dbt)): staging → core → marts with schema and data tests. The port was checked to reproduce the old
+  SQL warehouse row for row before the switch, and its tests caught a real cleaning bug (see the data-quality report).
+- **Dagster** ([`orchestration/definitions.py`](orchestration/definitions.py)): ingest, dbt models, export and analyses as one
+  asset graph with lineage. `dagster dev -f orchestration/definitions.py` opens the UI.
+- **Docker:** `docker build -t nyc-mobility .` then `docker run -v "$PWD/data:/app/data" nyc-mobility` runs a refresh.
+- **Map:** WebGL from scratch (no map library): 381k street edges and 1.09M building footprints from Overture Maps,
+  streamed as gzip tiles; modelled traffic per street from shortest-path routing of zone-to-zone flows.
+
+## The map
+- Every street pulses like a heartbeat: faster means busier. Each mode has its own colour, and selected modes blend.
+- Borough picker, month slider with playback, hour of day, weather scenarios (driven by the fitted models) with rain and
+  snow animation, year-to-year comparison, street search, shareable links and saved views.
+- Guided tour through six findings. Colour-blind-safe palette (Okabe-Ito hues; growth and decline in blue and orange).
 
 | | |
 |---|---|
-| ![Street level](docs/screenshots/street_level.png) | ![Brooklyn](docs/screenshots/brooklyn.png) |
-| ![Heavy rain scenario](docs/screenshots/weather_rain.png) | ![8 AM](docs/screenshots/hour_8am.png) |
-| ![Compare with 2019](docs/screenshots/compare_2019.png) | ![Search Broadway](docs/screenshots/search_broadway.png) |
-| ![Rain animation](docs/screenshots/rain_animation.png) | ![Snow animation](docs/screenshots/snow_animation.png) |
-
-Live page (Claude artifact): https://claude.ai/artifact/SSmA4eTmPEpaepYxeN8gMk
-
-Map code: `web/page2/index.html` (page, side menu, features) and `web/page2/map3d.js` (WebGL renderer).
-## Analysis reports
-- [Congestion pricing (Jan 2025): what changed in the zone](analysis/reports/congestion_pricing.md): difference-in-differences and event studies.
-- [Weather elasticity, checked](analysis/reports/weather_elasticity.md): negative binomial, week-clustered errors, random-effects pooling.
-- [Next-day demand forecast](analysis/reports/demand_forecast.md): LightGBM with a rolling monthly backtest against naive baselines.
-- [Street model validation](analysis/reports/street_model_validation.md): modelled routes vs NYC DOT traffic counts.
+| ![Whole city](docs/screenshots/overview.png) | ![Yellow taxi, 2019 against 2012](docs/screenshots/compare_years.png) |
+| ![Heavy rain scenario](docs/screenshots/weather_rain.png) | ![Story mode](docs/screenshots/story_mode.png) |
+| ![Street level](docs/screenshots/street_level.png) | ![Search Broadway](docs/screenshots/search_broadway.png) |
 
 ## Where the data is
-- **`warehouse/`**: every warehouse table as Parquet, 3.92 billion trips aggregated by hour, month, zone, route and station, plus hourly weather. See [warehouse/README.md](warehouse/README.md).
-- **`web/data/`**: page-ready datasets (monthly trips by mode, zone activity, stations, top routes, weather effects, taxi-zone map).
-- **`analysis/output/`**: weather-elasticity model results per mode and year.
-- **`web/assets/`**: binary map data (streets, traffic per street, building tiles).
+- [`warehouse/`](warehouse): every warehouse table as Parquet (hourly, zone, route, station and data-quality tables, weather).
+- `analysis/output/`: model results behind each report. `web/data/` and `web/assets/`: the page's datasets and map tiles.
+- Raw monthly files are not stored; the pipeline downloads them again.
 
-Raw monthly trip files and the DuckDB files (`data/`, about 9 GB) are not stored; `pipeline/history/process.py` rebuilds them.
-
-## 2021 pilot pipeline
-
-## Run
+## Run it
 ```
-pip install duckdb pandas pyarrow rdata shapely statsmodels
-python pipeline/ingest.py            # download raw files (~1.4 GB)
-python -I pipeline/extract_citibike.py
-python pipeline/build_zones.py       # taxi-zone polygons -> GeoJSON + dim_zone
-python pipeline/run_models.py        # DuckDB: staging -> core -> marts + data tests
-python analysis/elasticity.py        # Poisson weather-elasticity models
-python analysis/export_web.py        # page-ready datasets in web/data
+pip install -r requirements.txt
+cd pipeline/history && NM_RULES=v2 python process.py --workers 3 && python fetch_weather.py && cd ../..
+cd dbt && dbt build --profiles-dir . && cd ..          # warehouse + tests -> data/history.duckdb
+python analysis/elasticity_v2.py                         # and the other scripts in analysis/
+python web/build_demo.py site                            # the stand-alone demo in site/
 ```
-
-## Layout
-- `pipeline/` ingest, extraction, zone geometry, model runner with dbt-style tests
-- `sql/staging` typed raw sources (stg_yellow, stg_green, stg_citibike, stg_weather_obs, stg_weather_daily)
-- `sql/core` dim_weather_hour, dim_station, fct_trips (unified trip fact), plus dim_zone/station_zone from Python
-- `sql/marts` mart_hourly_mode (model table), mart_zone_activity, mart_zone_hod, mart_station_activity
-- `analysis/` elasticity model and web export; `web/page` the interactive page source
+Or run every step in order: `dagster job execute -f orchestration/definitions.py -j monthly_refresh`.
+A full first run downloads every source file once (about an hour with 3 workers); later runs fetch only new months.
+Map geometry (streets, buildings, routing) is built by the `build_*`, `fetch_*` and `export_*` scripts in `pipeline/history/`.
 
 ## Sources
-- TLC trip records: DataTalksClub GitHub mirror of the official TLC files (TLC CloudFront was unreachable from the build environment)
-- Citi Bike: s3.amazonaws.com/tripdata/2021-citibike-tripdata.zip
-- NOAA Global Hourly (ISD), station 725053-94728 (= USW00094728), AWS Open Data bucket noaa-global-hourly-pds
-- Taxi zone polygons: beanumber/nyctaxi (sp object of the TLC taxi_zones shapefile)
+NYC TLC trip records (yellow 2009+, green 2014+, for-hire base files 2015 to Jan 2019, high-volume for-hire Feb 2019+);
+Citi Bike system data (2013+); NOAA GHCNh hourly (Central Park, JFK, LaGuardia) and GHCN-Daily snow depth; NYC DOT
+automated traffic counts; HUD low/moderate-income tract data and 2020 census tracts (NYC Open Data); TLC taxi zones;
+Overture Maps roads and buildings.
 
-## Data tests (all pass)
-One row per weather hour; no null temperatures; <2% imputed hours; every trip joins to weather;
-durations in bounds; >=10M rows; taxi pickups have zones; bike trips have stations; complete hour x mode grid; mart sums to fact.
-
-## History pipeline, 2009 to 2026 (current)
-3.92 billion trips: yellow taxi 1.81B (2009-01 to 2026-10), Uber 1.22B and Lyft 448M (2019-02+), Citi Bike 336M (2013-06 to 2026-11),
-green taxi 82M (2014-01+), Juno/Via 20M (2019-02 to 2021-10).
-```
-python pipeline/history/build_cells.py          # 0.001-degree grid -> taxi zone (for coordinate-era data)
-python pipeline/history/process.py --workers 2   # every source month: download -> DuckDB aggregates -> delete (resumable)
-python pipeline/history/fetch_streets.py         # Overture Maps road segments for NYC
-python pipeline/history/build_streets.py         # car/bike street graphs + display layer
-python pipeline/history/build_paths.py           # shortest street paths for all 69k zone pairs
-python pipeline/history/build_warehouse.py       # data/history.duckdb (weather + marts) + tests
-python analysis/history_elasticity.py            # Poisson per mode-year, pooled
-python pipeline/history/build_flows.py           # street heat per mode-year + top routes per mode-month
-python analysis/export_history_web.py            # page files in web/data
-python pipeline/history/fetch_buildings.py && python pipeline/history/build_buildings.py   # building tiles
-python pipeline/history/build_flows_all.py && python pipeline/history/export_street_flow.py  # traffic on every street
-python pipeline/history/export_map_extras.py     # street-to-zone and hour-of-day profiles (weather/time modes)
-python pipeline/history/export_routes_boro.py    # top 15 routes per borough, mode and month
-```
-Weather: NOAA GHCNh hourly (Central Park USW00094728) + GHCN-Daily snow depth.
+## Known limits
+- App rides before February 2019 come from less detailed files, so app series have a definition break there.
+- Street traffic on the map is modelled from routing, not measured; see the validation report.
+- Completed trips reflect supply (drivers, docks) as well as demand.
+- The first version of this project (one year, 2021) and replaced code are kept in [`archive/`](archive).
