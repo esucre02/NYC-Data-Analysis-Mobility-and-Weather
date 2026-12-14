@@ -1,0 +1,8 @@
+road_class,segments,spearman
+motorway,170,0.148
+primary,463,0.279
+residential,595,0.405
+secondary,580,0.344
+tertiary,268,0.256
+trunk,46,0.189
+unclassified,20,0.101

@@ -305,7 +305,7 @@ details.nm-details li { color: var(--color-fg-muted); font-size: var(--cds-font-
 
   <section class="nm-card" id="precip-section">
     <h2 class="nm-h2">Rain and snow: change in hourly trips versus a dry hour, all years</h2>
-    <p class="nm-note">Poisson models fitted per mode and year, then pooled, with 95% intervals. They hold temperature, wind, snow on the ground, hour of day by weekday or weekend, and week fixed.</p>
+    <p class="nm-note">Negative binomial models fitted per mode and year, then pooled as a random-effects meta-analysis, with 95% intervals. They hold temperature, wind, snow on the ground, hour of day by weekday or weekend, and week fixed.</p>
     <div class="nm-chart dash-skeleton" id="precip-chart" data-draw="precip" data-source="effects"></div>
     <div class="nm-legend" data-draw="legend"></div>
   </section>
@@ -354,7 +354,7 @@ details.nm-details li { color: var(--color-fg-muted); font-size: var(--cds-font-
       <li>Routes: zone centres (and Citi Bike stations) are snapped to the street graph, and the busiest routes follow the shortest street path.</li>
       <li>Traffic on every street: each year's zone-to-zone trips are spread over the whole street network. Half of each trip starts at one of 16 sample street points in its pickup zone and ends at any street point in its drop-off zone, and the other half runs the other way, each on the shortest street path. Summed over 4,134 car and 3,264 bike source points, this gives modelled yearly trips on every one of the 381,591 street segments. One-way streets, turn rules and congestion are not modelled, so these are estimates of where trips travel, not GPS traces or traffic counts.</li>
       <li>Buildings: 1,091,749 footprints and heights from Overture Maps (OpenStreetMap, Microsoft and other sources), simplified to about half a metre. Buildings without a known height use 3.2 m per floor, or 8 m.</li>
-      <li>Model: per mode and calendar year, a Poisson regression of hourly trips on rain and snow class, temperature band, snow on the ground and wind, with hour of day by weekday or weekend and ISO week fixed effects, standard errors clustered by day. Yearly log effects are pooled by inverse-variance weighting. Effects are percent changes, exp(b) − 1.</li>
+      <li>Model: per mode and calendar year, a negative binomial (NB2) regression of hourly trips on rain and snow class, temperature band, snow on the ground and wind, with hour of day by weekday or weekend and ISO week fixed effects. Hourly counts are heavily overdispersed (Pearson dispersion 12 to 420) and serially correlated (lag-1 residual autocorrelation about 0.8), so standard errors are clustered by ISO week. Yearly effects are pooled with a DerSimonian-Laird random-effects model, because the effects change from year to year. Effects are percent changes, exp(b) − 1.</li>
       <li>Limits: one weather station for the whole city; completed trips reflect supply as well as demand; pre-2019 for-hire trips (including early Uber) are not in the high-volume files and are left out.</li>
     </ul>
   </details>

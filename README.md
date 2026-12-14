@@ -27,6 +27,12 @@ TRON-styled interactive 3D map of every street and building in the city.
 Live page (Claude artifact): https://claude.ai/artifact/SSmA4eTmPEpaepYxeN8gMk
 
 Map code: `web/page2/index.html` (page, side menu, features) and `web/page2/map3d.js` (WebGL renderer).
+## Analysis reports
+- [Congestion pricing (Jan 2025): what changed in the zone](analysis/reports/congestion_pricing.md): difference-in-differences and event studies.
+- [Weather elasticity, checked](analysis/reports/weather_elasticity.md): negative binomial, week-clustered errors, random-effects pooling.
+- [Next-day demand forecast](analysis/reports/demand_forecast.md): LightGBM with a rolling monthly backtest against naive baselines.
+- [Street model validation](analysis/reports/street_model_validation.md): modelled routes vs NYC DOT traffic counts.
+
 ## Where the data is
 - **`warehouse/`**: every warehouse table as Parquet, 3.92 billion trips aggregated by hour, month, zone, route and station, plus hourly weather. See [warehouse/README.md](warehouse/README.md).
 - **`web/data/`**: page-ready datasets (monthly trips by mode, zone activity, stations, top routes, weather effects, taxi-zone map).

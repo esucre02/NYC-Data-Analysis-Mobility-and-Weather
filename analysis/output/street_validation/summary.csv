@@ -1,0 +1,7 @@
+,0
+segments_matched,2142.0
+segment_years,2142.0
+unique_segments,1870.0
+spearman_all,0.356
+spearman_road_class_only_baseline,0.708
+manhattan_spearman,0.357

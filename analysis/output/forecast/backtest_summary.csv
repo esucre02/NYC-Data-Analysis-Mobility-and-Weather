@@ -1,0 +1,6 @@
+mode,mape_model,wape_model,mape_naive7,wape_naive7,mape_wk4,wape_wk4,mape_bad_weather_model,mape_bad_weather_naive7,improvement_vs_naive7_pct,days,bad_weather_days
+citi_bike,13.08,10.34,25.73,19.14,23.71,17.75,25.36,63.61,49.2,1382,163
+green_taxi,7.9,7.2,9.22,8.44,8.57,7.71,12.31,12.5,14.3,1398,169
+lyft,5.14,5.08,7.69,7.52,7.47,7.29,7.98,10.65,33.2,1400,171
+uber,4.14,4.1,6.95,6.79,6.46,6.28,6.43,9.1,40.4,1399,170
+yellow_taxi,6.67,6.37,10.61,9.69,10.57,9.64,10.09,14.45,37.1,1396,168
