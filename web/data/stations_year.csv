@@ -710,7 +710,7 @@ year,station_name,lat,lng,trips,member_share
 2015,Greenwich Ave & 8 Ave,40.73902,-74.00264,67519,0.924
 2015,Broadway & E 22 St,40.74034,-73.98955,67125,0.919
 2015,Carmine St & 6 Ave,40.73039,-74.00215,65074,0.874
-2015,Vesey Pl & River Terrace,40.71534,-74.01658,64855,0.817
+2015,Vesey Pl & River Terrace,40.71534,-74.01658,64856,0.817
 2015,8 Ave & W 33 St,40.75155,-73.99393,64552,0.935
 2015,W 41 St & 8 Ave,40.75641,-73.99003,64334,0.929
 2015,Broadway & W 60 St,40.76916,-73.98192,62411,0.735
@@ -724,11 +724,11 @@ year,station_name,lat,lng,trips,member_share
 2015,Barrow St & Hudson St,40.73172,-74.00674,58290,0.916
 2015,W 31 St & 7 Ave,40.74916,-73.9916,56538,0.943
 2015,Central Park S & 6 Ave,40.76591,-73.97634,55641,0.343
-2015,Centre St & Chambers St,40.71273,-74.00461,55343,0.521
+2015,Centre St & Chambers St,40.71273,-74.00461,55341,0.521
 2015,W 38 St & 8 Ave,40.75467,-73.99138,52910,0.929
 2015,W 24 St & 7 Ave,40.74488,-73.9953,52850,0.939
 2015,W 18 St & 6 Ave,40.73971,-73.99456,52567,0.94
-2015,Barclay St & Church St,40.71291,-74.0102,52354,0.887
+2015,Barclay St & Church St,40.71291,-74.0102,52353,0.887
 2015,1 Ave & E 15 St,40.73222,-73.98166,51656,0.944
 2015,W 22 St & 10 Ave,40.74692,-74.00452,50897,0.889
 2015,Grand Army Plaza & Central Park S,40.7644,-73.97371,50888,0.54
@@ -750,7 +750,7 @@ year,station_name,lat,lng,trips,member_share
 2015,Mercer St & Bleecker St,40.72679,-73.99695,46034,0.907
 2015,Broadway & W 58 St,40.76695,-73.98169,45941,0.752
 2015,E 16 St & 5 Ave,40.73726,-73.99239,45692,0.929
-2015,Greenwich St & Warren St,40.71542,-74.01122,45429,0.895
+2015,Greenwich St & Warren St,40.71542,-74.01122,45431,0.895
 2015,W 33 St & 7 Ave,40.7502,-73.99093,45312,0.9
 2015,11 Ave & W 27 St,40.7514,-74.00523,44641,0.872
 2015,E 33 St & 2 Ave,40.74402,-73.97606,44502,0.936
@@ -758,7 +758,7 @@ year,station_name,lat,lng,trips,member_share
 2015,E 12 St & 3 Ave,40.73223,-73.9889,44340,0.929
 2015,W 39 St & 9 Ave,40.75646,-73.99372,43792,0.916
 2015,E 25 St & 2 Ave,40.73913,-73.97974,43209,0.942
-2015,MacDougal St & Prince St,40.7271,-74.00297,43193,0.908
+2015,MacDougal St & Prince St,40.7271,-74.00297,43193,0.907
 2015,W 22 St & 8 Ave,40.74475,-73.99915,42942,0.926
 2015,St Marks Pl & 2 Ave,40.72842,-73.98714,42909,0.899
 2015,E 20 St & 2 Ave,40.73588,-73.98205,42783,0.939
@@ -784,7 +784,7 @@ year,station_name,lat,lng,trips,member_share
 2015,Allen St & Rivington St,40.7202,-73.98998,38848,0.879
 2015,E 24 St & Park Ave S,40.74096,-73.98602,38684,0.925
 2015,1 Ave & E 30 St,40.74144,-73.97536,38442,0.946
-2015,Allen St & E Houston St,40.72205,-73.98911,38419,0.862
+2015,Allen St & E Houston St,40.72205,-73.98911,38418,0.862
 2015,Mott St & Prince St,40.72318,-73.9948,38379,0.859
 2015,Broadway & W 49 St,40.76065,-73.98443,37843,0.815
 2015,W 43 St & 10 Ave,40.76009,-73.99462,37562,0.911
@@ -797,15 +797,15 @@ year,station_name,lat,lng,trips,member_share
 2015,Broadway & W 55 St,40.76527,-73.98192,35977,0.871
 2015,E 31 St & 3 Ave,40.74394,-73.97966,35975,0.93
 2015,W 20 St & 8 Ave,40.74345,-74.00004,35920,0.917
-2015,8 Ave & W 52 St,40.76371,-73.98516,35912,0.862
+2015,8 Ave & W 52 St,40.76371,-73.98516,35911,0.862
 2015,E 58 St & 3 Ave,40.76096,-73.96724,35864,0.903
 2015,E 2 St & Avenue B,40.72217,-73.98369,35702,0.917
 2015,Suffolk St & Stanton St,40.72066,-73.98518,35652,0.907
 2015,E 4 St & 2 Ave,40.72628,-73.98978,35603,0.921
 2015,Sullivan St & Washington Sq,40.73048,-73.99906,35370,0.877
-2015,Forsyth St & Broome St,40.71894,-73.99266,35120,0.913
+2015,Forsyth St & Broome St,40.71894,-73.99266,35120,0.912
 2015,W 44 St & 5 Ave,40.755,-73.98014,34796,0.887
-2015,West Thames St,40.70835,-74.01713,34785,0.836
+2015,West Thames St,40.70835,-74.01713,34784,0.836
 2015,11 Ave & W 41 St,40.7603,-73.99884,34641,0.888
 2015,E 11 St & 1 Ave,40.72954,-73.98427,34630,0.923
 2015,Canal St & Rutgers St,40.71427,-73.9899,34584,0.929
@@ -818,8 +818,8 @@ year,station_name,lat,lng,trips,member_share
 2015,E 16 St & Irving Pl,40.73524,-73.98759,33489,0.951
 2015,St Marks Pl & 1 Ave,40.72779,-73.98565,33315,0.901
 2015,W 37 St & 10 Ave,40.7566,-73.9979,33258,0.921
-2015,W 45 St & 8 Ave,40.75929,-73.9886,33008,0.846
-2015,Allen St & Hester St,40.71606,-73.99191,32441,0.915
+2015,W 45 St & 8 Ave,40.75929,-73.9886,33009,0.846
+2015,Allen St & Hester St,40.71606,-73.99191,32442,0.915
 2015,Broadway & W 51 St,40.76229,-73.98336,32264,0.866
 2015,Great Jones St,40.72743,-73.99379,32203,0.908
 2015,W 51 St & 6 Ave,40.76066,-73.98042,31842,0.849
@@ -833,7 +833,7 @@ year,station_name,lat,lng,trips,member_share
 2015,E 2 St & 2 Ave,40.72503,-73.9907,30423,0.889
 2015,W 14 St & The High Line,40.74195,-74.00803,30191,0.672
 2015,Howard St & Centre St,40.71911,-73.99973,29841,0.841
-2015,E 10 St & 5 Ave,40.73332,-73.9951,29813,0.917
+2015,E 10 St & 5 Ave,40.73332,-73.9951,29813,0.916
 2015,W 29 St & 9 Ave,40.75007,-73.99839,29546,0.902
 2015,W 47 St & 10 Ave,40.7627,-73.99301,29497,0.911
 2015,W 49 St & 8 Ave,40.76227,-73.98788,29412,0.928
@@ -886,11 +886,11 @@ year,station_name,lat,lng,trips,member_share
 2015,E 51 St & Lexington Ave,40.75715,-73.97208,22610,0.883
 2015,6 Ave & Canal St,40.72244,-74.00566,22598,0.821
 2015,Hudson St & Reade St,40.71625,-74.00911,22490,0.894
-2015,Bialystoker Pl & Delancey St,40.71623,-73.98261,22168,0.933
+2015,Bialystoker Pl & Delancey St,40.71623,-73.98261,22168,0.932
 2015,Broadway & W 37 St,40.75173,-73.98754,21861,0.866
 2015,Centre St & Worth St,40.71495,-74.00234,21767,0.714
 2015,Broadway & W 36 St,40.75098,-73.98765,21764,0.86
-2015,Norfolk St & Broome St,40.71723,-73.98802,21703,0.902
+2015,Norfolk St & Broome St,40.71723,-73.98802,21704,0.902
 2015,W 34 St & 11 Ave,40.75594,-74.00212,21454,0.698
 2015,Division St & Bowery,40.71413,-73.99705,21437,0.879
 2015,Rivington St & Chrystie St,40.7211,-73.99193,21334,0.859
@@ -906,8 +906,8 @@ year,station_name,lat,lng,trips,member_share
 2015,E 37 St & Lexington Ave,40.74824,-73.97831,20368,0.928
 2015,South St & Whitehall St,40.70122,-74.01234,20329,0.723
 2015,Bus Slip & State St,40.70191,-74.01394,20241,0.612
-2015,Reade St & Broadway,40.7145,-74.00563,20110,0.846
-2015,W 59 St & 10 Ave,40.77051,-73.98804,19975,0.886
+2015,Reade St & Broadway,40.7145,-74.00563,20111,0.847
+2015,W 59 St & 10 Ave,40.77051,-73.98804,19975,0.885
 2015,E 2 St & Avenue C,40.72087,-73.98086,19890,0.934
 2015,Leonard St & Church St,40.71757,-74.00555,19800,0.894
 2015,Clinton St & Grand St,40.7156,-73.98703,19735,0.916
@@ -922,9 +922,9 @@ year,station_name,lat,lng,trips,member_share
 2015,William St & Pine St,40.70718,-74.00887,18684,0.9
 2015,York St & Jay St,40.70149,-73.98657,18309,0.826
 2015,Duane St & Greenwich St,40.71749,-74.01046,18252,0.911
-2015,Henry St & Grand St,40.71422,-73.98135,18202,0.948
+2015,Henry St & Grand St,40.71422,-73.98135,18201,0.948
 2015,1 Ave & E 68 St,40.76501,-73.95818,18118,0.911
-2015,W 54 St & 9 Ave,40.76585,-73.98691,17812,0.908
+2015,W 54 St & 9 Ave,40.76585,-73.98691,17812,0.907
 2015,E 5 St & Avenue C,40.72299,-73.97995,17745,0.938
 2015,Metropolitan Ave & Bedford Ave,40.71535,-73.96024,17585,0.713
 2015,Front St & Maiden Ln,40.70531,-74.00613,17559,0.84
@@ -967,7 +967,7 @@ year,station_name,lat,lng,trips,member_share
 2015,Pike St & Monroe St,40.71173,-73.99193,11514,0.896
 2015,Columbus Ave & W 72 St,40.77706,-73.97898,11425,0.832
 2015,E 72 St & York Ave,40.76664,-73.95348,11325,0.908
-2015,Grand St & Havemeyer St,40.71287,-73.95698,11022,0.783
+2015,Grand St & Havemeyer St,40.71287,-73.95698,11022,0.782
 2015,Atlantic Ave & Fort Greene Pl,40.68383,-73.97632,10991,0.778
 2015,W 63 St & Broadway,40.77164,-73.98261,10959,0.825
 2015,1 Ave & E 78 St,40.7714,-73.95352,10854,0.898
@@ -1010,7 +1010,7 @@ year,station_name,lat,lng,trips,member_share
 2015,Amsterdam Ave & W 73 St,40.77967,-73.98093,8097,0.908
 2015,W Houston St & Hudson St,40.72874,-74.00749,8093,0.962
 2015,Bond St & Schermerhorn St,40.68807,-73.98411,7939,0.924
-2015,Cumberland St & Lafayette Ave,40.68753,-73.97265,7840,0.935
+2015,Cumberland St & Lafayette Ave,40.68753,-73.97265,7839,0.935
 2015,DeKalb Ave & S Portland Ave,40.68981,-73.97493,7764,0.881
 2015,E 48 St & 5 Ave,40.75725,-73.97806,7717,0.876
 2015,3 Ave & E 62 St,40.76313,-73.96527,7618,0.889
@@ -1027,7 +1027,7 @@ year,station_name,lat,lng,trips,member_share
 2015,5 Ave & E 63 St,40.7665,-73.97148,6885,0.509
 2015,E 59 St & Madison Ave,40.76351,-73.97109,6876,0.851
 2015,E 40 St & Madison Ave,40.75159,-73.98043,6836,0.932
-2015,Fulton St & Clermont Ave,40.68416,-73.96922,6775,0.863
+2015,Fulton St & Clermont Ave,40.68416,-73.96922,6775,0.864
 2015,Hanson Pl & St Felix St,40.68516,-73.97711,6718,0.95
 2015,E 85 St & York Ave,40.77537,-73.94803,6708,0.912
 2015,Avenue D & E 12 St,40.72581,-73.97422,6649,0.917
@@ -1037,12 +1037,12 @@ year,station_name,lat,lng,trips,member_share
 2015,Vernon Blvd & 50 Ave,40.74233,-73.95412,6427,0.908
 2015,Macon St & Nostrand Ave,40.68098,-73.95005,6379,0.873
 2015,Emerson Pl & Myrtle Ave,40.69363,-73.96224,6378,0.9
-2015,Ashland Pl & Hanson Pl,40.68528,-73.97806,6347,0.947
+2015,Ashland Pl & Hanson Pl,40.68528,-73.97806,6347,0.948
 2015,E 59 St & Sutton Pl,40.75849,-73.95921,6259,0.913
-2015,Lefferts Pl & Franklin Ave,40.68034,-73.95577,6207,0.835
+2015,Lefferts Pl & Franklin Ave,40.68034,-73.95577,6207,0.836
 2015,Bedford Ave & Nassau Ave,40.72312,-73.95212,6190,0.78
 2015,Columbia Heights & Cranberry St,40.70038,-73.99548,6134,0.579
-2015,Clermont Ave & Lafayette Ave,40.68764,-73.96969,6132,0.869
+2015,Clermont Ave & Lafayette Ave,40.68764,-73.96969,6132,0.87
 2015,W 74 St & Columbus Ave,40.77857,-73.97755,5962,0.851
 2015,Front St & Gold St,40.70224,-73.98258,5896,0.84
 2015,S Portland Ave & Hanson Pl,40.6854,-73.97431,5793,0.916
@@ -1060,11 +1060,11 @@ year,station_name,lat,lng,trips,member_share
 2015,46 Ave & 5 St,40.74731,-73.95451,5162,0.879
 2015,Graham Ave & Conselyea St,40.71514,-73.94451,5159,0.906
 2015,Nassau Ave & Russell St,40.72557,-73.94434,5141,0.893
-2015,Clinton Ave & Flushing Ave,40.69794,-73.96987,4937,0.581
-2015,Nassau St & Navy St,40.6984,-73.98069,4869,0.583
+2015,Clinton Ave & Flushing Ave,40.69794,-73.96987,4937,0.58
+2015,Nassau St & Navy St,40.6984,-73.98069,4869,0.582
 2015,Lexington Ave & Classon Ave,40.68677,-73.95928,4860,0.906
 2015,Willoughby Ave & Walworth St,40.69332,-73.95382,4825,0.851
-2015,Clermont Ave & Park Ave,40.69573,-73.9713,4667,0.95
+2015,Clermont Ave & Park Ave,40.69573,-73.9713,4668,0.95
 2015,3 Ave & Schermerhorn St,40.68683,-73.97968,4647,0.865
 2015,Fulton St & Washington Ave,40.68305,-73.96492,4626,0.874
 2015,Carlton Ave & Park Ave,40.69581,-73.97356,4582,0.944
@@ -1087,7 +1087,7 @@ year,station_name,lat,lng,trips,member_share
 2015,Driggs Ave & N Henry St,40.72325,-73.94308,3848,0.914
 2015,W 82 St & Central Park West,40.78275,-73.97137,3762,0.778
 2015,India St & Manhattan Ave,40.73232,-73.95509,3722,0.827
-2015,Henry St & Poplar St,40.70047,-73.99145,3696,0.712
+2015,Henry St & Poplar St,40.70047,-73.99145,3696,0.713
 2015,Amsterdam Ave & W 82 St,40.78525,-73.97667,3695,0.893
 2015,W 78 St & Broadway,40.7834,-73.98093,3648,0.869
 2015,Lexington Ave & E 63 St,40.7644,-73.96649,3491,0.924
@@ -1107,7 +1107,7 @@ year,station_name,lat,lng,trips,member_share
 2015,E 67 St & Lexington Ave,40.76734,-73.96486,2607,0.743
 2015,Leonard St & Grand St,40.71104,-73.94714,2550,0.82
 2015,45 Rd & 11 St,40.74709,-73.94977,2440,0.888
-2015,Flushing Ave & Carlton Ave,40.69788,-73.9735,2364,0.712
+2015,Flushing Ave & Carlton Ave,40.69788,-73.9735,2364,0.711
 2015,Soissons Landing,40.69261,-74.0164,2323,0.346
 2015,Bushwick Ave & Powers St,40.71248,-73.941,2281,0.875
 2015,Hanover Pl & Livingston St,40.68865,-73.98263,2268,0.911
@@ -1175,7 +1175,7 @@ year,station_name,lat,lng,trips,member_share
 2015,Lewis Ave & Decatur St,40.68146,-73.9349,672,0.784
 2015,Nostrand Ave & Myrtle Ave,40.69527,-73.95238,667,0.786
 2015,47 Ave & 31 St,40.743,-73.93561,627,0.907
-2015,Railroad Ave & Kay Ave,40.70531,-73.971,609,0.898
+2015,Railroad Ave & Kay Ave,40.70531,-73.971,609,0.9
 2015,21 St & 43 Ave,40.75053,-73.94595,569,0.733
 2015,Throop Ave & Myrtle Ave,40.69623,-73.94371,553,0.816
 2015,Leonard St & Manhattan Ave,40.72152,-73.94898,544,0.939
@@ -1326,7 +1326,7 @@ year,station_name,lat,lng,trips,member_share
 2016,E 23 St & 1 Ave,40.7365,-73.97809,37605,0.958
 2016,W 47 St & 10 Ave,40.7627,-73.99301,37428,0.934
 2016,Washington St & Gansevoort St,40.73932,-74.00812,37254,0.772
-2016,W 46 St & 11 Ave,40.76341,-73.99667,37221,0.876
+2016,W 46 St & 11 Ave,40.76341,-73.99667,37221,0.877
 2016,E 72 St & York Ave,40.76664,-73.95348,37212,0.96
 2016,Liberty St & Broadway,40.70906,-74.01043,37207,0.86
 2016,E 6 St & Avenue B,40.72454,-73.98185,37097,0.953
@@ -1397,7 +1397,7 @@ year,station_name,lat,lng,trips,member_share
 2016,W 52 St & 9 Ave,40.76462,-73.98789,26746,0.927
 2016,Franklin St & W Broadway,40.71912,-74.00667,26650,0.896
 2016,Division St & Bowery,40.71413,-73.99705,26465,0.901
-2016,Central Park West & W 76 St,40.77897,-73.97375,26317,0.507
+2016,Central Park West & W 76 St,40.77897,-73.97375,26317,0.508
 2016,York St & Jay St,40.70149,-73.98657,26312,0.862
 2016,Norfolk St & Broome St,40.71723,-73.98802,26278,0.92
 2016,E 53 St & Madison Ave,40.75971,-73.97402,26179,0.902
@@ -1503,7 +1503,7 @@ year,station_name,lat,lng,trips,member_share
 2016,Kent Ave & S 11 St,40.70764,-73.96842,14556,0.722
 2016,Clinton St & Tillary St,40.69619,-73.99122,14429,0.66
 2016,Hicks St & Montague St,40.69513,-73.99595,14393,0.891
-2016,Atlantic Ave & Furman St,40.69165,-73.99998,14351,0.627
+2016,Atlantic Ave & Furman St,40.69165,-73.99998,14351,0.626
 2016,Broadway & Berry St,40.71045,-73.96525,14351,0.851
 2016,Cadman Plaza E & Red Cross Pl,40.69992,-73.98972,14247,0.536
 2016,Adelphi St & Myrtle Ave,40.69308,-73.97179,14107,0.963
@@ -1651,9 +1651,9 @@ year,station_name,lat,lng,trips,member_share
 2016,E 76 St & Park Ave,40.77376,-73.96222,5117,0.904
 2016,Frost St & Meeker St,40.71764,-73.94882,4885,0.926
 2016,Willoughby Ave & Walworth St,40.69332,-73.95382,4863,0.893
-2016,Riverside Dr & W 104 St,40.80134,-73.97115,4860,0.804
-2016,E 110 St & Madison Ave,40.79615,-73.94782,4775,0.753
+2016,Riverside Dr & W 104 St,40.80134,-73.97115,4860,0.805
 2016,Carroll St & Smith St,40.68061,-73.99476,4775,0.941
+2016,E 110 St & Madison Ave,40.79615,-73.94782,4775,0.753
 2016,Hancock St & Bedford Ave,40.68217,-73.95399,4765,0.909
 2016,Division Ave & Hooper St,40.70691,-73.95442,4755,0.88
 2016,Graham Ave & Herbert St,40.71929,-73.945,4750,0.951
@@ -1742,7 +1742,7 @@ year,station_name,lat,lng,trips,member_share
 2016,Douglass St & 3 Ave,40.68021,-73.98433,2686,0.931
 2016,W 100 St & Manhattan Ave,40.795,-73.9645,2668,0.886
 2016,3 Ave & E 72 St,40.76994,-73.96061,2666,0.938
-2016,Court St & Nelson St,40.67639,-73.9987,2647,0.897
+2016,Court St & Nelson St,40.67639,-73.9987,2647,0.896
 2016,Nostrand Ave & Myrtle Ave,40.69527,-73.95238,2632,0.91
 2016,Kingston Ave & Herkimer St,40.67891,-73.94143,2608,0.891
 2016,Butler St & Court St,40.68499,-73.9944,2570,0.927
@@ -1829,7 +1829,7 @@ year,station_name,lat,lng,trips,member_share
 2017,Carmine St & 6 Ave,40.73039,-74.00215,81918,0.901
 2017,Broadway & E 14 St,40.73455,-73.99074,81842,0.927
 2017,Grand Army Plaza & Central Park S,40.7644,-73.97371,81155,0.612
-2017,Central Park S & 6 Ave,40.76591,-73.97634,78262,0.502
+2017,Central Park S & 6 Ave,40.76591,-73.97634,78262,0.501
 2017,University Pl & E 14 St,40.73493,-73.99201,77828,0.942
 2017,Lafayette St & E 8 St,40.73021,-73.99103,77587,0.93
 2017,Greenwich Ave & 8 Ave,40.73902,-74.00264,77265,0.94
@@ -1867,7 +1867,7 @@ year,station_name,lat,lng,trips,member_share
 2017,Cooper Square & E 7 St,40.72924,-73.99087,57363,0.941
 2017,LaGuardia Pl & W 3 St,40.72917,-73.9981,56964,0.908
 2017,Broadway & W 29 St,40.7462,-73.98856,56759,0.905
-2017,Broadway & W 49 St,40.76068,-73.98453,56733,0.846
+2017,Broadway & W 49 St,40.76068,-73.98453,56733,0.847
 2017,W 49 St & 8 Ave,40.76227,-73.98788,55942,0.943
 2017,E 12 St & 3 Ave,40.73223,-73.9889,55815,0.953
 2017,W 52 St & 6 Ave,40.76133,-73.97982,55810,0.928
@@ -2087,8 +2087,8 @@ year,station_name,lat,lng,trips,member_share
 2017,Willoughby St & Fleet St,40.69197,-73.9813,21590,0.961
 2017,Broadway & W 37 St,40.75173,-73.98754,21446,0.898
 2017,W 84 St & Broadway,40.78679,-73.97711,21412,0.923
-2017,5 Ave & E 63 St,40.76637,-73.97152,21314,0.537
 2017,W 95 St & Broadway,40.79377,-73.97189,21314,0.927
+2017,5 Ave & E 63 St,40.76637,-73.97152,21314,0.537
 2017,Queens Plaza North & Crescent St,40.7511,-73.94074,21247,0.83
 2017,Murray St & Greenwich St,40.71485,-74.01122,21190,0.897
 2017,DeKalb Ave & Hudson Ave,40.68989,-73.98101,20998,0.932
@@ -2400,7 +2400,7 @@ year,station_name,lat,lng,trips,member_share
 2017,Bedford Ave & S 9 St,40.70853,-73.96409,4690,0.811
 2017,Kingston Ave & Herkimer St,40.67891,-73.94143,4668,0.893
 2017,W 87 St & Amsterdam Ave,40.78839,-73.9747,4650,0.941
-2017,Leonard St & Boerum St,40.70583,-73.94645,4582,0.899
+2017,Leonard St & Boerum St,40.70583,-73.94645,4582,0.9
 2017,Willoughby Ave & Tompkins Ave,40.69425,-73.94627,4546,0.88
 2017,Hoyt St & Warren St,40.68435,-73.98902,4538,0.934
 2017,Gold St & Frankfort St,40.7107,-74.00354,4530,0.752
@@ -2429,8 +2429,8 @@ year,station_name,lat,lng,trips,member_share
 2017,2 Ave & 9 St,40.67248,-73.99331,3537,0.926
 2017,Lenox Ave & W 111 St,40.79879,-73.9523,3514,0.622
 2017,Fulton St & Waverly Ave,40.68324,-73.966,3460,0.964
-2017,Park Ave & E 124 St,40.80456,-73.93969,3434,0.96
 2017,Nostrand Ave & Myrtle Ave,40.69527,-73.95238,3434,0.855
+2017,Park Ave & E 124 St,40.80456,-73.93969,3434,0.96
 2017,10 Hudson Yards,40.75296,-74.00264,3424,0.986
 2017,Throop Ave & Myrtle Ave,40.69623,-73.94371,3414,0.89
 2017,Lewis Ave & Decatur St,40.68146,-73.9349,3406,0.885
@@ -3015,8 +3015,8 @@ year,station_name,lat,lng,trips,member_share
 2018,Fulton St & Rockwell Pl,40.68823,-73.97938,12010,0.967
 2018,Laight St & Hudson St,40.72185,-74.00772,12009,0.926
 2018,Cliff St & Fulton St,40.70832,-74.00504,11901,0.907
-2018,E 91 St & Park Ave,40.7835,-73.95533,11898,0.91
 2018,W 45 St & 6 Ave,40.7568,-73.98291,11898,0.878
+2018,E 91 St & Park Ave,40.7835,-73.95533,11898,0.91
 2018,Smith St & 9 St,40.6747,-73.99786,11773,0.928
 2018,S Portland Ave & Hanson Pl,40.6854,-73.97431,11772,0.931
 2018,W 88 St & West End Ave,40.79025,-73.97718,11744,0.931
@@ -3130,8 +3130,8 @@ year,station_name,lat,lng,trips,member_share
 2018,Lenox Ave & W 115 St,40.80119,-73.95007,7772,0.871
 2018,Degraw St & Hoyt St,40.68199,-73.99079,7746,0.94
 2018,6 St & 7 Ave,40.66866,-73.97988,7742,0.939
-2018,2 Ave & 36 St - Citi Bike HQ at Industry City,40.65709,-74.0087,7718,0.886
 2018,Cambridge Pl & Gates Ave,40.68488,-73.96304,7718,0.957
+2018,2 Ave & 36 St - Citi Bike HQ at Industry City,40.65709,-74.0087,7718,0.886
 2018,Concord St & Bridge St,40.69767,-73.98476,7667,0.802
 2018,31 Ave & 34 St,40.76315,-73.92083,7635,0.909
 2018,Court St & Nelson St,40.67639,-73.9987,7635,0.901
@@ -4147,8 +4147,8 @@ year,station_name,lat,lng,trips,member_share
 2019,Wolcott St & Dwight St,40.67533,-74.01007,2849,0.832
 2019,39 St & 2 Ave - Citi Bike HQ at Industry City,40.6554,-74.01063,2826,0.773
 2019,Henry St & Bay St,40.67251,-74.00495,2803,0.852
-2019,Clinton St & Centre St,40.67434,-74.00195,2794,0.893
 2019,Stockholm St & Wilson Ave,40.6993,-73.92304,2794,0.653
+2019,Clinton St & Centre St,40.67434,-74.00195,2794,0.893
 2019,Pioneer St & Richards St,40.67777,-74.00946,2793,0.843
 2019,11 St & 43 Ave,40.75191,-73.94791,2727,0.754
 2019,E 95 St & 3 Ave,40.7849,-73.9505,2709,0.919
@@ -4745,8 +4745,8 @@ year,station_name,lat,lng,trips,member_share
 2020,Washington Ave & Park Ave,40.6961,-73.96751,11687,0.766
 2020,E 81 St & Park Ave,40.77678,-73.95901,11641,0.799
 2020,Cadman Plaza E & Johnson St,40.69532,-73.99016,11611,0.688
-2020,28 St & 41 Ave,40.75105,-73.93797,11478,0.781
 2020,Monroe St & Tompkins Ave,40.6862,-73.94469,11478,0.689
+2020,28 St & 41 Ave,40.75105,-73.93797,11478,0.781
 2020,Degraw St & Smith St,40.68292,-73.99318,11435,0.795
 2020,W 116 St & Amsterdam Ave,40.80676,-73.96071,11410,0.776
 2020,Broadway & Whipple St,40.70167,-73.94373,11371,0.711
@@ -4914,8 +4914,8 @@ year,station_name,lat,lng,trips,member_share
 2020,Degraw St & Hoyt St,40.68199,-73.99079,7456,0.818
 2020,Court St & Nelson St,40.67639,-73.9987,7448,0.777
 2020,Leonard St & Boerum St,40.70583,-73.94645,7433,0.654
-2020,E 115 St & Madison Ave,40.79895,-73.94485,7414,0.75
 2020,8 Ave & W 16 St,40.74098,-74.0017,7414,0.839
+2020,E 115 St & Madison Ave,40.79895,-73.94485,7414,0.75
 2020,President St & Henry St,40.6828,-73.9999,7364,0.807
 2020,Avenue D & E 10 St,40.72507,-73.97516,7360,0.834
 2020,Stockholm St & Wilson Ave,40.6993,-73.92304,7345,0.543
@@ -4979,8 +4979,8 @@ year,station_name,lat,lng,trips,member_share
 2020,Columbus Ave & W 103 St,40.79693,-73.96434,5980,0.761
 2020,Adam Clayton Powell Blvd & W 132 St,40.81354,-73.94521,5972,0.706
 2020,Willoughby Ave & Wyckoff Ave,40.70561,-73.92153,5951,0.594
-2020,Broadway & 12 St,40.7668,-73.93478,5905,0.778
 2020,W 146 St & Broadway,40.82697,-73.94974,5905,0.619
+2020,Broadway & 12 St,40.7668,-73.93478,5905,0.778
 2020,E 123 St & Lexington Ave,40.80293,-73.9379,5848,0.756
 2020,Central Ave & Starr Street,40.7,-73.92834,5842,0.584
 2020,37 Ave & 35 St,40.75311,-73.92799,5834,0.761
@@ -5035,8 +5035,8 @@ year,station_name,lat,lng,trips,member_share
 2020,Van Buren St & Broadway,40.692,-73.92617,4698,0.506
 2020,3 Ave & Carroll St,40.67703,-73.9865,4692,0.806
 2020,Cedar St & Myrtle Ave,40.69784,-73.92624,4687,0.575
-2020,Bushwick Ave & Linden St,40.69146,-73.92146,4665,0.567
 2020,W 144 St & Adam Clayton Powell Blvd,40.82088,-73.93925,4665,0.588
+2020,Bushwick Ave & Linden St,40.69146,-73.92146,4665,0.567
 2020,Riverside Dr & W 148 St,40.82911,-73.95043,4665,0.577
 2020,Powers St & Olive St,40.71323,-73.93894,4634,0.727
 2020,Forest Ave & Summerfield St,40.69922,-73.89795,4624,0.549
@@ -5045,8 +5045,8 @@ year,station_name,lat,lng,trips,member_share
 2020,3 St & Hoyt St,40.67773,-73.99364,4584,0.875
 2020,Sigourney St & Columbia St,40.67267,-74.0088,4518,0.712
 2020,E 138 St & 5 Av,40.81449,-73.93615,4516,0.674
-2020,Myrtle Ave & Linden St,40.69943,-73.91337,4511,0.613
 2020,Lorimer St & Broadway,40.70412,-73.94819,4511,0.701
+2020,Myrtle Ave & Linden St,40.69943,-73.91337,4511,0.613
 2020,Withers St & Kingsland Ave,40.71773,-73.94051,4469,0.73
 2020,Greenwich St & Hubert St,40.72132,-74.01006,4465,0.749
 2020,21 St & 36 Ave,40.76018,-73.93627,4459,0.837
@@ -5161,8 +5161,8 @@ year,station_name,lat,lng,trips,member_share
 2020,Convent Ave & W 135 St,40.81822,-73.95099,2189,0.618
 2020,Woodward Ave & Harman St,40.70793,-73.91092,2182,0.591
 2020,Moffat St & Bushwick,40.68458,-73.90925,2123,0.5
-2020,Howard St & Centre St,40.7191,-73.99973,2085,0.146
 2020,Henry St & Bay St,40.67251,-74.00495,2085,0.713
+2020,Howard St & Centre St,40.7191,-73.99973,2085,0.146
 2020,E 53 St & 3 Ave,40.75763,-73.96931,2044,0.851
 2020,Macombs Pl & W 152 St,40.82641,-73.93795,2034,0.595
 2020,E 39 St & 2 Ave,40.7478,-73.97344,2025,0.12
@@ -5201,8 +5201,8 @@ year,station_name,lat,lng,trips,member_share
 2020,Amsterdam Ave & W 183 St,40.84925,-73.93022,1639,0.504
 2020,St Mary's St & Jackson Ave,40.80889,-73.91081,1630,0.544
 2020,47 Ave & Skillman Ave,40.74375,-73.94177,1608,0.747
-2020,Columbia St & Lorraine St,40.67471,-74.00756,1584,0.734
 2020,River Ave & E 153 St,40.82441,-73.92818,1584,0.526
+2020,Columbia St & Lorraine St,40.67471,-74.00756,1584,0.734
 2020,Grand Concourse & E 167 St,40.83426,-73.91764,1583,0.455
 2020,Grand Concourse & East Mount Eden Ave,40.84301,-73.91172,1548,0.546
 2020,Broadway & W 38 St,40.753,-73.98722,1544,0.126
@@ -5238,8 +5238,8 @@ year,station_name,lat,lng,trips,member_share
 2020,E 135 St & St Ann's Ave,40.80509,-73.91889,1195,0.536
 2020,St. Ann's Av & Bruckner Blvd,40.8034,-73.91976,1156,0.529
 2020,Willis Ave & E 143 St,40.8123,-73.92037,1153,0.574
-2020,Park Ave & E 162 St,40.82572,-73.91558,1137,0.56
 2020,Icahn Stadium,40.79346,-73.92389,1137,0.66
+2020,Park Ave & E 162 St,40.82572,-73.91558,1137,0.56
 2020,Harlem River Dr & W 155 St,40.83048,-73.93993,1128,0.645
 2020,Somers St & Broadway,40.67945,-73.90474,1100,0.426
 2020,River Ave & E 151 St,40.82222,-73.92894,1099,0.682
@@ -5265,8 +5265,8 @@ year,station_name,lat,lng,trips,member_share
 2020,Edgecombe Ave & W 167 St,40.83819,-73.93609,937,0.64
 2020,Frederick Douglass Blvd & W 145 St,40.82306,-73.94193,926,0.759
 2020,Central Park West & W 82 St,40.78259,-73.97121,920,0.82
-2020,W 54 St & 11 Ave,40.76833,-73.99257,919,0.861
 2020,Stephen St & Seneca Ave,40.6988,-73.9007,919,0.529
+2020,W 54 St & 11 Ave,40.76833,-73.99257,919,0.861
 2020,Brook Ave & E 141 St,40.80962,-73.91787,911,0.516
 2020,Amsterdam Ave & W 175 St,40.84404,-73.93365,908,0.532
 2020,E 138 St & Cypress Ave,40.80556,-73.91472,892,0.602
@@ -5283,8 +5283,8 @@ year,station_name,lat,lng,trips,member_share
 2020,3 Ave & E 170 St,40.83486,-73.90374,788,0.642
 2020,E 141 St & Jackson Ave,40.8069,-73.91184,779,0.38
 2020,E 134 St & Walnut Ave,40.80042,-73.91103,775,0.588
-2020,Lexington Ave & E 24 St,40.74026,-73.98409,773,0.877
 2020,E 138 St & Willow Ave,40.80417,-73.91155,773,0.591
+2020,Lexington Ave & E 24 St,40.74026,-73.98409,773,0.877
 2020,Yankee Ferry Terminal,40.68693,-74.01697,765,0.131
 2020,Walton Ave & E 168 St,40.83649,-73.91832,763,0.491
 2020,W 50 St & 10 Ave,40.76473,-73.99194,761,0.901
@@ -5302,8 +5302,8 @@ year,station_name,lat,lng,trips,member_share
 2020,Gerard Ave & E 164 St,40.83026,-73.92339,663,0.576
 2020,Gerard Ave & E 165 St,40.83173,-73.92239,661,0.548
 2020,Plaza Dr & W 170 St,40.84048,-73.91795,659,0.598
-2020,Gerard Ave & McClellan St,40.83391,-73.92112,655,0.441
 2020,Bergen Ave & E 152 St,40.81717,-73.91474,655,0.67
+2020,Gerard Ave & McClellan St,40.83391,-73.92112,655,0.441
 2020,College Ave & E 170 St,40.83758,-73.91049,645,0.439
 2020,Ave D & E 8 St,40.72368,-73.97575,643,0.952
 2020,E 12 St & 4 Av,40.73269,-73.98974,636,0.95
@@ -5732,8 +5732,8 @@ year,station_name,lat,lng,trips,member_share
 2021,Flushing Ave & Vanderbilt Ave,40.69795,-73.97078,24245,0.728
 2021,India St & Manhattan Ave,40.73232,-73.95509,24181,0.699
 2021,Frederick Douglass Blvd & W 115 St,40.80387,-73.95593,24162,0.751
-2021,Cliff St & Fulton St,40.70838,-74.00495,24084,0.777
 2021,E 85 St & York Ave,40.77537,-73.94803,24084,0.839
+2021,Cliff St & Fulton St,40.70838,-74.00495,24084,0.777
 2021,Warren St & W Broadway,40.71474,-74.00911,24025,0.759
 2021,Amsterdam Ave & W 66 St,40.77467,-73.98471,24024,0.812
 2021,E 45 St & 3 Ave,40.75255,-73.97283,23968,0.781
@@ -5791,8 +5791,8 @@ year,station_name,lat,lng,trips,member_share
 2021,Maiden Ln & Pearl St,40.70706,-74.00732,21570,0.714
 2021,E 68 St & 3 Ave,40.76713,-73.96225,21402,0.81
 2021,Monroe St & Bedford Ave,40.68514,-73.95381,21387,0.671
-2021,E 51 St & Lexington Ave,40.75715,-73.97208,21384,0.79
 2021,Lafayette Ave & St James Pl,40.68852,-73.96476,21384,0.72
+2021,E 51 St & Lexington Ave,40.75715,-73.97208,21384,0.79
 2021,West End Ave & W 107 St,40.80212,-73.96818,21248,0.778
 2021,Stanton St & Mangin St,40.71782,-73.97629,21232,0.78
 2021,E 91 St & Park Ave,40.7835,-73.95533,21191,0.744
@@ -5865,8 +5865,8 @@ year,station_name,lat,lng,trips,member_share
 2021,Eastern Pkwy & Washington Ave,40.67165,-73.96311,17292,0.621
 2021,Grand Ave & Bergen St,40.67804,-73.96241,17291,0.72
 2021,Carroll St & 5 Ave,40.67516,-73.98148,17214,0.761
-2021,Macon St & Nostrand Ave,40.68098,-73.95005,17145,0.686
 2021,S Portland Ave & Hanson Pl,40.6854,-73.97431,17145,0.701
+2021,Macon St & Nostrand Ave,40.68098,-73.95005,17145,0.686
 2021,Cadman Plaza E & Red Cross Pl,40.69992,-73.98972,17075,0.608
 2021,Lewis Ave & Madison St,40.68631,-73.93578,17047,0.562
 2021,2 Ave & E 104 St,40.78921,-73.94371,16977,0.788
@@ -5895,8 +5895,8 @@ year,station_name,lat,lng,trips,member_share
 2021,Greene Ave & Nostrand Ave,40.68833,-73.95092,15837,0.607
 2021,Boerum Pl\t& Pacific St,40.68849,-73.99116,15794,0.758
 2021,6 St & 7 Ave,40.66866,-73.97988,15760,0.791
-2021,E 66 St & Madison Ave,40.76801,-73.96845,15758,0.672
 2021,Kingston Ave & Herkimer St,40.67891,-73.94143,15758,0.523
+2021,E 66 St & Madison Ave,40.76801,-73.96845,15758,0.672
 2021,Fulton St & Utica Ave,40.67943,-73.92989,15705,0.522
 2021,Ave D & E 8 St,40.72368,-73.97575,15693,0.814
 2021,Clinton St & Union St,40.68312,-73.99785,15681,0.803
@@ -5924,8 +5924,8 @@ year,station_name,lat,lng,trips,member_share
 2021,Dean St & Hoyt St,40.68644,-73.98759,14961,0.767
 2021,West End Ave & W 78 St,40.78379,-73.98169,14939,0.797
 2021,Kosciuszko St & Tompkins Ave,40.69128,-73.94524,14927,0.581
-2021,E 81 St & Park Ave,40.77678,-73.95901,14912,0.79
 2021,Pacific St & Nevins St,40.68538,-73.98302,14912,0.796
+2021,E 81 St & Park Ave,40.77678,-73.95901,14912,0.79
 2021,31 Ave & 34 St,40.76315,-73.92083,14886,0.752
 2021,Morningside Ave & W 123 St,40.81,-73.95515,14838,0.745
 2021,Greene Ave & Throop Ave,40.68949,-73.94206,14759,0.585
@@ -6202,8 +6202,8 @@ year,station_name,lat,lng,trips,member_share
 2021,Bushwick Ave & Forrest St,40.70076,-73.93641,7023,0.623
 2021,43 St & Broadway,40.75773,-73.91664,7006,0.757
 2021,43 St & 37 Ave,40.75018,-73.92,6983,0.653
-2021,Central Ave & Flushing Ave,40.70283,-73.9333,6884,0.584
 2021,3 St & Hoyt St,40.67773,-73.99364,6884,0.782
+2021,Central Ave & Flushing Ave,40.70283,-73.9333,6884,0.584
 2021,5 Ave & W 126 St,40.80722,-73.9418,6871,0.723
 2021,Broadway & W 131 St,40.81755,-73.95716,6863,0.741
 2021,Withers St & Kingsland Ave,40.71773,-73.94051,6843,0.666
@@ -6267,8 +6267,8 @@ year,station_name,lat,lng,trips,member_share
 2021,34th Ave & Vernon Blvd,40.76535,-73.93986,5807,0.705
 2021,Broadway & W 61 St,40.77003,-73.98197,5807,0.742
 2021,40 Ave & Crescent St,40.7536,-73.93796,5772,0.724
-2021,Dyckman St & Staff St,40.86885,-73.93154,5768,0.609
 2021,W 148 St & Amsterdam Ave,40.82708,-73.94591,5768,0.714
+2021,Dyckman St & Staff St,40.86885,-73.93154,5768,0.609
 2021,27 Ave & 9 St,40.77398,-73.93091,5756,0.662
 2021,Sigourney St & Columbia St,40.67267,-74.0088,5721,0.741
 2021,Flatbush Ave & Ocean Ave,40.66366,-73.96301,5720,0.527
@@ -6333,8 +6333,8 @@ year,station_name,lat,lng,trips,member_share
 2021,Hamilton Pl & W 138 St,40.82173,-73.95276,4706,0.678
 2021,Macombs Pl & W 152 St,40.82641,-73.93795,4705,0.597
 2021,Putnam Ave & Knickerbocker Ave,40.69545,-73.91164,4699,0.581
-2021,21 St & 43 Ave,40.75053,-73.94595,4629,0.769
 2021,Madison St & Evergreen Ave,40.69122,-73.91693,4629,0.513
+2021,21 St & 43 Ave,40.75053,-73.94595,4629,0.769
 2021,4 Ave & 17 St,40.66551,-73.99304,4611,0.715
 2021,36 St & 4 Ave,40.65414,-74.00422,4574,0.705
 2021,31 St & 21 Ave,40.77813,-73.90842,4563,0.73
@@ -6392,8 +6392,8 @@ year,station_name,lat,lng,trips,member_share
 2021,Broadway & W 220 St,40.87241,-73.91281,3812,0.543
 2021,Willis Ave & E 141 St,40.81093,-73.92161,3788,0.641
 2021,Westchester Ave & Southern Blvd,40.82496,-73.89168,3776,0.512
-2021,37 Ave & 35 St,40.75311,-73.92799,3765,0.72
 2021,Front St & Maiden Ln,40.70531,-74.00612,3765,0.759
+2021,37 Ave & 35 St,40.75311,-73.92799,3765,0.72
 2021,Steinway St & 21 Ave,40.7748,-73.90379,3751,0.693
 2021,Dwight St & Van Dyke St,40.67364,-74.01196,3748,0.678
 2021,7 Ave & 40 St,40.64817,-74.00006,3742,0.717
@@ -6401,8 +6401,8 @@ year,station_name,lat,lng,trips,member_share
 2021,E 157 St & River Ave,40.82574,-73.92731,3735,0.546
 2021,W 171 St & St. Nicholas Ave,40.84294,-73.93863,3704,0.666
 2021,30 Ave & 47 St,40.76129,-73.90956,3703,0.71
-2021,Dyckman St & Henshaw St,40.86736,-73.92936,3696,0.554
 2021,35 Ave & 10 St,40.76315,-73.93986,3696,0.808
+2021,Dyckman St & Henshaw St,40.86736,-73.92936,3696,0.554
 2021,27 Ave & 3 St,40.77485,-73.9342,3681,0.72
 2021,Bronx Shore Comfort Station,40.80046,-73.92404,3663,0.628
 2021,Broadway & 51 St,40.75416,-73.90891,3660,0.672
@@ -6468,12 +6468,12 @@ year,station_name,lat,lng,trips,member_share
 2021,48 Ave & 30 Pl,40.74128,-73.93726,3018,0.736
 2021,45 St & 4 Ave,40.64914,-74.00949,3011,0.712
 2021,49 St & 31 Ave,40.75806,-73.90983,3004,0.764
-2021,Crotona Park North & Prospect Ave,40.84109,-73.89232,3003,0.434
 2021,Grand Concourse & E 166 St,40.83196,-73.91956,3003,0.617
+2021,Crotona Park North & Prospect Ave,40.84109,-73.89232,3003,0.434
 2021,4 Ave & 26 St,40.66008,-73.99863,3001,0.719
 2021,Morris Ave & McClellan St,40.83158,-73.9149,2996,0.517
-2021,3 Ave & E 169 St,40.83268,-73.90516,2979,0.517
 2021,Southern Blvd & E 149 St,40.81189,-73.90419,2979,0.521
+2021,3 Ave & E 169 St,40.83268,-73.90516,2979,0.517
 2021,3 Ave & E 174 St - Bathgate Vaccination Site,40.84224,-73.8985,2978,0.561
 2021,Broadway & W 142 St,40.82469,-73.95195,2945,0.721
 2021,Tiebout Ave & E Fordham Road,40.86192,-73.89483,2939,0.452
@@ -6498,15 +6498,15 @@ year,station_name,lat,lng,trips,member_share
 2021,46 St & 28 Ave,40.76333,-73.90878,2859,0.682
 2021,55 St & 7 Ave,40.63967,-74.00896,2846,0.681
 2021,E 138 St & Canal St W,40.8123,-73.92915,2839,0.604
-2021,Ditmars Blvd & 43 St,40.7712,-73.90386,2839,0.738
 2021,Southern Blvd & E 175 St,40.83933,-73.88644,2839,0.417
+2021,Ditmars Blvd & 43 St,40.7712,-73.90386,2839,0.738
 2021,38 St & Northern Blvd,40.75237,-73.92538,2837,0.766
 2021,W 163 St & Riverside Dr,40.83928,-73.94545,2825,0.673
 2021,Dahill Rd & 12 Ave,40.64604,-73.98096,2823,0.771
 2021,Steinway St & Ditmars Blvd,40.77272,-73.90613,2818,0.656
 2021,Lincoln Ave & E 134 St,40.80848,-73.9288,2800,0.64
-2021,Henry St & W 9 St,40.67637,-74.00325,2790,0.69
 2021,Menahan St & Seneca Ave,40.70461,-73.91054,2790,0.566
+2021,Henry St & W 9 St,40.67637,-74.00325,2790,0.69
 2021,W 190 St & Broadway,40.85649,-73.93297,2782,0.674
 2021,Southern Blvd & E 174 St,40.83673,-73.88793,2777,0.417
 2021,Myrtle Ave & Grove St,40.69905,-73.91516,2761,0.477
@@ -6559,8 +6559,8 @@ year,station_name,lat,lng,trips,member_share
 2021,India St & West St,40.73181,-73.95995,2432,0.759
 2021,Margaret Corbin Plz & Ft Washington Ave,40.85917,-73.93387,2424,0.6
 2021,E 138 St & Grand Concourse,40.81322,-73.9306,2416,0.677
-2021,Gerard Ave & E 146 St,40.81775,-73.92965,2409,0.619
 2021,Bergen Ave & E 152 St,40.81717,-73.91474,2409,0.675
+2021,Gerard Ave & E 146 St,40.81775,-73.92965,2409,0.619
 2021,E 153 St & E 157 St,40.82668,-73.92933,2407,0.604
 2021,Jerome Ave & E Mosholu Parkway S,40.87935,-73.88534,2392,0.454
 2021,Bushwick Ave & Furman Ave,40.68281,-73.90623,2380,0.499
@@ -6571,8 +6571,8 @@ year,station_name,lat,lng,trips,member_share
 2021,44 St & 6 Ave,40.64711,-74.00448,2324,0.667
 2021,Walton Ave & E 171 St,40.84068,-73.91507,2323,0.533
 2021,Nevins St & Schermerhorn St,40.68737,-73.98176,2316,0.764
-2021,Prospect Ave & E 167 St,40.8263,-73.89875,2303,0.484
 2021,Jerome Ave & W 193 St,40.86659,-73.89794,2303,0.452
+2021,Prospect Ave & E 167 St,40.8263,-73.89875,2303,0.484
 2021,Sedgwick Ave & W Tremont Ave,40.85316,-73.91821,2302,0.377
 2021,E 188 St & Creston Ave,40.86167,-73.89859,2299,0.48
 2021,46 St & 30 Rd,40.76072,-73.91099,2298,0.706
@@ -6589,8 +6589,8 @@ year,station_name,lat,lng,trips,member_share
 2021,Botanical Sq & Webster Ave,40.86814,-73.88145,2206,0.457
 2021,E 167 St & Clay Ave,40.83094,-73.91125,2201,0.382
 2021,31 Rd & 21 St,40.76682,-73.93049,2196,0.756
-2021,Southern Blvd & Avenue St. John,40.81277,-73.90158,2194,0.421
 2021,W 163 St & Edgecombe Ave,40.8358,-73.9375,2194,0.675
+2021,Southern Blvd & Avenue St. John,40.81277,-73.90158,2194,0.421
 2021,Brook Ave & E 157 St,40.82071,-73.91176,2177,0.515
 2021,Wolcott St & Dwight St,40.67533,-74.01007,2176,0.677
 2021,Prospect Ave & E 151 St,40.81423,-73.90393,2164,0.445
@@ -6631,11 +6631,11 @@ year,station_name,lat,lng,trips,member_share
 2021,Concourse Village West & E 156 St,40.82316,-73.92327,1874,0.6
 2021,E 163 St & Union Ave,40.82254,-73.90182,1873,0.555
 2021,E Tremont Ave & Jerome Ave,40.85175,-73.90896,1872,0.421
-2021,Lafayette Ave & Hunts Point Ave,40.81657,-73.88816,1857,0.515
 2021,Boone Ave & E 172 St,40.83265,-73.88527,1857,0.373
+2021,Lafayette Ave & Hunts Point Ave,40.81657,-73.88816,1857,0.515
 2021,Westchester Ave & E 156 St,40.8178,-73.9052,1849,0.598
-2021,3 Ave & 17 St,40.66617,-73.99555,1843,0.724
 2021,Metropolitan Ave & Vandervoort Ave,40.71429,-73.93323,1843,0.618
+2021,3 Ave & 17 St,40.66617,-73.99555,1843,0.724
 2021,Brook Ave & E 141 St,40.80962,-73.91787,1837,0.594
 2021,Washington Ave & E 167 St,40.8299,-73.90762,1825,0.492
 2021,Columbia St & Lorraine St,40.67471,-74.00756,1818,0.658
@@ -6652,8 +6652,8 @@ year,station_name,lat,lng,trips,member_share
 2021,Grand Concourse & E 192 St,40.86448,-73.89522,1752,0.498
 2021,Morris Ave & E 153 St,40.82004,-73.92141,1746,0.444
 2021,E 138 St & Willow Ave,40.80417,-73.91155,1728,0.619
-2021,Calyer St & Guernsey St,40.72756,-73.95506,1727,0.768
 2021,Bulova Ave & Brooklyn Queens Expressway W,40.76251,-73.90253,1727,0.62
+2021,Calyer St & Guernsey St,40.72756,-73.95506,1727,0.768
 2021,Davidson Ave & W Burnside Ave,40.85365,-73.90873,1723,0.543
 2021,E 171 St & Webster Ave,40.83838,-73.90584,1718,0.509
 2021,Ditmars Blvd & 48 St,40.76922,-73.901,1715,0.702
@@ -6666,8 +6666,8 @@ year,station_name,lat,lng,trips,member_share
 2021,W Fordham Rd & Loring Pl N,40.86295,-73.90741,1656,0.402
 2021,Gerard Ave & McClellan St,40.83391,-73.92112,1650,0.515
 2021,6 Ave & 60 St,40.6382,-74.01382,1646,0.655
-2021,Hunts Point Ave & Bryant Ave,40.81399,-73.8855,1646,0.478
 2021,Ditmars Ave & 43 St,40.7712,-73.90386,1646,0.714
+2021,Hunts Point Ave & Bryant Ave,40.81399,-73.8855,1646,0.478
 2021,University Ave & Brandt Pl,40.84835,-73.91839,1637,0.45
 2021,51 St & Hobart St,40.75776,-73.90765,1625,0.824
 2021,46 St & 6 Ave,40.64592,-74.00571,1614,0.675
@@ -6685,9 +6685,9 @@ year,station_name,lat,lng,trips,member_share
 2021,47 Ave & Skillman Ave,40.74375,-73.94176,1546,0.68
 2021,Hazen St & 20 Ave,40.77209,-73.89517,1546,0.608
 2021,20 Ave & 21 St,40.784,-73.9123,1544,0.717
+2021,Grant Ave & E 169 St,40.83579,-73.91374,1542,0.492
 2021,29 St & 5 Ave,40.65699,-73.99819,1542,0.637
 2021,E 92 St & Park Ave,40.78385,-73.95416,1542,0.798
-2021,Grant Ave & E 169 St,40.83579,-73.91374,1542,0.492
 2021,E 144 St & Brook Ave,40.81168,-73.91704,1539,0.556
 2021,Grand Ave & W Fordham Rd,40.86288,-73.90316,1530,0.42
 2021,Broadway & 49 St,40.75539,-73.91152,1529,0.604
@@ -6723,8 +6723,8 @@ year,station_name,lat,lng,trips,member_share
 2021,E 128 St & 3 Ave,40.80563,-73.93408,1377,0.549
 2021,W Tremont Ave & Montgomery Ave,40.85179,-73.91642,1370,0.381
 2021,Ditmars Blvd & 76 St,40.76844,-73.89353,1368,0.722
-2021,20 Ave & 42 St,40.77542,-73.90006,1352,0.668
 2021,Bainbridge Ave & Bedford Park Blvd,40.87002,-73.88565,1352,0.471
+2021,20 Ave & 42 St,40.77542,-73.90006,1352,0.668
 2021,Bailey Ave & W 193 St,40.87069,-73.90678,1350,0.383
 2021,Morris Ave & E Burnside Ave,40.85322,-73.90546,1348,0.547
 2021,Southern Blvd & Tiffany St,40.81818,-73.89414,1345,0.457
@@ -6753,8 +6753,8 @@ year,station_name,lat,lng,trips,member_share
 2021,Folin St & E 181 St,40.85393,-73.89839,1205,0.376
 2021,University Ave & W 168 St,40.83871,-73.92703,1203,0.478
 2021,W Burnside Ave & University Ave,40.85369,-73.9125,1203,0.393
-2021,Fulton Ave & E 172 St,40.83923,-73.89905,1188,0.454
 2021,Southern Blvd & E 172 St,40.83412,-73.88955,1188,0.404
+2021,Fulton Ave & E 172 St,40.83923,-73.89905,1188,0.454
 2021,Ditmars Blvd & 73 St,40.76817,-73.89629,1184,0.663
 2021,Townsend Ave & E 175 St,40.84741,-73.91136,1183,0.466
 2021,44 St & 2 Ave,40.6525,-74.01359,1183,0.658
@@ -6821,10 +6821,10 @@ year,station_name,lat,lng,trips,member_share
 2021,Prospect Ave & Jennings St,40.83176,-73.89685,796,0.421
 2021,Grand Ave & W 181 St,40.8563,-73.9073,792,0.525
 2021,Bainbridge Ave & E 193 St,40.86389,-73.89246,791,0.279
-2021,Audubon Ave & W 192 St,40.85564,-73.92713,788,0.44
 2021,Ogden Ave & Merriam Ave,40.83914,-73.92596,788,0.406
-2021,9 Ave & W 28 St,40.74937,-73.99923,787,0.898
+2021,Audubon Ave & W 192 St,40.85564,-73.92713,788,0.44
 2021,University Ave & W Burnside Ave,40.85501,-73.91075,787,0.454
+2021,9 Ave & W 28 St,40.74937,-73.99923,787,0.898
 2021,Seneca Ave & Irvine St,40.81873,-73.88862,785,0.372
 2021,Bainbridge Ave & E 196 St,40.86648,-73.89042,783,0.324
 2021,E 169 St & Fox St,40.82718,-73.89372,779,0.524
@@ -7421,8 +7421,8 @@ year,station_name,lat,lng,trips,member_share
 2022,Garfield Pl & 8 Ave,40.6712,-73.97484,18807,0.818
 2022,Douglass St & 4 Ave,40.67928,-73.98154,18718,0.8
 2022,Crescent St & Broadway,40.76336,-73.92865,18655,0.851
-2022,Cadman Plaza E & Tillary St,40.69598,-73.99015,18644,0.662
 2022,Franklin Ave & St Marks Ave,40.67583,-73.95617,18644,0.734
+2022,Cadman Plaza E & Tillary St,40.69598,-73.99015,18644,0.662
 2022,Pike St & Monroe St,40.71173,-73.99193,18613,0.789
 2022,S Portland Ave & Hanson Pl,40.6854,-73.97431,18579,0.768
 2022,E 67 St & Park Ave,40.7678,-73.96592,18578,0.806
@@ -7804,8 +7804,8 @@ year,station_name,lat,lng,trips,member_share
 2022,Norman St & Wyckoff Ave,40.69517,-73.90311,7591,0.733
 2022,3 Ave & Carroll St,40.67703,-73.9865,7562,0.826
 2022,E 170 St & Webster Ave,40.83618,-73.9073,7525,0.873
-2022,W 34 St & Hudson Blvd E,40.75517,-74.0006,7520,0.787
 2022,W 144 St & Adam Clayton Powell Blvd,40.82088,-73.93925,7520,0.799
+2022,W 34 St & Hudson Blvd E,40.75517,-74.0006,7520,0.787
 2022,35 Ave & 10 St,40.76315,-73.93986,7513,0.869
 2022,31 St & Astoria Blvd,40.76992,-73.91841,7500,0.803
 2022,Broadway & Hancock St,40.68663,-73.9168,7448,0.613
@@ -7849,8 +7849,8 @@ year,station_name,lat,lng,trips,member_share
 2022,W 180 St & Ft Washington Ave,40.84997,-73.93842,6761,0.813
 2022,Picnic Point,40.68513,-74.02535,6714,0.439
 2022,27 Ave & 9 St,40.77398,-73.93091,6707,0.805
-2022,Anthony Ave & E Tremont Ave,40.84879,-73.90318,6639,0.924
 2022,Lorimer St & Broadway,40.70412,-73.94819,6639,0.718
+2022,Anthony Ave & E Tremont Ave,40.84879,-73.90318,6639,0.924
 2022,Morris Ave & E 163 St,40.82723,-73.91766,6625,0.807
 2022,Irving Ave & Halsey St,40.69467,-73.90663,6623,0.645
 2022,Van Buren St & Broadway,40.692,-73.92617,6614,0.629
@@ -8016,10 +8016,10 @@ year,station_name,lat,lng,trips,member_share
 2022,45 St & 4 Ave,40.64914,-74.00949,4193,0.816
 2022,Willis Ave & Bruckner Blvd,40.8057,-73.92518,4191,0.77
 2022,Sullivan Pl & Bedford Ave,40.66424,-73.95747,4170,0.774
-2022,E 118 St & Park Ave,40.80054,-73.94199,4145,0.814
 2022,E 147 St & Bergen Ave,40.81467,-73.91839,4145,0.832
-2022,E 170 St & Clay Ave,40.83721,-73.90834,4141,0.876
+2022,E 118 St & Park Ave,40.80054,-73.94199,4145,0.814
 2022,30 St & 4 Ave,40.65774,-74.00114,4141,0.742
+2022,E 170 St & Clay Ave,40.83721,-73.90834,4141,0.876
 2022,Boston Rd & E 167 St,40.8282,-73.90372,4116,0.818
 2022,Montgomery St & Franklin Ave,40.66644,-73.96056,4110,0.771
 2022,Hamilton Pl & W 138 St,40.82173,-73.95276,4060,0.752
@@ -8061,8 +8061,8 @@ year,station_name,lat,lng,trips,member_share
 2022,59 St & 4 Ave,40.64127,-74.01765,3730,0.823
 2022,Jerome Ave & W 193 St,40.86659,-73.89794,3719,0.807
 2022,53 St & 2 Ave,40.64744,-74.01885,3694,0.84
-2022,Dyckman St & Henshaw St,40.86736,-73.92936,3680,0.653
 2022,Concourse Village East & E 158 St,40.82373,-73.91938,3680,0.77
+2022,Dyckman St & Henshaw St,40.86736,-73.92936,3680,0.653
 2022,Boston Rd & Prospect Ave,40.83325,-73.8966,3680,0.794
 2022,Home St & Westchester Ave,40.82763,-73.88666,3663,0.736
 2022,Fulton Ave & St. Paul's Pl,40.83545,-73.90153,3663,0.854
@@ -8080,8 +8080,8 @@ year,station_name,lat,lng,trips,member_share
 2022,Grand Concourse & E 156 St,40.82343,-73.92469,3597,0.835
 2022,Myrtle Ave & Linden St,40.69943,-73.91337,3595,0.678
 2022,44 St & 6 Ave,40.64711,-74.00448,3594,0.832
-2022,Wales Ave & E 147 St,40.81131,-73.90773,3586,0.854
 2022,St. Nicholas Ave & W 155 St,40.83066,-73.94132,3586,0.81
+2022,Wales Ave & E 147 St,40.81131,-73.90773,3586,0.854
 2022,46 St & 7 Ave,40.64474,-74.00375,3563,0.841
 2022,Convent Ave & W 151 St,40.82831,-73.94292,3552,0.807
 2022,21 St & 23 Ave,40.77856,-73.91905,3549,0.797
@@ -8090,16 +8090,16 @@ year,station_name,lat,lng,trips,member_share
 2022,46 St & 30 Rd,40.76072,-73.91099,3529,0.821
 2022,34 St & 4 Ave,40.65528,-74.0031,3526,0.739
 2022,Willis Ave & E 143 St,40.8123,-73.92037,3498,0.854
-2022,7 Ave & 40 St,40.64817,-74.00006,3489,0.813
 2022,46 St & 25 Ave,40.76575,-73.90676,3489,0.835
+2022,7 Ave & 40 St,40.64817,-74.00006,3489,0.813
 2022,Jerome Ave & Bedford Park Blvd E,40.87307,-73.88971,3487,0.796
 2022,Moffat St & Bushwick,40.68458,-73.90925,3486,0.636
 2022,9 Ave & W 39 St,40.7564,-73.9941,3474,0.837
 2022,Central Ave & Decatur St,40.6882,-73.90798,3465,0.67
 2022,Broadway & W 220 St,40.87241,-73.91281,3447,0.767
 2022,E 149 St & Eagle Ave,40.81405,-73.91186,3440,0.794
-2022,Halsey St & Evergreen Ave,40.68858,-73.91227,3433,0.669
 2022,Hoyt St & Warren St,40.68435,-73.98902,3433,0.797
+2022,Halsey St & Evergreen Ave,40.68858,-73.91227,3433,0.669
 2022,Brook Ave & E 157 St,40.82071,-73.91176,3429,0.796
 2022,E 20 St & FDR Drive,40.73314,-73.97574,3421,0.889
 2022,Clinton St & Centre St,40.67434,-74.00195,3419,0.76
@@ -8128,8 +8128,8 @@ year,station_name,lat,lng,trips,member_share
 2022,34 Ave & 13 St,40.76388,-73.93648,3258,0.841
 2022,3 Ave & E 172 St,40.83959,-73.90028,3253,0.801
 2022,Tinton Ave & E 165 St,40.8248,-73.90242,3237,0.793
-2022,River Ave & E 153 St,40.82441,-73.92818,3227,0.73
 2022,Onderdonk Ave & Gates Ave,40.70413,-73.90737,3227,0.691
+2022,River Ave & E 153 St,40.82441,-73.92818,3227,0.73
 2022,5 Ave & 66 St,40.63568,-74.02,3218,0.732
 2022,Amsterdam Ave & W 172 St,40.84217,-73.93511,3178,0.748
 2022,Concourse Village West & E 156 St,40.82316,-73.92327,3168,0.816
@@ -8157,8 +8157,8 @@ year,station_name,lat,lng,trips,member_share
 2022,48 Ave & 31 St,40.74133,-73.93616,3022,0.803
 2022,Greenpoint Ave & 47 St,40.7424,-73.91808,3011,0.733
 2022,E 8 St & Caton Ave,40.64805,-73.97243,3000,0.803
-2022,Creston Ave & E 178 St,40.85088,-73.90647,2997,0.819
 2022,44 St & 48 Ave,40.73941,-73.92132,2997,0.743
+2022,Creston Ave & E 178 St,40.85088,-73.90647,2997,0.819
 2022,Centre St & Seneca Ave,40.69969,-73.9022,2988,0.683
 2022,Amsterdam Ave & W 175 St,40.84404,-73.93365,2982,0.727
 2022,E 150 St & Gerard Ave,40.82009,-73.92895,2978,0.779
@@ -8166,8 +8166,8 @@ year,station_name,lat,lng,trips,member_share
 2022,St. Ann's Av & Bruckner Blvd,40.8034,-73.91976,2961,0.64
 2022,Audobon Ave & W 179 St,40.8473,-73.93329,2946,0.762
 2022,South St & Broad St,40.70189,-74.0109,2943,0.708
-2022,Botanical Sq & Webster Ave,40.86814,-73.88145,2941,0.71
 2022,Grand Concourse & E 196 St,40.86767,-73.89286,2941,0.793
+2022,Botanical Sq & Webster Ave,40.86814,-73.88145,2941,0.71
 2022,St. Nicholas Ave & W 157 St,40.83231,-73.94102,2935,0.816
 2022,Wakeman Pl & Ridge Blvd,40.63942,-74.02682,2928,0.747
 2022,21 St & 38 Ave,40.75763,-73.93912,2926,0.706
@@ -8189,11 +8189,11 @@ year,station_name,lat,lng,trips,member_share
 2022,Macombs Rd & W 175 St,40.84818,-73.91608,2780,0.854
 2022,E 138 St & Grand Concourse,40.81322,-73.9306,2775,0.808
 2022,Broadway & Ellwood St,40.86206,-73.92972,2773,0.765
-2022,Longwood Ave & Southern Blvd,40.81634,-73.89645,2772,0.71
 2022,River Ave & McClellan St,40.83406,-73.92243,2772,0.707
+2022,Longwood Ave & Southern Blvd,40.81634,-73.89645,2772,0.71
 2022,E 167 St & Clay Ave,40.83094,-73.91125,2766,0.687
-2022,57 St & 4 Ave,40.64262,-74.01687,2759,0.804
 2022,Prospect Ave & Vanderbilt St,40.65337,-73.97629,2759,0.801
+2022,57 St & 4 Ave,40.64262,-74.01687,2759,0.804
 2022,Jerome Ave & W 195 St,40.86874,-73.89657,2758,0.745
 2022,30 Ave & 12 St,40.77172,-73.93159,2753,0.792
 2022,St. Ann's Ave & E 144 St,40.81111,-73.91493,2747,0.777
@@ -8203,8 +8203,8 @@ year,station_name,lat,lng,trips,member_share
 2022,Bushwick Ave & Furman Ave,40.68281,-73.90623,2709,0.635
 2022,Prospect Ave & E 151 St,40.81423,-73.90393,2703,0.772
 2022,Tiebout Ave & E 184 St,40.8585,-73.89637,2690,0.808
-2022,Bay St & Court St,40.67141,-74.00133,2683,0.785
 2022,University Ave & Macombs Rd,40.84964,-73.91612,2683,0.754
+2022,Bay St & Court St,40.67141,-74.00133,2683,0.785
 2022,Frederick Douglass Blvd & Harlem River Dr,40.8307,-73.93637,2673,0.734
 2022,Wilkins Ave & Crotona Park E,40.8353,-73.89513,2669,0.781
 2022,Amsterdam Ave & W 186 St,40.85111,-73.92881,2668,0.778
@@ -8221,8 +8221,8 @@ year,station_name,lat,lng,trips,member_share
 2022,Boone Ave & E 172 St,40.83265,-73.88527,2615,0.745
 2022,E 135 St & St Ann's Ave,40.80509,-73.91889,2613,0.767
 2022,51 St & 43 Ave,40.74451,-73.91412,2611,0.768
-2022,E 182 St & Morris Ave,40.85671,-73.90265,2606,0.848
 2022,3 Ave & E 174 St,40.84224,-73.8985,2606,0.728
+2022,E 182 St & Morris Ave,40.85671,-73.90265,2606,0.848
 2022,W 192 St & University Ave,40.8669,-73.90194,2584,0.777
 2022,W Fordham Rd & Loring Pl N,40.86295,-73.90741,2562,0.671
 2022,W Mosholu Pkwy S & Sedgwick Ave,40.88226,-73.88702,2551,0.75
@@ -8310,14 +8310,14 @@ year,station_name,lat,lng,trips,member_share
 2022,E Tremont Ave & Jerome Ave,40.85175,-73.90896,1962,0.739
 2022,3 Ave & 17 St,40.66617,-73.99555,1957,0.794
 2022,Grand Ave & W 181 St,40.8563,-73.9073,1942,0.836
-2022,Paul Ave & W 205 St,40.87704,-73.88943,1939,0.771
 2022,E 138 St & Willow Ave,40.80417,-73.91155,1939,0.773
+2022,Paul Ave & W 205 St,40.87704,-73.88943,1939,0.771
 2022,20 Ave & 31 St,40.78001,-73.90668,1931,0.746
 2022,Union Ave & E 169 St,40.82995,-73.8988,1928,0.801
 2022,W 159 St & Edgecombe Ave,40.8333,-73.93933,1918,0.833
 2022,76 St & 21 Ave,40.77028,-73.89368,1917,0.872
-2022,Weeks Ave & E 175 St,40.84688,-73.90734,1915,0.738
 2022,Broadway & W 138 St,40.82182,-73.95353,1915,0.806
+2022,Weeks Ave & E 175 St,40.84688,-73.90734,1915,0.738
 2022,Louis Nine Blvd & Intervale Ave,40.832,-73.89269,1914,0.799
 2022,Gerard Ave & E 165 St,40.83173,-73.92239,1907,0.786
 2022,3 Ave & Wakeman Pl,40.63825,-74.02471,1891,0.71
@@ -8338,8 +8338,8 @@ year,station_name,lat,lng,trips,member_share
 2022,Freeman St & Reverend James A Polite Ave,40.83053,-73.89472,1785,0.85
 2022,Van Dam St & Greenpoint Ave,40.73444,-73.93791,1772,0.682
 2022,59 St & 5 Ave,40.64012,-74.01573,1770,0.832
-2022,E 160 St & Tinton Ave,40.8203,-73.90394,1765,0.827
 2022,University Ave & Brandt Pl,40.84835,-73.91839,1765,0.765
+2022,E 160 St & Tinton Ave,40.8203,-73.90394,1765,0.827
 2022,Longfellow Ave & E 165 St,40.82532,-73.88773,1759,0.84
 2022,49 St & 25 Ave,40.7645,-73.90463,1757,0.775
 2022,Stephen St & Seneca Ave,40.6988,-73.9007,1748,0.731
@@ -8396,8 +8396,8 @@ year,station_name,lat,lng,trips,member_share
 2022,61 St & Woodside Ave,40.74501,-73.9036,1439,0.76
 2022,Goulden Ave & Bedford Park Blvd W,40.87387,-73.89533,1437,0.736
 2022,44 St & 3 Ave,40.65117,-74.0114,1435,0.798
-2022,39 St & 2 Ave,40.6554,-74.01063,1426,0.76
 2022,Aqueduct Ave & W 190 St,40.86492,-73.90242,1426,0.758
+2022,39 St & 2 Ave,40.6554,-74.01063,1426,0.76
 2022,University Ave & W 168 St,40.83871,-73.92703,1425,0.765
 2022,Broadway	& W 48 St,40.76018,-73.98487,1421,0.0
 2022,Nassau St & Duffield St,40.69848,-73.98384,1416,0.831
@@ -8417,8 +8417,8 @@ year,station_name,lat,lng,trips,member_share
 2022,48 St & Barnett Ave,40.75002,-73.91541,1340,0.773
 2022,Hancock St & Stuyvesant Ave,40.68454,-73.9322,1335,0.699
 2022,Bainbridge Ave & E 193 St,40.86389,-73.89246,1332,0.721
-2022,Bradley Ave & Greenpoint Ave,40.73566,-73.93479,1319,0.794
 2022,Townsend Ave & E 175 St,40.84741,-73.91136,1319,0.79
+2022,Bradley Ave & Greenpoint Ave,40.73566,-73.93479,1319,0.794
 2022,Grand Concourse & E Mosholu Pkwy S,40.87796,-73.88476,1309,0.76
 2022,47 St & 3 Ave,40.64914,-74.01238,1308,0.819
 2022,Grand Concourse & E 203 St,40.87382,-73.88661,1306,0.802
@@ -8502,8 +8502,8 @@ year,station_name,lat,lng,trips,member_share
 2022,51 St & Queens Blvd,40.7429,-73.91395,712,0.735
 2022,62 St & 34 Ave,40.75201,-73.89986,702,0.752
 2022,Chauncey St & Howard Ave,40.68158,-73.91959,689,0.612
-2022,Brooklyn Ave & Prospect Pl,40.67412,-73.94447,683,0.758
 2022,Brevoort Pl & Bedford Ave,40.68012,-73.95362,683,0.757
+2022,Brooklyn Ave & Prospect Pl,40.67412,-73.94447,683,0.758
 2022,Faile St & Garrison Ave,40.82058,-73.88827,680,0.815
 2022,Audubon Ave & Fort George Ave,40.85716,-73.92717,675,0.724
 2022,61 St & Queens Blvd,40.74091,-73.90273,656,0.71
@@ -8681,8 +8681,8 @@ year,station_name,lat,lng,trips,member_share
 2023,Sullivan St & Washington Sq,40.73048,-73.99906,51535,0.794
 2023,LaGuardia Pl & W 3 St,40.72917,-73.9981,51508,0.836
 2023,St Marks Pl & 1 Ave,40.72779,-73.98565,51402,0.845
-2023,Bergen St & Vanderbilt Ave,40.67944,-73.96804,51386,0.812
 2023,Wythe Ave & Metropolitan Ave,40.71689,-73.9632,51386,0.791
+2023,Bergen St & Vanderbilt Ave,40.67944,-73.96804,51386,0.812
 2023,Columbus Ave & W 95 St,40.79196,-73.96809,51253,0.879
 2023,W 15 St & 7 Ave,40.73936,-73.99932,51177,0.863
 2023,W 56 St & 8 Ave,40.76596,-73.98314,51157,0.846
@@ -8765,16 +8765,16 @@ year,station_name,lat,lng,trips,member_share
 2023,W 53 St & 10 Ave,40.7667,-73.99062,43011,0.88
 2023,8 Ave & W 24 St,40.74591,-73.99807,42804,0.845
 2023,Liberty St & Broadway,40.70906,-74.01043,42754,0.818
-2023,E 26 St & 3 Ave,40.74069,-73.98161,42732,0.84
 2023,Forsyth St & Canal St,40.71582,-73.99422,42732,0.832
+2023,E 26 St & 3 Ave,40.74069,-73.98161,42732,0.84
 2023,E 1 St & Bowery,40.72486,-73.99213,42664,0.835
 2023,8 Ave & W 27 St,40.74797,-73.99664,42656,0.871
 2023,Franklin St & Dupont St,40.73564,-73.95866,42514,0.813
 2023,E 91 St & 2 Ave,40.78115,-73.94963,42456,0.847
 2023,Park Ave & E 124 St,40.80456,-73.93969,42357,0.868
 2023,Central Park West & W 76 St,40.77897,-73.97375,42317,0.537
-2023,Berkeley Pl & 7 Ave,40.67515,-73.97523,42196,0.85
 2023,Central Park W & W 97 St,40.7925,-73.96417,42196,0.714
+2023,Berkeley Pl & 7 Ave,40.67515,-73.97523,42196,0.85
 2023,Schermerhorn St & Hoyt St,40.68863,-73.98519,41926,0.825
 2023,Plaza St East & Flatbush Ave,40.67313,-73.96911,41842,0.711
 2023,W 84 St & Columbus Ave,40.785,-73.97283,41488,0.838
@@ -9191,8 +9191,8 @@ year,station_name,lat,lng,trips,member_share
 2023,Henry St & Degraw St,40.68475,-73.99917,17473,0.849
 2023,E 106 St & Madison Ave,40.79343,-73.94945,17435,0.825
 2023,Greenwich St & Rector St,40.70807,-74.01356,17426,0.774
-2023,Steinway St & 28 Ave,40.76563,-73.91367,17406,0.84
 2023,Graham Ave & Withers St,40.71698,-73.94486,17406,0.823
+2023,Steinway St & 28 Ave,40.76563,-73.91367,17406,0.84
 2023,E 66 St & Madison Ave,40.76801,-73.96845,17401,0.749
 2023,Willoughby Ave & Myrtle Ave,40.69757,-73.93098,17389,0.698
 2023,Marcy Ave & Lafayette Ave,40.69008,-73.94791,17323,0.706
@@ -9308,8 +9308,8 @@ year,station_name,lat,lng,trips,member_share
 2023,Nassau St & Duffield St,40.69848,-73.98384,13618,0.827
 2023,St Marks Pl & 4 Ave,40.68178,-73.97989,13590,0.816
 2023,Union St & Bedford Ave,40.66918,-73.95542,13541,0.802
-2023,Carroll St & Bond St,40.67861,-73.99037,13540,0.85
 2023,Degraw St & Hoyt St,40.68199,-73.99079,13540,0.853
+2023,Carroll St & Bond St,40.67861,-73.99037,13540,0.85
 2023,30 Ave & 41 St,40.76342,-73.91414,13526,0.86
 2023,Center Blvd & 48 Ave,40.74504,-73.95754,13510,0.775
 2023,7 St & 3 Ave,40.6726,-73.98983,13506,0.843
@@ -9393,8 +9393,8 @@ year,station_name,lat,lng,trips,member_share
 2023,E 123 St & Lexington Ave,40.80293,-73.9379,11266,0.849
 2023,Bushwick Ave & Harman St,40.69356,-73.92524,11233,0.719
 2023,W 146 St & Broadway,40.82697,-73.94974,11226,0.801
-2023,Lenox Ave & W 133 St,40.81296,-73.94188,11214,0.844
 2023,Broadway & Madison St,40.68822,-73.91966,11214,0.698
+2023,Lenox Ave & W 133 St,40.81296,-73.94188,11214,0.844
 2023,Broadway & W 138 St,40.82182,-73.95353,11197,0.797
 2023,E 116 St & 2 Ave,40.79688,-73.93726,11195,0.838
 2023,Van Brunt St & Van Dyke St,40.67583,-74.01473,11194,0.719
@@ -9487,8 +9487,8 @@ year,station_name,lat,lng,trips,member_share
 2023,Throop Ave & Myrtle Ave,40.69623,-73.94371,9613,0.743
 2023,Lincoln Pl & Nostrand Ave,40.67077,-73.9507,9604,0.745
 2023,Grand Concourse & E 164 St,40.82961,-73.92146,9586,0.875
-2023,43 St & Broadway,40.75773,-73.91664,9581,0.854
 2023,Walton Ave & E 171 St,40.84068,-73.91507,9581,0.856
+2023,43 St & Broadway,40.75773,-73.91664,9581,0.854
 2023,Willis Ave & E 137 St,40.80838,-73.9236,9492,0.849
 2023,E Burnside Ave & Ryer Ave,40.85054,-73.90132,9491,0.889
 2023,Central Ave & Starr Street,40.7,-73.92834,9490,0.75
@@ -9751,8 +9751,8 @@ year,station_name,lat,lng,trips,member_share
 2023,Cauldwell Ave & E 161 St,40.82188,-73.90752,5993,0.896
 2023,Fort Washington Ave & W 183 St,40.85225,-73.93785,5962,0.796
 2023,E 157 St & River Ave,40.82574,-73.92731,5962,0.814
-2023,Home St & Westchester Ave,40.82763,-73.88666,5947,0.776
 2023,Putnam Ave & Wyckoff Ave,40.69811,-73.90904,5947,0.737
+2023,Home St & Westchester Ave,40.82763,-73.88666,5947,0.776
 2023,21 Ave & Shore Blvd,40.78396,-73.91689,5941,0.883
 2023,48 St & 5 Ave,40.64635,-74.00927,5934,0.815
 2023,Kent St & McGuinness Blvd,40.73124,-73.95161,5926,0.798
@@ -9764,8 +9764,8 @@ year,station_name,lat,lng,trips,member_share
 2023,51 St & 43 Ave,40.74451,-73.91412,5822,0.842
 2023,44 St & Greenpoint Ave,40.74112,-73.92104,5815,0.806
 2023,Willoughby Ave & Onderdonk Ave,40.7098,-73.91727,5814,0.789
-2023,Chauncey St & Malcolm X Blvd,40.68044,-73.92842,5809,0.739
 2023,Macon St & Patchen Ave,40.68374,-73.9261,5809,0.756
+2023,Chauncey St & Malcolm X Blvd,40.68044,-73.92842,5809,0.739
 2023,St. Johns Pl & Kingston Ave,40.67113,-73.94222,5807,0.74
 2023,Grand Concourse & E 171 St,40.83955,-73.913,5792,0.865
 2023,37 St & 24 Ave,40.77015,-73.91209,5788,0.866
@@ -9828,8 +9828,8 @@ year,station_name,lat,lng,trips,member_share
 2023,39 St & 50 Ave,40.73825,-73.92737,5127,0.853
 2023,39 St & 47 Ave,40.74216,-73.92663,5120,0.841
 2023,16th St & 4th Ave,40.6662,-73.99247,5098,0.843
-2023,Wales Ave & E 147 St,40.81131,-73.90773,5096,0.89
 2023,51 St & Hobart St,40.75767,-73.9077,5096,0.871
+2023,Wales Ave & E 147 St,40.81131,-73.90773,5096,0.89
 2023,E 188 St & Creston Ave,40.86167,-73.89859,5090,0.831
 2023,Washington Ave & E 167 St,40.8299,-73.90762,5088,0.866
 2023,Clarkson Ave & Nostrand Ave,40.6555,-73.94975,5079,0.699
@@ -9863,8 +9863,8 @@ year,station_name,lat,lng,trips,member_share
 2023,MacDonough St & Malcolm X Blvd,40.68273,-73.92926,4844,0.69
 2023,Jerome Ave & Bedford Park Blvd E,40.87307,-73.88971,4838,0.832
 2023,E 153 St & E 157 St,40.82668,-73.92933,4836,0.819
-2023,Lincoln Ave & E 134 St,40.80848,-73.9288,4835,0.825
 2023,Caton Ave & Bedford Ave,40.65237,-73.95623,4835,0.707
+2023,Lincoln Ave & E 134 St,40.80848,-73.9288,4835,0.825
 2023,Maple St & New York Ave,40.66104,-73.94795,4826,0.795
 2023,Willis Ave & Bruckner Blvd,40.8057,-73.92518,4818,0.837
 2023,44 St & 6 Ave,40.64711,-74.00448,4808,0.823
@@ -9904,8 +9904,8 @@ year,station_name,lat,lng,trips,member_share
 2023,Prospect Ave & E 167 St,40.8263,-73.89875,4434,0.796
 2023,Van Dam St & Greenpoint Ave,40.73444,-73.93791,4428,0.741
 2023,Grand Concourse & E 196 St,40.86767,-73.89286,4400,0.851
-2023,48 St & 50 Ave,40.73737,-73.91803,4394,0.677
 2023,E 165 St & Clay Ave,40.82809,-73.91288,4394,0.836
+2023,48 St & 50 Ave,40.73737,-73.91803,4394,0.677
 2023,Crotona Park North & Prospect Ave,40.84109,-73.89232,4387,0.758
 2023,Albemarle Rd & McDonald Ave,40.64507,-73.97968,4385,0.799
 2023,E 174 St & Longfellow Ave,40.83627,-73.88431,4384,0.791
@@ -9935,10 +9935,10 @@ year,station_name,lat,lng,trips,member_share
 2023,Tiebout Ave & E Fordham Road,40.86192,-73.89483,4215,0.825
 2023,Grand Concourse & E 192 St,40.86448,-73.89522,4206,0.836
 2023,Wakeman Pl & Ridge Blvd,40.63942,-74.02682,4201,0.753
-2023,River Ave & E 153 St,40.82441,-73.92818,4192,0.78
 2023,Metropolitan Ave & Flushing Ave,40.71334,-73.91572,4192,0.693
-2023,Nagle Ave & Ellwood St,40.86012,-73.92849,4190,0.806
+2023,River Ave & E 153 St,40.82441,-73.92818,4192,0.78
 2023,E 167 St & Franklin Ave,40.82895,-73.90521,4190,0.873
+2023,Nagle Ave & Ellwood St,40.86012,-73.92849,4190,0.806
 2023,Church Ave & McDonald Ave,40.64281,-73.97924,4187,0.765
 2023,Decatur St & Saratoga Ave,40.68332,-73.91711,4187,0.712
 2023,Broadway & W 192 St,40.85799,-73.93217,4169,0.827
@@ -9961,16 +9961,16 @@ year,station_name,lat,lng,trips,member_share
 2023,Prospect Ave & E 151 St,40.81423,-73.90393,4051,0.851
 2023,Schenectady Ave & Prospect Pl,40.67351,-73.93363,4046,0.722
 2023,Myrtle Ave & Grove St,40.69905,-73.91516,4042,0.715
-2023,3 Ave & E 109 St,40.79338,-73.94329,4040,0.81
 2023,Crotona Park East & E 173 St,40.83704,-73.89041,4040,0.842
+2023,3 Ave & E 109 St,40.79338,-73.94329,4040,0.81
 2023,61 St & Queens Blvd,40.74091,-73.90273,4014,0.788
 2023,Jerome Ave & W 195 St,40.86874,-73.89657,4013,0.807
 2023,Skillman Ave & 54 St,40.7455,-73.90989,3999,0.858
 2023,Westchester Ave & E 156 St,40.8178,-73.9052,3987,0.86
 2023,Jerome Ave & E 164 St,40.83144,-73.92623,3983,0.811
 2023,5 Ave & 37 St,40.65266,-74.00236,3970,0.731
-2023,Creston Ave & E 178 St,40.85088,-73.90647,3962,0.851
 2023,12 Ave & 36 St,40.64355,-73.98642,3962,0.703
+2023,Creston Ave & E 178 St,40.85088,-73.90647,3962,0.851
 2023,Buffalo Ave & E New York Ave,40.66591,-73.92602,3961,0.656
 2023,Bushwick Ave & Furman Ave,40.68281,-73.90623,3960,0.706
 2023,53 St & 2 Ave,40.64744,-74.01885,3945,0.848
@@ -9986,8 +9986,8 @@ year,station_name,lat,lng,trips,member_share
 2023,Pacific St & Troy Ave,40.67686,-73.93607,3902,0.705
 2023,Nostrand Ave & Rutland Rd,40.6595,-73.95041,3896,0.72
 2023,Ogden Ave & Merriam Ave,40.83914,-73.92596,3883,0.869
-2023,Audobon Ave & W 179 St,40.8473,-73.93329,3868,0.786
 2023,Gerard Ave & E 146 St,40.81775,-73.92965,3868,0.817
+2023,Audobon Ave & W 179 St,40.8473,-73.93329,3868,0.786
 2023,Edgecombe Ave & W 167 St,40.83819,-73.93609,3854,0.841
 2023,Anderson Ave & W 164 St,40.83206,-73.92742,3853,0.892
 2023,E 144 St & Brook Ave,40.81168,-73.91704,3845,0.843
@@ -10003,9 +10003,9 @@ year,station_name,lat,lng,trips,member_share
 2023,47 Ave & 48 St,40.74086,-73.91708,3779,0.762
 2023,19 St & 8 Ave,40.65849,-73.98554,3775,0.801
 2023,Wyckoff Ave & Jefferson St,40.70717,-73.92371,3770,0.707
+2023,Albany Ave & Park Pl,40.67297,-73.93896,3768,0.809
 2023,46 St & 30 Rd,40.76072,-73.91099,3768,0.863
 2023,4 Ave & Shore Road Dr,40.63703,-74.02214,3768,0.737
-2023,Albany Ave & Park Pl,40.67297,-73.93896,3768,0.809
 2023,Winthrop St & Rogers Ave,40.65686,-73.95331,3764,0.69
 2023,Sullivan Pl & Bedford Ave,40.66424,-73.95747,3745,0.764
 2023,Metropolitan Ave & Stewart Ave,40.71401,-73.92793,3742,0.742
@@ -10014,9 +10014,9 @@ year,station_name,lat,lng,trips,member_share
 2023,Valentine Ave & E 181 St,40.85412,-73.89932,3726,0.853
 2023,W Fordham Rd & Loring Pl N,40.86295,-73.90741,3712,0.721
 2023,Broadway & 49 St,40.75539,-73.91152,3704,0.851
+2023,Featherbed Ln & Nelson Ave,40.84601,-73.91964,3695,0.841
 2023,Harlem River Dr & W 155 St,40.83048,-73.93993,3695,0.78
 2023,St. Ann's Ave & E 144 St,40.81111,-73.91493,3695,0.848
-2023,Featherbed Ln & Nelson Ave,40.84601,-73.91964,3695,0.841
 2023,Bay St & Court St,40.67141,-74.00133,3694,0.809
 2023,4 Ave & 9 St,40.67051,-73.98877,3694,0.877
 2023,Grand Concourse & E 175 St,40.84628,-73.90931,3691,0.824
@@ -10127,12 +10127,12 @@ year,station_name,lat,lng,trips,member_share
 2023,E 155 St & Courtlandt Ave,40.82057,-73.91758,2964,0.902
 2023,57 St & Woodside Ave,40.74579,-73.90728,2961,0.831
 2023,Charlotte St & Boston Rd,40.83588,-73.89314,2955,0.867
-2023,Cortelyou Rd & Argyle Rd,40.64034,-73.96603,2950,0.704
 2023,E 128 St & 3 Ave,40.80563,-73.93408,2950,0.849
+2023,Cortelyou Rd & Argyle Rd,40.64034,-73.96603,2950,0.704
 2023,W 168 St & Ft Washington Ave,40.8421,-73.94224,2945,0.874
 2023,Carroll St & Rochester Ave,40.66598,-73.9284,2941,0.642
-2023,Carroll St & Utica Ave,40.66619,-73.93162,2923,0.678
 2023,New York Ave & Hawthorne St,40.65794,-73.94735,2923,0.765
+2023,Carroll St & Utica Ave,40.66619,-73.93162,2923,0.678
 2023,Cypress Ave & Palmetto St,40.70157,-73.90876,2914,0.66
 2023,Old Broadway & W 133 St,40.81821,-73.95528,2911,0.838
 2023,Columbia St & W 9 St,40.677,-74.00647,2907,0.832
@@ -10166,8 +10166,8 @@ year,station_name,lat,lng,trips,member_share
 2023,60 Pl & Linden St,40.70886,-73.90182,2761,0.739
 2023,84 St & Roosevelt Ave,40.74797,-73.88204,2752,0.68
 2023,Bergen St & Troy Ave,40.67524,-73.93596,2741,0.7
-2023,Amsterdam Ave & W 180 St,40.8474,-73.93121,2737,0.777
 2023,Louis Nine Blvd & Intervale Ave,40.832,-73.89269,2737,0.828
+2023,Amsterdam Ave & W 180 St,40.8474,-73.93121,2737,0.777
 2023,E 174 St & Walton Ave,40.84481,-73.91204,2727,0.798
 2023,Paul Ave & W 205 St,40.87704,-73.88943,2709,0.833
 2023,Somers St & Rockaway Ave,40.67872,-73.91105,2704,0.689
@@ -10185,8 +10185,8 @@ year,station_name,lat,lng,trips,member_share
 2023,Broadway & Ellwood St,40.86206,-73.92972,2589,0.758
 2023,Grand Concourse & E 205 St,40.87553,-73.88639,2581,0.884
 2023,E 80 St & 2 Ave,40.77391,-73.9544,2579,0.899
-2023,Grand Concourse & E 199 St,40.87142,-73.88839,2571,0.855
 2023,5 Ave & 66 St,40.63568,-74.02,2571,0.722
+2023,Grand Concourse & E 199 St,40.87142,-73.88839,2571,0.855
 2023,E 138 St & Willow Ave,40.80417,-73.91155,2570,0.822
 2023,Pacific St & Utica Ave,40.6767,-73.93051,2563,0.702
 2023,Ditmars Blvd & 48 St,40.76922,-73.901,2558,0.859
@@ -10229,8 +10229,8 @@ year,station_name,lat,lng,trips,member_share
 2023,36 St & 47 Ave,40.74222,-73.92935,2303,0.853
 2023,W 163 St & Edgecombe Ave,40.8358,-73.9375,2291,0.846
 2023,Hunts Point Ave & Bryant Ave,40.81399,-73.8855,2290,0.783
-2023,South St & Broad St,40.70189,-74.0109,2282,0.727
 2023,Intervale Ave & Kelly St,40.8273,-73.89637,2282,0.883
+2023,South St & Broad St,40.70189,-74.0109,2282,0.727
 2023,E Mosholu Pkwy & Van Cortlandt Ave E,40.87656,-73.88366,2280,0.771
 2023,Summerfield St & Cypress Ave,40.69662,-73.90056,2273,0.778
 2023,Park Pl & Thomas S. Boyland St,40.67154,-73.91433,2272,0.689
@@ -10264,8 +10264,8 @@ year,station_name,lat,lng,trips,member_share
 2023,Ocean Ave & Tennis Ct,40.64873,-73.96084,2132,0.678
 2023,MacDougal St & Rockaway Ave,40.68018,-73.91136,2121,0.739
 2023,Metropolitan Ave & 65 Ln,40.71225,-73.89111,2120,0.711
-2023,Albemarle Rd & E 21 St,40.64741,-73.95933,2116,0.718
 2023,Inwood Ave & W 170 St,40.84054,-73.91923,2116,0.83
+2023,Albemarle Rd & E 21 St,40.64741,-73.95933,2116,0.718
 2023,59 St & 5 Ave,40.64012,-74.01573,2113,0.853
 2023,St Marks Ave & Rochester Ave,40.67404,-73.92772,2103,0.611
 2023,92 St & 35 Ave,40.7529,-73.87536,2100,0.658
@@ -10282,8 +10282,8 @@ year,station_name,lat,lng,trips,member_share
 2023,58 St & 2 Ave,40.64451,-74.02151,2028,0.773
 2023,Clarkson Ave & Utica Ave,40.65666,-73.93109,2024,0.623
 2023,W 218 St & Indian Rd,40.87305,-73.91837,2023,0.698
-2023,57 St & 7 Ave,40.63857,-74.01015,2016,0.789
 2023,72 St & Broadway,40.74751,-73.89372,2016,0.827
+2023,57 St & 7 Ave,40.63857,-74.01015,2016,0.789
 2023,Barry St & Tiffany St,40.81613,-73.89156,2012,0.829
 2023,36 St & Hunters Point Ave,40.73782,-73.93024,2009,0.806
 2023,71 St & 32 Ave,40.75675,-73.89595,2007,0.734
@@ -10297,8 +10297,8 @@ year,station_name,lat,lng,trips,member_share
 2023,Jerome Ave & Anderson Ave,40.83018,-73.92875,1973,0.766
 2023,Academy St & Nagle Ave,40.86256,-73.92266,1971,0.842
 2023,52 St & 6 Ave,40.6427,-74.00944,1952,0.774
-2023,Church Ave & Nostrand Ave,40.65074,-73.94986,1949,0.656
 2023,Park Pl & Buffalo Ave,40.67202,-73.92539,1949,0.684
+2023,Church Ave & Nostrand Ave,40.65074,-73.94986,1949,0.656
 2023,55 Dr & Maurice Ave,40.7261,-73.90917,1947,0.57
 2023,Cooper Ave & 65 Pl,40.69953,-73.88873,1947,0.754
 2023,77 St & 31 Ave,40.75886,-73.89081,1935,0.712
@@ -10306,8 +10306,8 @@ year,station_name,lat,lng,trips,member_share
 2023,41 Ave & 67 St,40.74446,-73.89764,1926,0.769
 2023,E 41 St & Madison Ave (SW corner),40.75217,-73.97992,1917,0.906
 2023,34 St & 5 Ave,40.6541,-74.00113,1907,0.819
-2023,50 Ave & 65 St,40.73707,-73.90077,1906,0.734
 2023,Broadway & W 157 St,40.83403,-73.94511,1906,0.808
+2023,50 Ave & 65 St,40.73707,-73.90077,1906,0.734
 2023,Wolcott St & Dwight St,40.67533,-74.01007,1903,0.832
 2023,51 Ave & 61 St,40.73568,-73.90387,1893,0.87
 2023,E 118 St & 1 Ave,40.79747,-73.93504,1892,0.892
@@ -10338,11 +10338,11 @@ year,station_name,lat,lng,trips,member_share
 2023,16 St & 4 Ave,40.6662,-73.99247,1732,0.843
 2023,Audubon Ave & Fort George Ave,40.85716,-73.92717,1715,0.806
 2023,Jerome Ave & E 181 St,40.85565,-73.90553,1709,0.793
-2023,Bergen St & Saratoga Ave,40.67423,-73.91656,1706,0.613
 2023,Turner Pl & Coney Island Ave,40.64521,-73.97073,1706,0.794
+2023,Bergen St & Saratoga Ave,40.67423,-73.91656,1706,0.613
 2023,Van Sinderen Ave & Atlantic Ave,40.67621,-73.90351,1699,0.619
-2023,Seneca Ave & Irvine St,40.81873,-73.88862,1688,0.795
 2023,Ithaca St & Baxter Ave,40.74638,-73.88322,1688,0.757
+2023,Seneca Ave & Irvine St,40.81873,-73.88862,1688,0.795
 2023,Jerome Ave & W 177 St,40.85012,-73.91076,1676,0.805
 2023,Eastern Pkwy & Ralph Ave,40.66852,-73.92284,1674,0.619
 2023,Grand Ave & 55 St,40.71888,-73.91427,1674,0.461
@@ -10351,14 +10351,14 @@ year,station_name,lat,lng,trips,member_share
 2023,Prospect Pl & Howard Ave,40.67261,-73.91977,1636,0.646
 2023,Sullivan Pl & Franklin Ave,40.66408,-73.96025,1632,0.817
 2023,Bedford Ave & Beverley Rd,40.64491,-73.95487,1629,0.696
-2023,60 St & 60 Rd,40.71592,-73.90601,1628,0.721
 2023,E 167 St & Bryant Ave,40.82671,-73.88872,1628,0.876
+2023,60 St & 60 Rd,40.71592,-73.90601,1628,0.721
 2023,W 171 St & St Nicholas Ave,40.84294,-73.93863,1625,0.854
 2023,21 Ave & 80 St,40.77089,-73.88991,1624,0.834
 2023,Stephen St & Seneca Ave,40.6988,-73.9007,1621,0.757
 2023,Schenectady Ave & Maple St,40.66178,-73.93445,1620,0.731
-2023,64 St & 53 Dr,40.72897,-73.90115,1611,0.711
 2023,Sedgwick Ave & W Burnside Ave,40.85495,-73.91666,1611,0.8
+2023,64 St & 53 Dr,40.72897,-73.90115,1611,0.711
 2023,Columbia St & Lorraine St,40.67471,-74.00756,1589,0.743
 2023,Bergen St & Buffalo Ave,40.6747,-73.92512,1586,0.666
 2023,72 St & Northern Blvd,40.75473,-73.89458,1584,0.763
@@ -10384,10 +10384,10 @@ year,station_name,lat,lng,trips,member_share
 2023,62 St & 4 Ave,40.63986,-74.01978,1427,0.785
 2023,Jerome Ave & E Mosholu Pkwy S,40.87935,-73.88534,1426,0.783
 2023,Dawson St & Intervale Ave,40.82,-73.89726,1415,0.789
-2023,Dyckman St & 10 Ave,40.8589,-73.92309,1414,0.784
 2023,E 201 St & Briggs Ave,40.87207,-73.88459,1414,0.778
-2023,Weeks Ave & E 175 St,40.84688,-73.90734,1413,0.86
+2023,Dyckman St & 10 Ave,40.8589,-73.92309,1414,0.784
 2023,47 St & 3 Ave,40.64914,-74.01238,1413,0.746
+2023,Weeks Ave & E 175 St,40.84688,-73.90734,1413,0.86
 2023,E 156 St & Brook Ave,40.81982,-73.91241,1407,0.815
 2023,Lefferts Ave & Albany Ave,40.66288,-73.94019,1404,0.787
 2023,Page Pl & Grand Ave,40.71798,-73.91818,1403,0.653
@@ -10426,8 +10426,8 @@ year,station_name,lat,lng,trips,member_share
 2023,Jerome Ave & W 184 St,40.86081,-73.90254,1197,0.792
 2023,Cypress Ave & St Felix Ave,40.69559,-73.89927,1192,0.717
 2023,60 Pl & 67 Ave,40.70497,-73.89965,1184,0.699
-2023,32 Ave & 75 St,40.75704,-73.8924,1180,0.779
 2023,Winthrop St & Albany Ave,40.6577,-73.9398,1180,0.803
+2023,32 Ave & 75 St,40.75704,-73.8924,1180,0.779
 2023,52 St & 1 Ave,40.64929,-74.02011,1174,0.71
 2023,Southern Blvd & E 142 St,40.80735,-73.9081,1159,0.834
 2023,St Nicholas Ave & W 155 St,40.83066,-73.94132,1154,0.843
@@ -10441,8 +10441,8 @@ year,station_name,lat,lng,trips,member_share
 2023,Grand Concourse & E Mount Eden Ave,40.84301,-73.91172,1119,0.753
 2023,E Mosholu Pkwy & E 204 St,40.87407,-73.88337,1116,0.767
 2023,W 211 St & 10 Ave,40.86709,-73.9173,1107,0.852
-2023,Buffalo Ave & St Johns Pl,40.67015,-73.92538,1100,0.637
 2023,Bailey Ave & W 193 St,40.87069,-73.90678,1100,0.599
+2023,Buffalo Ave & St Johns Pl,40.67015,-73.92538,1100,0.637
 2023,Freeman St & Reverend James A Polite Ave,40.83053,-73.89472,1078,0.779
 2023,Jerome Ave & E 198 St,40.87145,-73.8929,1070,0.776
 2023,63 St & 59 Dr,40.71832,-73.90128,1067,0.678
@@ -10468,8 +10468,8 @@ year,station_name,lat,lng,trips,member_share
 2023,20 Ave & 31 St,40.78001,-73.90668,939,0.876
 2023,57 St & Grand Ave,40.71921,-73.9124,931,0.585
 2023,Morton St & West St,40.73142,-74.01078,930,0.709
-2023,Ditmars Blvd & 94 St,40.7702,-73.87587,918,0.682
 2023,Albany Ave & Winthrop St,40.65791,-73.93967,918,0.737
+2023,Ditmars Blvd & 94 St,40.7702,-73.87587,918,0.682
 2023,25 Ave & 85 St,40.76328,-73.88404,916,0.645
 2023,Elmhurst Ave & Forley St,40.74615,-73.87763,911,0.749
 2023,32 Ave & 77 St,40.75727,-73.89024,900,0.711
@@ -10479,8 +10479,8 @@ year,station_name,lat,lng,trips,member_share
 2023,Tiebout Ave & E Fordham Rd,40.86192,-73.89483,855,0.777
 2023,E 13 St & Ave A,40.72967,-73.98068,854,0.889
 2023,63 St & 5 Ave,40.63766,-74.01782,850,0.709
-2023,St Marks Ave & Thomas S. Boyland St,40.67313,-73.91387,849,0.671
 2023,87 St & Roosevelt Ave,40.74825,-73.87936,849,0.747
+2023,St Marks Ave & Thomas S. Boyland St,40.67313,-73.91387,849,0.671
 2023,31 Ave & 86 St,40.75958,-73.88219,820,0.654
 2023,St Nicholas Ave & W 157 St,40.83231,-73.94102,817,0.854
 2023,Decatur Ave & E 197 St,40.86557,-73.88807,813,0.811
@@ -10514,8 +10514,8 @@ year,station_name,lat,lng,trips,member_share
 2023,2 Av & 37 St,40.65633,-74.00963,634,0.776
 2023,Lenox Rd & E 43 St,40.65496,-73.93765,628,0.694
 2023,Cortelyou Rd & E 34 St,40.64454,-73.94486,623,0.53
-2023,81 St & 24 Ave,40.76466,-73.88803,618,0.668
 2023,56 Dr & 59 St,40.72403,-73.90853,618,0.516
+2023,81 St & 24 Ave,40.76466,-73.88803,618,0.668
 2023,Boston Rd & West Farms Rd,40.83998,-73.8806,616,0.802
 2023,91 St & 31 Ave,40.76022,-73.87774,615,0.621
 2023,99 St & 38 Ave,40.75055,-73.86725,610,0.538
@@ -10526,8 +10526,8 @@ year,station_name,lat,lng,trips,member_share
 2023,Roosevelt Ave & 104 St,40.74984,-73.86156,591,0.714
 2023,9 Ave & W 219 St,40.87109,-73.9115,585,0.832
 2023,E 134 St & Walnut Ave,40.80042,-73.91103,582,0.766
-2023,Clarkson Ave & Troy Ave,40.65633,-73.93648,581,0.799
 2023,99 St & Astoria Blvd,40.76196,-73.87042,581,0.604
+2023,Clarkson Ave & Troy Ave,40.65633,-73.93648,581,0.799
 2023,95 St & 35 Ave,40.75301,-73.87266,572,0.661
 2023,59 St & 59 Rd,40.71791,-73.90845,571,0.601
 2023,96 St & Northern Blvd,40.75712,-73.8722,570,0.707
@@ -10537,8 +10537,8 @@ year,station_name,lat,lng,trips,member_share
 2023,New York Ave & Snyder Ave,40.64868,-73.94635,559,0.678
 2023,97 St & 57 Ave,40.73727,-73.86415,553,0.711
 2023,Brooklyn Ave & Snyder Ave,40.64915,-73.94368,551,0.608
-2023,Beverley Rd & E 49 St,40.64621,-73.93067,549,0.641
 2023,Grand Ave & 58 Ave,40.72098,-73.90701,549,0.577
+2023,Beverley Rd & E 49 St,40.64621,-73.93067,549,0.641
 2023,92 St & Astoria Blvd,40.76313,-73.8772,547,0.695
 2023,90 St & 51 Ave,40.73937,-73.87411,546,0.619
 2023,E 34 St & Linden Blvd,40.65302,-73.94599,535,0.632
@@ -10547,12 +10547,12 @@ year,station_name,lat,lng,trips,member_share
 2023,111 St & Roosevelt Ave,40.75147,-73.8557,524,0.626
 2023,Jackson Mill Rd & 24 Ave,40.76619,-73.87561,522,0.521
 2023,3 Ave & E 189 St,40.85985,-73.89135,519,0.79
-2023,61 St & Borden Ave,40.72558,-73.90417,512,0.531
 2023,Cortelyou Rd & Albany Ave,40.64483,-73.93853,512,0.492
+2023,61 St & Borden Ave,40.72558,-73.90417,512,0.531
 2023,103 St & 41 Ave,40.74875,-73.86285,510,0.62
 2023,Woodside Ave & Roosevelt Ave,40.74549,-73.90605,509,0.831
-2023,Gillmore St & 27 Ave,40.76399,-73.8669,507,0.495
 2023,79 St & Roosevelt Ave,40.74718,-73.88675,507,0.781
+2023,Gillmore St & 27 Ave,40.76399,-73.8669,507,0.495
 2023,111 St & 37 Ave,40.75397,-73.85748,504,0.536
 2023,91 St & 23 Ave,40.76769,-73.8791,502,0.713
 2024,W 21 St & 6 Ave,40.74174,-73.99416,163352,0.894
@@ -10629,8 +10629,8 @@ year,station_name,lat,lng,trips,member_share
 2024,Broadway & W 61 St,40.77003,-73.98197,78017,0.786
 2024,Great Jones St,40.72743,-73.99379,77669,0.856
 2024,E 47 St & Park Ave,40.7551,-73.97499,77131,0.898
-2024,E 39 St & Lexington Ave,40.7495,-73.97729,76939,0.845
 2024,W 70 St & Amsterdam Ave,40.77748,-73.98289,76939,0.869
+2024,E 39 St & Lexington Ave,40.7495,-73.97729,76939,0.845
 2024,Suffolk St & Stanton St,40.72066,-73.98518,76885,0.816
 2024,Allen St & Stanton St,40.72205,-73.98911,76446,0.79
 2024,W 37 St & 10 Ave,40.7566,-73.9979,76346,0.864
@@ -11024,8 +11024,8 @@ year,station_name,lat,lng,trips,member_share
 2024,E 53 St & Madison Ave,40.75971,-73.97402,35108,0.855
 2024,Driggs Ave & Lorimer St,40.72179,-73.95042,35105,0.788
 2024,E 47 St & 1 Ave,40.75207,-73.96784,35038,0.858
-2024,E 5 St & Ave A,40.72479,-73.9843,34990,0.824
 2024,Riverside Dr & W 104 St,40.80134,-73.97115,34990,0.791
+2024,E 5 St & Ave A,40.72479,-73.9843,34990,0.824
 2024,Eastern Pkwy & Kingston Ave,40.66959,-73.94237,34945,0.908
 2024,E 51 St & Lexington Ave,40.75715,-73.97208,34886,0.83
 2024,Pearl St & Hanover Square,40.70472,-74.00926,34792,0.818
@@ -11235,8 +11235,8 @@ year,station_name,lat,lng,trips,member_share
 2024,4 Ave & 3 St,40.67375,-73.98565,22060,0.852
 2024,E 66 St & Madison Ave,40.76801,-73.96845,21963,0.759
 2024,Myrtle Ave & Lewis Ave,40.69682,-73.93757,21926,0.744
-2024,Cadman Plaza E & Red Cross Pl,40.69992,-73.98972,21899,0.669
 2024,Kent Ave & Division Ave,40.70656,-73.96832,21899,0.74
+2024,Cadman Plaza E & Red Cross Pl,40.69992,-73.98972,21899,0.669
 2024,Sterling Pl & Bedford Ave,40.67269,-73.95413,21789,0.797
 2024,Marcy Ave & Lafayette Ave,40.69008,-73.94791,21788,0.729
 2024,3 Ave & E 81 St,40.77574,-73.95638,21739,0.832
@@ -11263,8 +11263,8 @@ year,station_name,lat,lng,trips,member_share
 2024,McKibbin St & Manhattan Ave,40.70511,-73.94407,20988,0.798
 2024,Wilson Ave & Troutman St,40.70166,-73.92754,20985,0.705
 2024,6 Ave & 21 St,40.66016,-73.99097,20896,0.842
-2024,Kosciuszko St & Nostrand Ave,40.69073,-73.95133,20872,0.761
 2024,Windsor Pl & Howard Pl,40.65949,-73.98014,20872,0.843
+2024,Kosciuszko St & Nostrand Ave,40.69073,-73.95133,20872,0.761
 2024,McGuinness Blvd & Eagle St,40.73555,-73.95284,20823,0.803
 2024,Melrose Ave & E 150 St,40.81683,-73.91734,20692,0.791
 2024,E 50 St & Park Ave,40.75733,-73.97423,20610,0.828
@@ -11351,8 +11351,8 @@ year,station_name,lat,lng,trips,member_share
 2024,Irving Ave & Jefferson St,40.70538,-73.92535,16909,0.732
 2024,61 St & Woodside Ave,40.74501,-73.9036,16899,0.81
 2024,E 15 St & 5 Ave,40.73659,-73.99295,16893,0.844
-2024,Astoria Park S & Shore Blvd,40.7767,-73.92763,16867,0.769
 2024,Morningside Ave & W 123 St,40.81,-73.95515,16867,0.838
+2024,Astoria Park S & Shore Blvd,40.7767,-73.92763,16867,0.769
 2024,Leonard St & Boerum St,40.70583,-73.94645,16843,0.777
 2024,Marcus Garvey Blvd & Macon St,40.6826,-73.93804,16732,0.744
 2024,Evergreen Ave & Noll St,40.70106,-73.93318,16584,0.74
@@ -11514,8 +11514,8 @@ year,station_name,lat,lng,trips,member_share
 2024,Monitor St & Meeker Ave,40.72123,-73.94185,12343,0.829
 2024,Caton Ave & Bedford Ave,40.65237,-73.95623,12320,0.737
 2024,49 Ave & 21 St,40.74252,-73.94885,12255,0.837
-2024,Central Ave & Himrod St,40.69676,-73.92302,12242,0.686
 2024,10 St & 2 Ave,40.67191,-73.99361,12242,0.855
+2024,Central Ave & Himrod St,40.69676,-73.92302,12242,0.686
 2024,Convent Ave & W 135 St,40.81822,-73.95099,12218,0.843
 2024,Adam Clayton Powell Blvd & W 130 St,40.81235,-73.94617,12195,0.822
 2024,Humboldt St & Varet St,40.70317,-73.94064,12192,0.773
@@ -11689,13 +11689,13 @@ year,station_name,lat,lng,trips,member_share
 2024,43 St & 50 Ave,40.73787,-73.92264,8921,0.85
 2024,Van Buren St & Broadway,40.692,-73.92617,8915,0.687
 2024,21 St & 43 Ave,40.75053,-73.94595,8904,0.834
-2024,Union Ave & Wallabout St,40.7003,-73.95032,8877,0.803
 2024,Rogers Ave & Sterling St,40.66306,-73.95387,8877,0.789
+2024,Union Ave & Wallabout St,40.7003,-73.95032,8877,0.803
 2024,34 Ave & 31 St,40.7596,-73.92714,8872,0.827
 2024,Jerome Ave & E Mosholu Pkwy S,40.87935,-73.88534,8862,0.732
 2024,34 St & 38 Ave,40.75244,-73.92974,8841,0.854
-2024,N Portland Ave & Flushing Ave,40.69793,-73.97663,8825,0.782
 2024,Kingston Ave & E New York Ave,40.66219,-73.94293,8825,0.846
+2024,N Portland Ave & Flushing Ave,40.69793,-73.97663,8825,0.782
 2024,Broadway & W 142 St,40.82469,-73.95195,8823,0.795
 2024,20 Ave & 38 St,40.77711,-73.90238,8796,0.843
 2024,Grand Concourse & E 166 St,40.83196,-73.91956,8790,0.851
@@ -11827,8 +11827,8 @@ year,station_name,lat,lng,trips,member_share
 2024,W 20 St & 11 Ave,40.74674,-74.00776,7060,0.815
 2024,Broadway & W 165 St,40.83914,-73.94141,7056,0.818
 2024,Westchester Ave & Longwood Ave,40.8197,-73.90131,7054,0.754
-2024,Nostrand Ave & Rutland Rd,40.6595,-73.95041,7052,0.755
 2024,Fort Washington Ave & W 183 St,40.85225,-73.93785,7052,0.827
+2024,Nostrand Ave & Rutland Rd,40.6595,-73.95041,7052,0.755
 2024,W 181 St & Riverside Dr,40.85168,-73.94186,7046,0.725
 2024,82 St & Broadway,40.74281,-73.88296,7043,0.762
 2024,Jefferson Ave & Patchen Ave,40.68609,-73.92628,7019,0.711
@@ -11993,8 +11993,8 @@ year,station_name,lat,lng,trips,member_share
 2024,E 170 St & Clay Ave,40.83721,-73.90834,5437,0.828
 2024,E 149 St & Eagle Ave,40.81405,-73.91186,5430,0.746
 2024,84 St & Roosevelt Ave,40.74797,-73.88204,5418,0.695
-2024,E 167 St & Clay Ave,40.83094,-73.91125,5409,0.768
 2024,Nelson Ave & 167 St,40.83671,-73.92609,5409,0.825
+2024,E 167 St & Clay Ave,40.83094,-73.91125,5409,0.768
 2024,W 190 St & St Nicholas Ave,40.85479,-73.92951,5406,0.707
 2024,Bleecker St & Forest Ave,40.7107,-73.90525,5400,0.805
 2024,3 Ave & Franklin Ave,40.82696,-73.90745,5378,0.784
@@ -12027,8 +12027,8 @@ year,station_name,lat,lng,trips,member_share
 2024,Prospect Ave & E 167 St,40.8263,-73.89875,5102,0.736
 2024,Schenectady Ave & Pacific St,40.67686,-73.93327,5089,0.82
 2024,E 169 St & Webster Ave,40.83402,-73.90886,5077,0.817
-2024,Greenpoint Ave & Monitor St,40.73224,-73.94383,5068,0.729
 2024,34 Ave & 13 St,40.76388,-73.93648,5068,0.852
+2024,Greenpoint Ave & Monitor St,40.73224,-73.94383,5068,0.729
 2024,Nagle Ave & Thayer St,40.86138,-73.92559,5065,0.779
 2024,Fulton Ave & E 172 St,40.83923,-73.89905,5048,0.779
 2024,Brook Ave & E 157 St,40.82071,-73.91176,5027,0.779
@@ -12074,8 +12074,8 @@ year,station_name,lat,lng,trips,member_share
 2024,St Ann's Ave & Westchester Ave,40.81589,-73.91192,4564,0.807
 2024,Walton Ave & E 176 St,40.84833,-73.90971,4562,0.822
 2024,Metropolitan Ave & Stewart Ave,40.71401,-73.92793,4554,0.709
-2024,Washington Ave & Greene Ave,40.6865,-73.96563,4553,0.847
 2024,69 St & 43 Ave,40.74179,-73.89564,4553,0.734
+2024,Washington Ave & Greene Ave,40.6865,-73.96563,4553,0.847
 2024,Bushwick Ave & Furman Ave,40.68281,-73.90623,4546,0.648
 2024,Dwight St & Van Dyke St,40.67364,-74.01196,4542,0.713
 2024,Edgecombe Ave & W 167 St,40.83819,-73.93609,4523,0.736
@@ -12084,8 +12084,8 @@ year,station_name,lat,lng,trips,member_share
 2024,Morris Ave & E 153 St,40.82004,-73.92141,4509,0.781
 2024,Goble Pl & Macombs Rd,40.84407,-73.91726,4500,0.818
 2024,E 171 St & Webster Ave,40.83838,-73.90584,4497,0.84
-2024,Longwood Ave & Southern Blvd,40.81634,-73.89645,4476,0.697
 2024,Thomas S. Boyland St & Fulton St,40.67854,-73.91367,4476,0.715
+2024,Longwood Ave & Southern Blvd,40.81634,-73.89645,4476,0.697
 2024,71 St & 32 Ave,40.75675,-73.89595,4476,0.754
 2024,Linden Blvd & Nostrand Ave,40.65272,-73.94994,4470,0.731
 2024,Boone Ave & E 172 St,40.83265,-73.88527,4459,0.791
@@ -12110,8 +12110,8 @@ year,station_name,lat,lng,trips,member_share
 2024,Tiebout Ave & E 184 St,40.8585,-73.89637,4275,0.825
 2024,Somers St & Rockaway Ave,40.67872,-73.91105,4266,0.755
 2024,32 Ave & 81 St,40.75763,-73.88682,4265,0.703
-2024,64 St & Woodbine St,40.70809,-73.89549,4263,0.732
 2024,60 Pl & Linden St,40.70886,-73.90182,4263,0.759
+2024,64 St & Woodbine St,40.70809,-73.89549,4263,0.732
 2024,Melrose Ave & E 154 St,40.81961,-73.91607,4253,0.774
 2024,29 St & 5 Ave,40.65699,-73.99819,4249,0.834
 2024,Broadway & W 192 St,40.85799,-73.93217,4244,0.782
@@ -12119,8 +12119,8 @@ year,station_name,lat,lng,trips,member_share
 2024,Brook Ave & E 141 St,40.80962,-73.91787,4237,0.793
 2024,79 St & Roosevelt Ave,40.74718,-73.88675,4230,0.788
 2024,W 190 St & Broadway,40.85649,-73.93297,4192,0.794
-2024,60 Ave & Junction Blvd,40.73466,-73.86501,4190,0.701
 2024,Sedgwick Ave & W Tremont Ave,40.85304,-73.91831,4190,0.728
+2024,60 Ave & Junction Blvd,40.73466,-73.86501,4190,0.701
 2024,Jerome Ave & E 164 St,40.83144,-73.92623,4188,0.771
 2024,Grand Concourse & E 196 St,40.86767,-73.89286,4176,0.739
 2024,Forley St & Lamont Ave,40.74463,-73.87386,4169,0.808
@@ -12158,8 +12158,8 @@ year,station_name,lat,lng,trips,member_share
 2024,58 St & 32 Ave,40.75574,-73.90343,3967,0.774
 2024,Beverley Rd & Nostrand Ave,40.64507,-73.9488,3962,0.672
 2024,Jerome Ave & W 195 St,40.86874,-73.89657,3960,0.758
-2024,58 St & Pier 4,40.64648,-74.02608,3958,0.713
 2024,4 Ave & Shore Road Dr,40.63703,-74.02214,3958,0.71
+2024,58 St & Pier 4,40.64648,-74.02608,3958,0.713
 2024,Fort Washington Ave & W 190 St,40.85691,-73.93566,3950,0.839
 2024,69 St & 38 Ave,40.74695,-73.8965,3932,0.826
 2024,Grand Concourse & E 197 St,40.86945,-73.89148,3917,0.775
@@ -12167,8 +12167,8 @@ year,station_name,lat,lng,trips,member_share
 2024,49 St & 25 Ave,40.7645,-73.90463,3907,0.841
 2024,Ditmars Blvd & 48 St,40.76922,-73.901,3903,0.82
 2024,Sheridan Ave & E 172 St,40.84049,-73.91148,3897,0.759
-2024,Grand Concourse & E 176 St,40.84761,-73.90745,3895,0.766
 2024,8 Ave & W 33 St,40.75155,-73.99393,3895,0.835
+2024,Grand Concourse & E 176 St,40.84761,-73.90745,3895,0.766
 2024,53 St & 4 Ave,40.64486,-74.01453,3882,0.792
 2024,E 182 St & Morris Ave,40.85671,-73.90265,3877,0.774
 2024,Fulton Ave & E 168 St,40.83047,-73.90456,3862,0.781
@@ -12207,8 +12207,8 @@ year,station_name,lat,lng,trips,member_share
 2024,30 Ave & 70 St,40.76013,-73.89741,3587,0.746
 2024,53 St & 5 Ave,40.64337,-74.01188,3578,0.775
 2024,2 Ave & 37 St,40.65624,-74.00933,3574,0.795
-2024,Woodward Ave & Starr St,40.71147,-73.91694,3571,0.728
 2024,Anderson Ave & W 164 St,40.83206,-73.92742,3571,0.745
+2024,Woodward Ave & Starr St,40.71147,-73.91694,3571,0.728
 2024,57 St & 4 Ave,40.64262,-74.01687,3569,0.737
 2024,E 135 St & St Ann's Ave,40.80509,-73.91889,3567,0.748
 2024,111 St & 49 Ave,40.74612,-73.85272,3565,0.575
@@ -12219,8 +12219,8 @@ year,station_name,lat,lng,trips,member_share
 2024,Ogden Ave & Merriam Ave,40.83914,-73.92596,3505,0.812
 2024,Bronx Shore Comfort Station,40.80046,-73.92404,3505,0.72
 2024,E 160 St & Tinton Ave,40.8203,-73.90394,3501,0.833
-2024,Paul Ave & W 205 St,40.87704,-73.88943,3497,0.816
 2024,48 Ave & 37 St,40.74035,-73.92886,3497,0.823
+2024,Paul Ave & W 205 St,40.87704,-73.88943,3497,0.816
 2024,29 St & 40 Ave,40.75217,-73.93588,3495,0.804
 2024,Metropolitan Ave & Vandervoort Ave,40.71429,-73.93323,3490,0.734
 2024,30 St & 48 Ave,40.74133,-73.938,3488,0.846
@@ -12255,34 +12255,34 @@ year,station_name,lat,lng,trips,member_share
 2024,Gerard Ave & McClellan St,40.83391,-73.92112,3279,0.781
 2024,Crescent Ave & Belmont Ave,40.85391,-73.8866,3276,0.677
 2024,Mount Eden Pkwy & Eastburn Ave,40.84267,-73.90854,3271,0.757
-2024,St Ann's Ave & Bruckner Blvd,40.8034,-73.91976,3268,0.69
 2024,Elmhurst Ave & Forley St,40.74615,-73.87763,3268,0.631
 2024,20 Ave & 31 St,40.78001,-73.90668,3268,0.749
+2024,St Ann's Ave & Bruckner Blvd,40.8034,-73.91976,3268,0.69
 2024,Grand Ave & W 181 St,40.8563,-73.9073,3266,0.791
 2024,Southern Blvd & E 187 St,40.8535,-73.88177,3241,0.67
-2024,57 St & Woodside Ave,40.74579,-73.90728,3235,0.823
 2024,Intervale Ave & Westchester Ave,40.82197,-73.89675,3235,0.733
+2024,57 St & Woodside Ave,40.74579,-73.90728,3235,0.823
 2024,E 181 St & Bathgate Ave,40.85198,-73.89438,3231,0.732
 2024,E 182 St & Grand Concourse,40.85591,-73.90051,3215,0.711
 2024,Southern Blvd & E 180 St,40.84605,-73.88426,3215,0.771
-2024,60 St & 37 Ave,40.74952,-73.90265,3214,0.855
-2024,Grand Concourse & E 181 St,40.85466,-73.9015,3214,0.752
 2024,72 St & Woodside Ave,40.74288,-73.89283,3214,0.826
+2024,Grand Concourse & E 181 St,40.85466,-73.9015,3214,0.752
+2024,60 St & 37 Ave,40.74952,-73.90265,3214,0.855
 2024,Fulton St & Saratoga Ave,40.67853,-73.91642,3213,0.653
 2024,Borden Ave & Review Ave,40.73866,-73.94094,3210,0.769
 2024,W 163 St & Edgecombe Ave,40.8358,-73.9375,3197,0.79
-2024,65 Pl & Woodside Ave,40.74334,-73.89903,3196,0.794
 2024,Rugby Rd & Albemarle Rd,40.64672,-73.96637,3196,0.774
 2024,Southern Blvd & E 172 St,40.83412,-73.88955,3196,0.793
 2024,39 Ave & 56 St,40.74838,-73.90699,3196,0.834
+2024,65 Pl & Woodside Ave,40.74334,-73.89903,3196,0.794
 2024,Woodside Ave & 55 St,40.74679,-73.90893,3168,0.842
-2024,E Tremont Ave & Jerome Ave,40.85175,-73.90896,3163,0.748
 2024,92 St & 35 Ave,40.7529,-73.87536,3163,0.744
+2024,E Tremont Ave & Jerome Ave,40.85175,-73.90896,3163,0.748
 2024,Rutland Rd & Brooklyn Ave,40.65969,-73.94517,3161,0.761
 2024,W 159 St & Edgecombe Ave,40.8333,-73.93933,3160,0.765
 2024,E 138 St & Grand Concourse,40.81322,-73.9306,3158,0.782
-2024,5 Ave & 67 St,40.63568,-74.02,3155,0.685
 2024,55 Dr & Maurice Ave,40.7261,-73.90917,3155,0.672
+2024,5 Ave & 67 St,40.63568,-74.02,3155,0.685
 2024,W Tremont Ave & Matthewson Rd,40.85383,-73.92077,3151,0.701
 2024,71 St & 37 Ave,40.7488,-73.89451,3147,0.848
 2024,Webster Ave & E 166 St,40.82897,-73.91126,3145,0.797
@@ -12305,11 +12305,11 @@ year,station_name,lat,lng,trips,member_share
 2024,Pacific St & Ralph Ave,40.67607,-73.92171,3035,0.744
 2024,Summerfield St & Cypress Ave,40.69662,-73.90056,3034,0.805
 2024,87 St & Roosevelt Ave,40.74825,-73.87936,3032,0.746
-2024,Dwight St & Dikeman St,40.67488,-74.01048,3030,0.775
 2024,St Marks Ave & Ralph Ave,40.67372,-73.92199,3030,0.715
+2024,Dwight St & Dikeman St,40.67488,-74.01048,3030,0.775
 2024,Park Pl & Buffalo Ave,40.67202,-73.92539,3026,0.627
-2024,W 163 St & Riverside Dr,40.83928,-73.94545,3017,0.741
 2024,Macombs Rd & W 175 St,40.84818,-73.91608,3017,0.79
+2024,W 163 St & Riverside Dr,40.83928,-73.94545,3017,0.741
 2024,Amsterdam Ave & W 186 St,40.85111,-73.92881,3006,0.762
 2024,Amsterdam Ave & W 180 St,40.8474,-73.93121,2998,0.668
 2024,Ditmars Blvd & 76 St,40.76844,-73.89353,2991,0.806
@@ -12326,8 +12326,8 @@ year,station_name,lat,lng,trips,member_share
 2024,Goulden Ave & W 197 St,40.87156,-73.89714,2944,0.731
 2024,Bergen St & Buffalo Ave,40.6747,-73.92512,2943,0.72
 2024,95 St & 35 Ave,40.75301,-73.87266,2936,0.691
-2024,Jackson Mill Rd & 93 St,40.75874,-73.87535,2930,0.717
 2024,Crotona Ave & E 183 St,40.85157,-73.88475,2930,0.635
+2024,Jackson Mill Rd & 93 St,40.75874,-73.87535,2930,0.717
 2024,57 St & 43 Ave,40.74324,-73.908,2927,0.842
 2024,Sedgwick Ave & W 195 St,40.87049,-73.90287,2924,0.709
 2024,Anthony Ave & E 175 St,40.84647,-73.90387,2923,0.786
@@ -12376,12 +12376,12 @@ year,station_name,lat,lng,trips,member_share
 2024,76 St & 45 Ave,40.7411,-73.88837,2642,0.748
 2024,Metropolitan Ave & 65 Ln,40.71225,-73.89111,2640,0.69
 2024,W 218 St & Indian Rd,40.87305,-73.91837,2638,0.715
-2024,Amsterdam Ave & W 189 St,40.85319,-73.92716,2636,0.731
 2024,Dyckman St & Henshaw St,40.86736,-73.92936,2636,0.568
+2024,Amsterdam Ave & W 189 St,40.85319,-73.92716,2636,0.731
 2024,Grand Concourse & E 205 St,40.87553,-73.88639,2636,0.796
 2024,Park Ave & Marcy Ave,40.69758,-73.94888,2634,0.748
-2024,Prospect Ave & Longwood Ave,40.81899,-73.90202,2633,0.748
 2024,E 180 St & Prospect Ave,40.84696,-73.88663,2633,0.743
+2024,Prospect Ave & Longwood Ave,40.81899,-73.90202,2633,0.748
 2024,E 182 St & Belmont Ave,40.85089,-73.88793,2630,0.706
 2024,103 St & 41 Ave,40.74875,-73.86285,2619,0.658
 2024,Sumpter St & Fulton St,40.67923,-73.92588,2607,0.674
@@ -12431,8 +12431,8 @@ year,station_name,lat,lng,trips,member_share
 2024,Valentine Ave & E 183 St,40.85699,-73.89824,2335,0.751
 2024,31 Ave & 84 St,40.75947,-73.88431,2334,0.751
 2024,111 St & Roosevelt Ave,40.75147,-73.8557,2328,0.747
-2024,E Mosholu Pkwy & Van Cortlandt Ave E,40.87656,-73.88366,2323,0.648
 2024,Bainbridge Ave & E 198 St,40.86849,-73.88846,2323,0.728
+2024,E Mosholu Pkwy & Van Cortlandt Ave E,40.87656,-73.88366,2323,0.648
 2024,College Ave & E 170 St,40.83758,-73.91049,2321,0.779
 2024,39 Ave & 99 St,40.74962,-73.86677,2320,0.688
 2024,Webb Ave & W 190 St,40.86601,-73.90425,2313,0.844
@@ -12445,14 +12445,14 @@ year,station_name,lat,lng,trips,member_share
 2024,Pitkin Ave & Grafton St,40.66852,-73.91908,2280,0.639
 2024,E 179 St & Southern Blvd,40.84467,-73.88507,2271,0.717
 2024,64 St & 51 Ave,40.73577,-73.90184,2268,0.866
-2024,65 Ln & Metropolitan Ave,40.7123,-73.89397,2262,0.718
 2024,Andrew Ave N & Hall of Fame Tce,40.85834,-73.91008,2262,0.735
+2024,65 Ln & Metropolitan Ave,40.7123,-73.89397,2262,0.718
 2024,Railroad Ave & Kay Ave,40.70515,-73.97078,2245,0.766
 2024,Pacific St & Rochester Ave,40.67639,-73.92748,2244,0.705
 2024,75 St & Northern Blvd,40.75473,-73.8918,2234,0.813
-2024,Ditmars Blvd & 73 St,40.76817,-73.89629,2230,0.783
-2024,32 Ave & 84 St,40.75793,-73.88401,2230,0.777
 2024,23 St & 3 Ave,40.66261,-73.99862,2230,0.76
+2024,32 Ave & 84 St,40.75793,-73.88401,2230,0.777
+2024,Ditmars Blvd & 73 St,40.76817,-73.89629,2230,0.783
 2024,91 St & 31 Ave,40.76022,-73.87774,2218,0.708
 2024,Buffalo Ave & St John's Pl,40.67015,-73.92538,2209,0.619
 2024,MacDougal St & Rockaway Ave,40.68018,-73.91136,2209,0.761
@@ -12463,8 +12463,8 @@ year,station_name,lat,lng,trips,member_share
 2024,Sterling Pl & Ralph Ave,40.67095,-73.92222,2195,0.731
 2024,Ditmars Blvd & 102 St,40.76894,-73.86832,2190,0.595
 2024,Tyler Ave & Maurice Ave,40.73394,-73.90128,2161,0.837
-2024,Featherbed Ln & Jerome Ave,40.84551,-73.91431,2152,0.825
 2024,6 Ave & 55 St,40.64083,-74.011,2152,0.806
+2024,Featherbed Ln & Jerome Ave,40.84551,-73.91431,2152,0.825
 2024,E 165 St & Jerome Ave,40.83263,-73.9251,2148,0.733
 2024,92 St & 37 Ave,40.75085,-73.87509,2147,0.693
 2024,Waterloo Pl & Crotona Park East,40.83919,-73.88859,2134,0.751
@@ -12507,8 +12507,8 @@ year,station_name,lat,lng,trips,member_share
 2024,Seneca Ave & Irvine St,40.81873,-73.88862,1977,0.8
 2024,56 St & Arnold Ave,40.71484,-73.909,1976,0.642
 2024,Hoe Ave & Jennings St,40.83217,-73.88969,1975,0.748
-2024,62 St & 7 Ave,40.63593,-74.01326,1975,0.738
 2024,53 Ave & 62 St,40.73169,-73.90159,1975,0.856
+2024,62 St & 7 Ave,40.63593,-74.01326,1975,0.738
 2024,Southern Blvd & E 175 St,40.83933,-73.88644,1972,0.714
 2024,5 Ave & 44 St,40.64865,-74.00646,1971,0.801
 2024,University Ave & Morton Pl,40.85118,-73.91465,1964,0.756
@@ -12565,12 +12565,12 @@ year,station_name,lat,lng,trips,member_share
 2024,Corona Ave & 92 St,40.7424,-73.87251,1758,0.66
 2024,Eames Pl & Claflin Ave,40.8692,-73.90121,1755,0.674
 2024,59 St & 5 Ave,40.64012,-74.01573,1748,0.742
-2024,Jackson Mill Rd & 24 Ave,40.76619,-73.87561,1741,0.571
 2024,Lorimer St & Harrison Ave,40.70273,-73.94984,1741,0.742
+2024,Jackson Mill Rd & 24 Ave,40.76619,-73.87561,1741,0.571
 2024,99 St & 58 Ave,40.73761,-73.85959,1741,0.717
 2024,Shea Rd & Boat Basin Pl,40.75777,-73.84887,1731,0.67
-2024,Claflin Ave & Reservoir Ave,40.87398,-73.89943,1728,0.74
 2024,Bainbridge Ave & E 193 St,40.86389,-73.89246,1728,0.672
+2024,Claflin Ave & Reservoir Ave,40.87398,-73.89943,1728,0.74
 2024,E 179 St & Daly Ave,40.84335,-73.88247,1722,0.743
 2024,Marcy Ave & Lynch St,40.70275,-73.95317,1720,0.759
 2024,Naples Terrace & Godwin Terrace,40.87995,-73.90536,1711,0.663
@@ -12585,8 +12585,8 @@ year,station_name,lat,lng,trips,member_share
 2024,Page Pl & Grand Ave,40.71798,-73.91818,1677,0.658
 2024,E 169 St & Fox St,40.82718,-73.89372,1676,0.704
 2024,97 St & 23 Ave,40.7683,-73.87331,1664,0.6
-2024,53 Ave & 94 St,40.73921,-73.86887,1661,0.626
 2024,107 St & 32 Ave,40.75996,-73.86224,1661,0.748
+2024,53 Ave & 94 St,40.73921,-73.86887,1661,0.626
 2024,58 St & 56 Dr,40.72419,-73.91244,1646,0.625
 2024,John St & William St,40.70862,-74.00722,1636,0.929
 2024,Gillmore St & 27 Ave,40.76399,-73.8669,1622,0.694
@@ -12595,10 +12595,10 @@ year,station_name,lat,lng,trips,member_share
 2024,Corona Ave & 90 St,40.74154,-73.87484,1614,0.648
 2024,91 St & 23 Ave,40.76768,-73.87899,1610,0.734
 2024,New York Ave & Snyder Ave,40.64868,-73.94635,1610,0.724
-2024,Hughes Ave & Oak Tree Pl,40.85079,-73.88945,1609,0.679
 2024,Butler St & 27 Ave,40.76521,-73.86483,1609,0.604
-2024,65 St & 35 Ave,40.75053,-73.8977,1606,0.849
+2024,Hughes Ave & Oak Tree Pl,40.85079,-73.88945,1609,0.679
 2024,W 160 St & Riverside Dr,40.83719,-73.9466,1606,0.775
+2024,65 St & 35 Ave,40.75053,-73.8977,1606,0.849
 2024,Morgan Bike Mechanics,40.70963,-73.93146,1598,0.917
 2024,Seneca Ave & Decatur St,40.69723,-73.89811,1593,0.814
 2024,Audubon Ave & Fort George Ave,40.85716,-73.92717,1591,0.668
@@ -12627,10 +12627,10 @@ year,station_name,lat,lng,trips,member_share
 2024,Southern Blvd & Xavier Way,40.86149,-73.88103,1428,0.567
 2024,National St & 45 Ave,40.74582,-73.86433,1422,0.53
 2024,Jerome Ave & E 198 St,40.87145,-73.8929,1404,0.663
-2024,Dean St & Rockaway Ave,40.67486,-73.91123,1396,0.647
 2024,Waldron St & 108 St,40.73916,-73.8526,1396,0.618
-2024,52 St & 6 Ave,40.6427,-74.00944,1396,0.766
 2024,Clarkson Ave & Troy Ave,40.65633,-73.93648,1396,0.858
+2024,Dean St & Rockaway Ave,40.67486,-73.91123,1396,0.647
+2024,52 St & 6 Ave,40.6427,-74.00944,1396,0.766
 2024,93 St & Roosevelt Ave,40.74888,-73.87368,1389,0.644
 2024,Troy Ave & Linden Blvd,40.6533,-73.93644,1388,0.754
 2024,57 St & Grand Ave,40.71921,-73.9124,1382,0.664
@@ -12643,8 +12643,8 @@ year,station_name,lat,lng,trips,member_share
 2024,99 St & 32 Ave,40.75896,-73.86976,1352,0.617
 2024,34 Ave & 113 St,40.75696,-73.85612,1328,0.667
 2024,St Marks Ave & Thomas S. Boyland St,40.67313,-73.91387,1318,0.678
-2024,81 St & 24 Ave,40.76466,-73.88803,1313,0.734
 2024,Dawson St & Intervale Ave,40.82,-73.89726,1313,0.641
+2024,81 St & 24 Ave,40.76466,-73.88803,1313,0.734
 2024,56 Ave & Junction Blvd,40.73716,-73.86625,1311,0.574
 2024,Midwood St & Utica Ave,40.66124,-73.93164,1265,0.632
 2024,111 St & 37 Ave,40.75397,-73.85748,1264,0.59
@@ -12670,8 +12670,8 @@ year,station_name,lat,lng,trips,member_share
 2024,Church Ave & E 42 St,40.65127,-73.93818,1151,0.546
 2024,Calyer St & Guernsey St,40.72756,-73.95506,1141,0.889
 2024,Bailey Ave & W 229 St,40.87449,-73.90467,1134,0.723
-2024,W 211 St & 10 Ave,40.86709,-73.9173,1130,0.82
 2024,Borden Ave & 25 St,40.73961,-73.94515,1130,0.672
+2024,W 211 St & 10 Ave,40.86709,-73.9173,1130,0.82
 2024,E 182 St & Park Ave,40.85455,-73.89507,1129,0.652
 2024,E 81 St & 1 Ave,40.77378,-73.95197,1123,0.909
 2024,49 Ave & 108 St,40.74535,-73.8558,1116,0.573
@@ -13312,8 +13312,8 @@ year,station_name,lat,lng,trips,member_share
 2025,E 45 St & 3 Ave,40.75255,-73.97283,29870,0.846
 2025,West End Ave & W 107 St,40.80212,-73.96818,29744,0.87
 2025,Duane St & Hudson St,40.71703,-74.00925,29710,0.834
-2025,W 54 St & 6 Ave,40.76187,-73.97724,29580,0.816
 2025,Nevins St & Schermerhorn St,40.68737,-73.98176,29580,0.86
+2025,W 54 St & 6 Ave,40.76187,-73.97724,29580,0.816
 2025,Clinton St & Tillary St,40.69623,-73.99142,29555,0.858
 2025,27 St & Hunter St,40.7485,-73.94128,29458,0.837
 2025,Bushwick Ave & Powers St,40.71248,-73.941,29397,0.801
@@ -13601,8 +13601,8 @@ year,station_name,lat,lng,trips,member_share
 2025,Lenox Ave & W 130 St,40.81079,-73.94307,16012,0.838
 2025,Front St & Pine St,40.70531,-74.00613,15943,0.743
 2025,31 St & Northern Blvd,40.75187,-73.93349,15871,0.836
-2025,Park Ave & Marcus Garvey Blvd,40.69862,-73.94134,15867,0.786
 2025,2 Ave & E 99 St,40.78626,-73.94553,15867,0.88
+2025,Park Ave & Marcus Garvey Blvd,40.69862,-73.94134,15867,0.786
 2025,35 St & Broadway,40.76034,-73.92224,15800,0.863
 2025,Park Ave & E 40 St,40.75112,-73.97851,15800,0.857
 2025,Morningside Ave & W 123 St,40.81,-73.95515,15791,0.836
@@ -13630,8 +13630,8 @@ year,station_name,lat,lng,trips,member_share
 2025,Myrtle Ave & Marcy Ave,40.6954,-73.94955,15026,0.78
 2025,Gold St & Frankfort St,40.7107,-74.00354,15005,0.802
 2025,Broadway & Madison St,40.68822,-73.91966,14987,0.751
-2025,Astoria Park S & Shore Blvd,40.7767,-73.92763,14983,0.793
 2025,St Nicholas Ave & W 134 St,40.81623,-73.94822,14983,0.825
+2025,Astoria Park S & Shore Blvd,40.7767,-73.92763,14983,0.793
 2025,Knickerbocker Ave & Thames St,40.70539,-73.92976,14917,0.752
 2025,Prospect Park SW & Vanderbilt St,40.65482,-73.97322,14910,0.801
 2025,Waverly Ave & Lafayette Ave,40.68823,-73.9668,14887,0.85
@@ -13894,8 +13894,8 @@ year,station_name,lat,lng,trips,member_share
 2025,Skillman Ave & 43 Ave,40.74654,-73.93216,8897,0.88
 2025,61 St & Queens Blvd,40.74091,-73.90273,8878,0.793
 2025,Flatbush Ave & Fenimore St,40.65798,-73.96051,8873,0.785
-2025,34 Ave & 71 St,40.75257,-73.89538,8798,0.816
 2025,Broadway & Hancock St,40.68663,-73.9168,8798,0.703
+2025,34 Ave & 71 St,40.75257,-73.89538,8798,0.816
 2025,Jefferson Ave & Patchen Ave,40.68609,-73.92628,8796,0.807
 2025,E 18 St & Church Ave,40.64958,-73.96316,8777,0.811
 2025,Arthur Ave & E Tremont Ave,40.84616,-73.89322,8749,0.827
@@ -13907,12 +13907,12 @@ year,station_name,lat,lng,trips,member_share
 2025,Van Buren St & Broadway,40.692,-73.92617,8683,0.716
 2025,Echo Pl & Grand Concourse,40.84996,-73.90594,8670,0.791
 2025,79 St & 37 Ave,40.74937,-73.88714,8656,0.837
-2025,W 148 St & Amsterdam Ave,40.82708,-73.94591,8643,0.821
 2025,Harrison Pl & Porter Ave,40.70686,-73.92851,8643,0.767
+2025,W 148 St & Amsterdam Ave,40.82708,-73.94591,8643,0.821
 2025,Riverside Dr & Broadway,40.86536,-73.92791,8633,0.722
 2025,Bedford Ave & Fenimore St,40.65815,-73.95674,8612,0.828
-2025,Central Ave & Covert St,40.68929,-73.90951,8598,0.765
 2025,Bushwick Ave & Stagg St,40.7099,-73.94008,8598,0.769
+2025,Central Ave & Covert St,40.68929,-73.90951,8598,0.765
 2025,Vernon Blvd & 41 Rd,40.75524,-73.94857,8594,0.757
 2025,5 Ave & 41 St,40.64998,-74.00514,8555,0.806
 2025,E 170 St & Webster Ave,40.83618,-73.9073,8517,0.87
@@ -13986,9 +13986,9 @@ year,station_name,lat,lng,trips,member_share
 2025,Shakespeare Ave & W 169 St,40.83931,-73.92242,7560,0.873
 2025,Prospect Park W & 20 St,40.65663,-73.98386,7544,0.848
 2025,Schenectady Ave & President St,40.66732,-73.93398,7542,0.868
+2025,50 St & Northern Blvd,40.75344,-73.9124,7538,0.826
 2025,Knickerbocker Ave & Halsey St,40.693,-73.90824,7538,0.695
 2025,34 Ave & 21 St,40.76281,-73.93429,7538,0.88
-2025,50 St & Northern Blvd,40.75344,-73.9124,7538,0.826
 2025,Caton Ave & St. Pauls Pl,40.65153,-73.96277,7530,0.798
 2025,40 Ave & 9 St,40.75742,-73.94513,7525,0.682
 2025,11 St & 43 Ave,40.75177,-73.94821,7525,0.832
@@ -14038,8 +14038,8 @@ year,station_name,lat,lng,trips,member_share
 2025,4 Ave & 26 St,40.66008,-73.99863,6956,0.783
 2025,Nostrand Ave & Flushing Ave,40.69928,-73.95326,6940,0.754
 2025,Amsterdam Ave & W 162 St,40.83618,-73.93979,6904,0.763
-2025,35 St & 23 Ave,40.77302,-73.91119,6896,0.871
 2025,21 St & 43 Ave,40.75053,-73.94595,6896,0.839
+2025,35 St & 23 Ave,40.77302,-73.91119,6896,0.871
 2025,Halsey St & Ralph Ave,40.68494,-73.92299,6883,0.759
 2025,Grand Concourse & E 166 St,40.83196,-73.91956,6882,0.854
 2025,81 St & 35 Ave,40.75179,-73.88568,6863,0.852
@@ -14098,8 +14098,8 @@ year,station_name,lat,lng,trips,member_share
 2025,Fort Washington Ave & W 173 St,40.84522,-73.94049,6139,0.76
 2025,River Ave & McClellan St,40.83406,-73.92243,6135,0.791
 2025,Walton Ave & E 168 St,40.83649,-73.91832,6125,0.805
-2025,Metropolitan Ave & Stewart Ave,40.71401,-73.92793,6118,0.796
 2025,Moffat St & Bushwick,40.68458,-73.90925,6118,0.733
+2025,Metropolitan Ave & Stewart Ave,40.71401,-73.92793,6118,0.796
 2025,Flatbush Ave & Eastern Pkwy,40.66876,-73.96644,6116,0.675
 2025,Cortelyou Rd & E 19 St,40.64269,-73.96099,6115,0.78
 2025,Willis Ave & Bruckner Blvd,40.8057,-73.92518,6110,0.797
@@ -14265,8 +14265,8 @@ year,station_name,lat,lng,trips,member_share
 2025,E 3 St & Church Ave,40.64382,-73.97743,4429,0.855
 2025,Thomas S. Boyland St & Fulton St,40.67854,-73.91367,4423,0.731
 2025,Rutland Rd & Brooklyn Ave,40.65969,-73.94517,4397,0.801
-2025,2 Ave & 36 St,40.65709,-74.0087,4396,0.828
 2025,Church Ave & Nostrand Ave,40.65074,-73.94986,4396,0.728
+2025,2 Ave & 36 St,40.65709,-74.0087,4396,0.828
 2025,Carroll St & Rochester Ave,40.66598,-73.9284,4390,0.683
 2025,Bergen St & Troy Ave,40.67524,-73.93596,4389,0.756
 2025,Columbia St & Lorraine St,40.67471,-74.00756,4384,0.749
@@ -14286,8 +14286,8 @@ year,station_name,lat,lng,trips,member_share
 2025,30 St & 48 Ave,40.74133,-73.938,4266,0.859
 2025,72 St & 31 Ave,40.7584,-73.89531,4265,0.792
 2025,Grand Concourse & E 184 St,40.85941,-73.8985,4263,0.813
-2025,University Ave & W Burnside Ave,40.85501,-73.91075,4261,0.763
 2025,Sterling Pl & Schenectady Ave,40.6716,-73.93378,4261,0.717
+2025,University Ave & W Burnside Ave,40.85501,-73.91075,4261,0.763
 2025,Ditmars Blvd & 48 St,40.76922,-73.901,4256,0.855
 2025,McKeever Pl & Sullivan Pl,40.66432,-73.95922,4252,0.787
 2025,5 Ave & 44 St,40.64865,-74.00646,4251,0.818
@@ -14303,15 +14303,15 @@ year,station_name,lat,lng,trips,member_share
 2025,32 Ave & 81 St,40.75763,-73.88682,4141,0.791
 2025,Dyckman St & Staff St,40.86885,-73.93154,4136,0.664
 2025,E 165 St & Clay Ave,40.82809,-73.91288,4128,0.865
-2025,53 St & Roosevelt Ave,40.74462,-73.91143,4122,0.866
 2025,Willis Ave & E 143 St,40.8123,-73.92037,4122,0.85
+2025,53 St & Roosevelt Ave,40.74462,-73.91143,4122,0.866
 2025,41 Ave & 80 St,40.74586,-73.88539,4118,0.791
 2025,W 133 St & 12 Ave,40.82,-73.95909,4105,0.823
 2025,79 St & Woodside Ave,40.74364,-73.88622,4101,0.822
 2025,E 171 St & Webster Ave,40.83838,-73.90584,4100,0.854
 2025,Henry St & W 9 St,40.67637,-74.00325,4094,0.721
-2025,E 182 St & Morris Ave,40.85671,-73.90265,4077,0.845
 2025,Ditmars Blvd & 94 St,40.7702,-73.87587,4077,0.748
+2025,E 182 St & Morris Ave,40.85671,-73.90265,4077,0.845
 2025,Park Ave & E Tremont Ave,40.84731,-73.89981,4062,0.815
 2025,Columbia St & W 9 St,40.677,-74.00647,4061,0.831
 2025,Broadway & W 238 St,40.88524,-73.90077,4059,0.749
@@ -14336,8 +14336,8 @@ year,station_name,lat,lng,trips,member_share
 2025,W 190 St & St Nicholas Ave,40.85479,-73.92951,3905,0.744
 2025,Empire Blvd & New York Ave,40.66403,-73.94769,3897,0.815
 2025,Grand Concourse & E 171 St,40.83955,-73.913,3890,0.803
-2025,Seaman Ave & Beak St,40.86751,-73.92636,3887,0.828
 2025,Broadway & Van Cortlandt Park S,40.8863,-73.8997,3887,0.595
+2025,Seaman Ave & Beak St,40.86751,-73.92636,3887,0.828
 2025,Crotona Ave & E Fordham Rd,40.8579,-73.88147,3882,0.724
 2025,St Marks Ave & Rochester Ave,40.67404,-73.92772,3876,0.682
 2025,Old Broadway & W 133 St,40.81821,-73.95528,3871,0.838
@@ -14439,8 +14439,8 @@ year,station_name,lat,lng,trips,member_share
 2025,Bedford Ave & Albemarle Rd,40.64796,-73.9556,3263,0.765
 2025,Pitkin Ave & Grafton St,40.66852,-73.91908,3246,0.681
 2025,57 St & 43 Ave,40.74324,-73.908,3239,0.829
-2025,New York Ave & Hawthorne St,40.65794,-73.94735,3237,0.804
 2025,62 St & 43 Ave,40.74261,-73.903,3237,0.744
+2025,New York Ave & Hawthorne St,40.65794,-73.94735,3237,0.804
 2025,Broadway & 49 St,40.75539,-73.91152,3234,0.863
 2025,Marion Ave & Mosholu Pkwy,40.8705,-73.88188,3225,0.724
 2025,E 180 St & Monterey Ave,40.85025,-73.89301,3216,0.803
@@ -14481,8 +14481,8 @@ year,station_name,lat,lng,trips,member_share
 2025,Steinway St & 19 Ave,40.77809,-73.89956,3006,0.848
 2025,E 141 St & Jackson Ave,40.8069,-73.91184,3004,0.856
 2025,Southern Blvd & Tiffany St,40.81818,-73.89414,3003,0.774
-2025,58 St & 32 Ave,40.75574,-73.90343,3000,0.747
 2025,60 Pl & 67 Ave,40.70497,-73.89965,3000,0.774
+2025,58 St & 32 Ave,40.75574,-73.90343,3000,0.747
 2025,Crotona Ave & Crotona Park N,40.84234,-73.89409,2988,0.788
 2025,69 St & 38 Ave,40.74695,-73.8965,2981,0.771
 2025,MacDougal St & Rockaway Ave,40.68018,-73.91136,2978,0.769
@@ -14504,11 +14504,11 @@ year,station_name,lat,lng,trips,member_share
 2025,Amsterdam Ave & W 180 St,40.8474,-73.93121,2888,0.694
 2025,E 155 St & Courtlandt Ave,40.82057,-73.91758,2885,0.842
 2025,90 St & 51 Ave,40.73937,-73.87411,2884,0.74
-2025,Audubon Ave & W 192 St,40.85589,-73.92708,2869,0.788
 2025,62 St & 34 Ave,40.75201,-73.89986,2869,0.835
+2025,Audubon Ave & W 192 St,40.85589,-73.92708,2869,0.788
 2025,Gerard Ave & E 164 St,40.83026,-73.92339,2864,0.789
-2025,95 St & 35 Ave,40.75301,-73.87266,2854,0.709
 2025,Cooper Ave & 65 Pl,40.69953,-73.88873,2854,0.781
+2025,95 St & 35 Ave,40.75301,-73.87266,2854,0.709
 2025,32 Ave & 77 St,40.75727,-73.89024,2851,0.824
 2025,Sheridan Ave & E 172 St,40.84049,-73.91148,2848,0.797
 2025,Goulden Ave & W 197 St,40.87156,-73.89714,2848,0.793
@@ -14519,8 +14519,8 @@ year,station_name,lat,lng,trips,member_share
 2025,Corona Ave & 92 St,40.7424,-73.87251,2789,0.694
 2025,Bedford Park Blvd & Paul Ave,40.87444,-73.89186,2779,0.739
 2025,Sedgwick Ave & W 231 St,40.87512,-73.90126,2766,0.624
-2025,E 181 St & Bathgate Ave,40.85198,-73.89438,2759,0.763
 2025,39 Ave & 99 St,40.74962,-73.86677,2759,0.694
+2025,E 181 St & Bathgate Ave,40.85198,-73.89438,2759,0.763
 2025,Clay Ave & E 173 St,40.84326,-73.90487,2750,0.747
 2025,Woodside Ave & 55 St,40.74679,-73.90893,2749,0.854
 2025,Buchanan Pl & Grand Ave,40.85834,-73.90626,2745,0.834
@@ -14547,8 +14547,8 @@ year,station_name,lat,lng,trips,member_share
 2025,W Tremont Ave & Grand Ave,40.85004,-73.91278,2636,0.783
 2025,University Ave & W 168 St,40.83871,-73.92703,2631,0.829
 2025,5 Ave & 67 St,40.63568,-74.02,2629,0.693
-2025,Ditmars Blvd & 102 St,40.76894,-73.86832,2628,0.674
 2025,60 St & 60 Rd,40.71592,-73.90601,2628,0.808
+2025,Ditmars Blvd & 102 St,40.76894,-73.86832,2628,0.674
 2025,29 St & 40 Ave,40.75217,-73.93588,2626,0.812
 2025,34 St & 48 Ave,40.74082,-73.93147,2621,0.859
 2025,Crotona Pkwy & Bronx Park S,40.84784,-73.883,2601,0.764
@@ -14557,8 +14557,8 @@ year,station_name,lat,lng,trips,member_share
 2025,Winthrop St & Albany Ave,40.6577,-73.9398,2599,0.83
 2025,55 St & 7 Ave,40.63967,-74.00896,2594,0.798
 2025,Loring Pl North & W 183 St,40.86042,-73.90934,2593,0.795
-2025,Whitney Ave & Ketcham Pl,40.74249,-73.87809,2588,0.754
 2025,57 St & 4 Ave,40.64262,-74.01687,2588,0.747
+2025,Whitney Ave & Ketcham Pl,40.74249,-73.87809,2588,0.754
 2025,57 St & 7 Ave,40.63857,-74.01015,2587,0.79
 2025,W 163 St & Riverside Dr,40.83928,-73.94545,2584,0.805
 2025,94 St & 57 Ave,40.73628,-73.86752,2576,0.723
@@ -14619,8 +14619,8 @@ year,station_name,lat,lng,trips,member_share
 2025,Page Pl & Grand Ave,40.71798,-73.91818,2345,0.699
 2025,36 St & Hunters Point Ave,40.73782,-73.93024,2343,0.837
 2025,E 179 St & Daly Ave,40.84335,-73.88247,2342,0.809
-2025,3 Ave & E 174 St,40.84224,-73.8985,2334,0.825
 2025,53 Ave & 62 St,40.73169,-73.90159,2334,0.786
+2025,3 Ave & E 174 St,40.84224,-73.8985,2334,0.825
 2025,103 St & 41 Ave,40.74875,-73.86285,2332,0.66
 2025,Eastern Pkwy & Ralph Ave,40.66852,-73.92284,2331,0.666
 2025,E 189 St & Bathgate Ave,40.85859,-73.88821,2321,0.733
@@ -14637,8 +14637,8 @@ year,station_name,lat,lng,trips,member_share
 2025,Sedgwick Ave & Giles Pl,40.88111,-73.8965,2268,0.762
 2025,2 Ave & 32 St,40.65918,-74.00658,2265,0.834
 2025,Bronx Park S & Bryant Ave,40.84437,-73.87796,2261,0.694
-2025,34 Ave & 108 St,40.75614,-73.86084,2255,0.603
 2025,98 St & 41 Ave,40.74773,-73.86649,2255,0.728
+2025,34 Ave & 108 St,40.75614,-73.86084,2255,0.603
 2025,Townsend Ave & E 175 St,40.84741,-73.91136,2254,0.866
 2025,62 St & Northern Blvd,40.75418,-73.90032,2253,0.773
 2025,Andrews Ave S & W 179 St,40.85516,-73.91278,2248,0.829
@@ -14730,8 +14730,8 @@ year,station_name,lat,lng,trips,member_share
 2025,Webb Ave & W 190 St,40.86601,-73.90425,1882,0.839
 2025,Jerome Ave & W 184 St,40.86081,-73.90254,1882,0.808
 2025,112 St & Northern Blvd,40.75788,-73.85763,1880,0.826
-2025,Broadway & W 234 St,40.88185,-73.90291,1878,0.749
 2025,53 Ave & 94 St,40.73921,-73.86887,1878,0.706
+2025,Broadway & W 234 St,40.88185,-73.90291,1878,0.749
 2025,Prospect Pl & Howard Ave,40.67261,-73.91977,1875,0.666
 2025,Featherbed Ln & Jerome Ave,40.84551,-73.91431,1874,0.855
 2025,Cortelyou Rd & E 34 St,40.64454,-73.94486,1873,0.595
@@ -14758,8 +14758,8 @@ year,station_name,lat,lng,trips,member_share
 2025,Broadway & W 220 St,40.87241,-73.91281,1738,0.803
 2025,Crotona Park North & Prospect Ave,40.84109,-73.89232,1727,0.756
 2025,Bainbridge Ave & Bedford Park Blvd,40.87002,-73.88565,1723,0.681
-2025,W 238 St & Tibbett Ave,40.88602,-73.90232,1723,0.649
 2025,Crotona Park East & E 173 St,40.83704,-73.89041,1723,0.739
+2025,W 238 St & Tibbett Ave,40.88602,-73.90232,1723,0.649
 2025,Prospect Ave & Jennings St,40.83176,-73.89685,1718,0.747
 2025,W 204 St & Nagle Ave,40.86321,-73.92083,1716,0.734
 2025,Aqueduct Ave & North St,40.86048,-73.90572,1703,0.775
@@ -14775,11 +14775,11 @@ year,station_name,lat,lng,trips,member_share
 2025,92 St & Astoria Blvd,40.76313,-73.8772,1643,0.696
 2025,100 St & 37 Ave,40.75243,-73.86717,1630,0.573
 2025,Jerome Ave & E 181 St,40.85565,-73.90553,1620,0.764
-2025,59 St & 5 Ave,40.64012,-74.01573,1607,0.772
 2025,Butler St & 27 Ave,40.76521,-73.86483,1607,0.657
+2025,59 St & 5 Ave,40.64012,-74.01573,1607,0.772
 2025,51 Ave & Alstyne Ave,40.74311,-73.85715,1605,0.726
-2025,99 St & 58 Ave,40.73761,-73.85959,1604,0.737
 2025,Arion Pl & Broadway,40.69789,-73.93664,1604,0.857
+2025,99 St & 58 Ave,40.73761,-73.85959,1604,0.737
 2025,97 St & 23 Ave,40.7683,-73.87331,1602,0.667
 2025,34 Ave & 113 St,40.75696,-73.85612,1601,0.686
 2025,E 34 St & Church Ave,40.65116,-73.94577,1594,0.657
@@ -14806,16 +14806,16 @@ year,station_name,lat,lng,trips,member_share
 2025,42 St & 1 Ave,40.6548,-74.01437,1485,0.766
 2025,44 St & 3 Ave,40.65117,-74.0114,1484,0.759
 2025,63 St & 5 Ave,40.63766,-74.01782,1480,0.815
-2025,57 Rd & 59 St,40.72249,-73.90854,1477,0.708
 2025,Fairmount Pl & Prospect Ave,40.8431,-73.88993,1477,0.767
+2025,57 Rd & 59 St,40.72249,-73.90854,1477,0.708
 2025,60 Ave & Fresh Pond Rd,40.71693,-73.90198,1465,0.743
 2025,99 St & 38 Ave,40.75055,-73.86725,1462,0.635
 2025,Borden Ave & 25 St,40.73961,-73.94515,1461,0.749
 2025,Beverley Rd & E 49 St,40.64621,-73.93067,1459,0.607
 2025,Troy Ave & Linden Blvd,40.6533,-73.93644,1458,0.77
 2025,Dyckman St & 10 Ave,40.8589,-73.92309,1445,0.725
-2025,41 St & 3 Ave,40.65251,-74.00891,1439,0.821
 2025,National St & 45 Ave,40.74582,-73.86433,1439,0.559
+2025,41 St & 3 Ave,40.65251,-74.00891,1439,0.821
 2025,6 Ave & 60 St,40.6382,-74.01382,1436,0.852
 2025,24 Ave & 87 St,40.7654,-73.88256,1435,0.757
 2025,Metropolitan Ave & Bedford Ave ,40.71535,-73.96024,1430,0.781
@@ -14834,17 +14834,17 @@ year,station_name,lat,lng,trips,member_share
 2025,93 St & Roosevelt Ave,40.74888,-73.87368,1324,0.668
 2025,60 Ave & Otis Ave,40.73715,-73.85614,1322,0.604
 2025,Schenectady Ave & Cortelyou Rd,40.64535,-73.93268,1300,0.745
-2025,Walnut Ave & E 136 St,40.80166,-73.90951,1297,0.812
 2025,Cortelyou Rd & E 8 St,40.63874,-73.97063,1297,0.864
-2025,Morgan Loading Docks,40.70931,-73.93118,1288,0.971
+2025,Walnut Ave & E 136 St,40.80166,-73.90951,1297,0.812
 2025,99 St & 32 Ave,40.75896,-73.86976,1288,0.724
+2025,Morgan Loading Docks,40.70931,-73.93118,1288,0.971
 2025,58 St & 56 Dr,40.72419,-73.91244,1286,0.56
 2025,Winthrop St & Schenectady Ave,40.6582,-73.9338,1281,0.637
 2025,Van Cleef St & 108 St,40.74096,-73.85357,1281,0.56
 2025,Corona Ave & 90 St,40.74154,-73.87484,1244,0.702
 2025,Church Ave & E 45 St,40.65159,-73.93535,1242,0.788
-2025,W 211 St & 10 Ave,40.86709,-73.9173,1235,0.826
 2025,Church Ave & E 42 St,40.65127,-73.93818,1235,0.522
+2025,W 211 St & 10 Ave,40.86709,-73.9173,1235,0.826
 2025,49 Ave & 108 St,40.74535,-73.8558,1227,0.578
 2025,Dawson St & Intervale Ave,40.82,-73.89726,1225,0.764
 2025,91 St & 23 Ave,40.76768,-73.87899,1214,0.633
@@ -14857,8 +14857,8 @@ year,station_name,lat,lng,trips,member_share
 2025,40 St & 3 Ave,40.6535,-74.00902,1192,0.843
 2025,10 Ave & W 204 St,40.86264,-73.92006,1187,0.698
 2025,New York Ave & Snyder Ave,40.64868,-73.94635,1171,0.693
-2025,Shop Morgan,40.70987,-73.93159,1165,0.941
 2025,St Marks Ave & Thomas S. Boyland St,40.67313,-73.91387,1165,0.631
+2025,Shop Morgan,40.70987,-73.93159,1165,0.941
 2025,2 Ave & 37 St,40.65624,-74.00933,1158,0.826
 2025,Bailey Ave & Sedgwick Ave,40.86571,-73.90857,1151,0.685
 2025,Brooklyn Ave & Snyder Ave,40.64915,-73.94368,1141,0.706
@@ -14892,8 +14892,8 @@ year,station_name,lat,lng,trips,member_share
 2025,Ovington Ave & 3 Ave,40.63487,-74.02625,914,0.807
 2025,Morgan HCT Charging,40.70895,-73.93278,902,0.946
 2025,Marble Hill Ave & W 227 St,40.87655,-73.90941,893,0.795
-2025,25 Ave & 96 St,40.76447,-73.87369,880,0.594
 2025,Shore Pkwy Greenway & Bay Ridge Ave,40.63896,-74.03678,880,0.492
+2025,25 Ave & 96 St,40.76447,-73.87369,880,0.594
 2025,99 St & 50 Ave,40.74278,-73.86226,861,0.487
 2025,98 St & 25 Ave,40.76454,-73.87171,848,0.7
 2025,Tibbett Ave & W 234 St,40.88324,-73.90587,842,0.721
@@ -14902,8 +14902,8 @@ year,station_name,lat,lng,trips,member_share
 2025,Bailey Ave & W 193 St,40.87069,-73.90678,794,0.625
 2025,59 St & 59 Rd,40.71791,-73.90845,789,0.525
 2025,Bailey Ave & W 234 St,40.88066,-73.90076,785,0.599
-2025,48 St & 2 Ave,40.65018,-74.01561,776,0.751
 2025,59 St & 41 Ave,40.74458,-73.90599,776,0.823
+2025,48 St & 2 Ave,40.65018,-74.01561,776,0.751
 2025,Bailey Ave & W 238 St,40.88417,-73.89793,744,0.669
 2025,37 St & Fort Hamilton Pkwy,40.64417,-73.98923,724,0.738
 2025,3 Ave & 77 St,40.62991,-74.02834,705,0.681
@@ -15367,8 +15367,8 @@ year,station_name,lat,lng,trips,member_share
 2026,Norman Ave & Leonard St,40.72582,-73.95082,35788,0.84
 2026,Pike St & E Broadway,40.71407,-73.99294,35787,0.84
 2026,Washington St & Barrow St,40.73191,-74.00877,35758,0.808
-2026,W 47 St & 6 Ave,40.75815,-73.98196,35735,0.778
 2026,Cliff St & Fulton St,40.70838,-74.00495,35735,0.827
+2026,W 47 St & 6 Ave,40.75815,-73.98196,35735,0.778
 2026,Main St & Plymouth St,40.70378,-73.99073,35695,0.627
 2026,E 61 St & Madison Ave,40.76475,-73.97038,35689,0.782
 2026,W 100 St & Manhattan Ave,40.795,-73.9645,35548,0.857
@@ -15425,8 +15425,8 @@ year,station_name,lat,lng,trips,member_share
 2026,Cumberland St & Lafayette Ave,40.68753,-73.97265,32292,0.837
 2026,Bushwick Ave & Powers St,40.71248,-73.941,32282,0.816
 2026,2 Ave & E 96 St,40.78396,-73.94717,32260,0.852
-2026,W 52 St & 6 Ave,40.76133,-73.97982,32071,0.824
 2026,E 51 St & Lexington Ave,40.75715,-73.97208,32071,0.825
+2026,W 52 St & 6 Ave,40.76133,-73.97982,32071,0.824
 2026,E 88 St & Park Ave,40.78141,-73.95596,32045,0.829
 2026,Parkside Ave & Ocean Ave,40.65485,-73.96217,31985,0.704
 2026,E 75 St & 3 Ave,40.77113,-73.95772,31931,0.851
@@ -15617,8 +15617,8 @@ year,station_name,lat,lng,trips,member_share
 2026,Adam Clayton Powell Blvd & W 123 St,40.80783,-73.94937,22021,0.868
 2026,W 107 St & Columbus Ave,40.79976,-73.96211,21989,0.86
 2026,Pacific St & Nevins St,40.68538,-73.98302,21985,0.855
-2026,Liberty St & Nassau St,40.70859,-74.00935,21950,0.852
 2026,Kosciuszko St & Nostrand Ave,40.69073,-73.95133,21950,0.795
+2026,Liberty St & Nassau St,40.70859,-74.00935,21950,0.852
 2026,Park Pl & Vanderbilt Ave,40.6767,-73.96902,21845,0.857
 2026,31 Ave & 30 St,40.7647,-73.92403,21830,0.86
 2026,Bond St & Bergen St,40.68497,-73.98621,21771,0.852
@@ -15834,8 +15834,8 @@ year,station_name,lat,lng,trips,member_share
 2026,Pearl St & York St,40.7014,-73.98768,13863,0.718
 2026,Bridge St & York St,40.70133,-73.98471,13849,0.813
 2026,Norman St & Wyckoff Ave,40.69517,-73.90311,13846,0.799
-2026,Plaza Dr & W 170 St,40.84048,-73.91795,13797,0.849
 2026,36 St & 4 Ave,40.65414,-74.00422,13797,0.792
+2026,Plaza Dr & W 170 St,40.84048,-73.91795,13797,0.849
 2026,Pulaski St & Marcus Garvey Blvd,40.6934,-73.93988,13783,0.773
 2026,Gold St & Frankfort St,40.7107,-74.00354,13770,0.764
 2026,61 St & 39 Ave,40.7471,-73.9028,13763,0.819
@@ -15982,8 +15982,8 @@ year,station_name,lat,lng,trips,member_share
 2026,Madison St & Evergreen Ave,40.69122,-73.91693,10529,0.723
 2026,Maple St & Flatbush Ave,40.66026,-73.96045,10527,0.809
 2026,24 St & 41 Ave,40.75271,-73.93974,10517,0.855
-2026,Broadway & W 138 St,40.82182,-73.95353,10515,0.778
 2026,E Fordham Rd & Webster Ave,40.86175,-73.89105,10515,0.734
+2026,Broadway & W 138 St,40.82182,-73.95353,10515,0.778
 2026,Putnam Ave & Wyckoff Ave,40.69811,-73.90904,10497,0.797
 2026,Coffey St & Conover St,40.67724,-74.01566,10442,0.755
 2026,Washington Ave & Empire Blvd,40.66314,-73.96057,10439,0.806
@@ -16082,8 +16082,8 @@ year,station_name,lat,lng,trips,member_share
 2026,21 St & Queens Plaza North,40.75326,-73.94336,8873,0.813
 2026,7 Ave & 20 St,40.65905,-73.98854,8863,0.864
 2026,21 St & 21 Ave,40.78247,-73.91453,8853,0.891
-2026,Flushing Ave & Clermont Ave,40.69804,-73.97149,8834,0.791
 2026,Willoughby Ave & Onderdonk Ave,40.7098,-73.91727,8834,0.767
+2026,Flushing Ave & Clermont Ave,40.69804,-73.97149,8834,0.791
 2026,Bedford Ave & Fenimore St,40.65815,-73.95674,8820,0.798
 2026,Rogers Ave & Sterling St,40.66306,-73.95387,8816,0.798
 2026,Crescent St & 35 Ave,40.75963,-73.93215,8802,0.88
@@ -16108,8 +16108,8 @@ year,station_name,lat,lng,trips,member_share
 2026,39 St & Queens Blvd,40.74431,-73.92601,8469,0.849
 2026,48 Ave & 41 St,40.73986,-73.924,8459,0.852
 2026,Southpoint Park,40.7537,-73.95865,8453,0.272
-2026,Willis Ave & E 137 St,40.80838,-73.9236,8451,0.799
 2026,Broadway & 12 St,40.7668,-73.93478,8451,0.835
+2026,Willis Ave & E 137 St,40.80838,-73.9236,8451,0.799
 2026,Amsterdam Ave & W 131 St,40.81636,-73.9543,8447,0.833
 2026,Ithaca St & Baxter Ave,40.74638,-73.88322,8429,0.82
 2026,Westchester Ave & Jackson Ave,40.81612,-73.90812,8395,0.803
@@ -16135,16 +16135,16 @@ year,station_name,lat,lng,trips,member_share
 2026,Flushing Ave & Woodward Ave,40.71246,-73.91873,8062,0.734
 2026,Albany Ave & Carroll St,40.6667,-73.93972,8047,0.886
 2026,67 Ave & Fresh Pond Rd,40.70575,-73.89676,8047,0.772
-2026,Fort Hamilton Pkwy & E 5 St,40.64904,-73.97673,8039,0.839
 2026,Yankee Ferry Terminal,40.68707,-74.01676,8039,0.403
+2026,Fort Hamilton Pkwy & E 5 St,40.64904,-73.97673,8039,0.839
 2026,E 68 St & Madison Ave,40.76916,-73.96703,8037,0.812
 2026,49 St & 31 Ave,40.75806,-73.90983,8018,0.829
 2026,Madison St & Forest Ave,40.70555,-73.90245,8012,0.757
 2026,Stanhope St & Fairview Ave,40.70998,-73.91116,7997,0.805
 2026,E 138 St & 5 Ave,40.81449,-73.93615,7973,0.85
 2026,41 Ave & 77 St,40.74557,-73.8882,7967,0.826
-2026,Westchester Ave & Southern Blvd,40.82496,-73.89168,7965,0.805
 2026,Amsterdam Ave & W 152 St,40.82952,-73.94428,7965,0.857
+2026,Westchester Ave & Southern Blvd,40.82496,-73.89168,7965,0.805
 2026,26 Ave & 2 St,40.77684,-73.93463,7958,0.818
 2026,43 St & 50 Ave,40.73787,-73.92264,7921,0.88
 2026,Caton Ave & St. Pauls Pl,40.65153,-73.96277,7919,0.795
@@ -16220,8 +16220,8 @@ year,station_name,lat,lng,trips,member_share
 2026,Boston Rd & E 178 St,40.84096,-73.87923,7073,0.785
 2026,Fort Hamilton Pkwy & E 2 St,40.648,-73.97934,7061,0.843
 2026,Richards St & Delavan St,40.67943,-74.00785,7044,0.819
-2026,Isham St & Broadway,40.86788,-73.91969,7040,0.755
 2026,St Johns Pl & Utica Ave,40.6705,-73.9308,7040,0.766
+2026,Isham St & Broadway,40.86788,-73.91969,7040,0.755
 2026,Grand Concourse & E 164 St,40.82961,-73.92146,7021,0.841
 2026,Harrison Pl & Porter Ave,40.70686,-73.92851,7005,0.765
 2026,New Utrecht Ave & 9 Ave,40.64625,-73.99453,6989,0.739
@@ -16249,8 +16249,8 @@ year,station_name,lat,lng,trips,member_share
 2026,34 Ave & 21 St,40.76281,-73.93429,6664,0.867
 2026,59 St & 4 Ave,40.64127,-74.01765,6661,0.784
 2026,Schenectady Ave & Prospect Pl,40.67351,-73.93363,6655,0.777
-2026,38 St & Northern Blvd,40.75237,-73.92538,6651,0.825
 2026,Troy Ave & Park Pl,40.67251,-73.93642,6651,0.789
+2026,38 St & Northern Blvd,40.75237,-73.92538,6651,0.825
 2026,37 St & 24 Ave,40.77015,-73.91209,6647,0.847
 2026,Ocean Pkwy & Ave C,40.64078,-73.97395,6609,0.881
 2026,Nostrand Ave & Rutland Rd,40.6595,-73.95041,6583,0.814
@@ -16276,8 +16276,8 @@ year,station_name,lat,lng,trips,member_share
 2026,35 St & 23 Ave,40.77302,-73.91119,6326,0.871
 2026,Brook Ave & E 138 St,40.80741,-73.91924,6309,0.789
 2026,Morgan Ave & Maspeth Ave,40.71666,-73.93637,6282,0.815
-2026,Sunken Meadow Comfort Station,40.79558,-73.91906,6279,0.64
 2026,34 Ave & 48 St,40.75388,-73.91495,6279,0.806
+2026,Sunken Meadow Comfort Station,40.79558,-73.91906,6279,0.64
 2026,W 170 St & University Ave,40.84207,-73.92607,6278,0.783
 2026,E 118 St & Park Ave,40.80069,-73.94255,6274,0.843
 2026,E 170 St & Sheridan Ave,40.83832,-73.9126,6221,0.825
@@ -16323,8 +16323,8 @@ year,station_name,lat,lng,trips,member_share
 2026,Skillman Ave & 54 St,40.7455,-73.90989,5838,0.855
 2026,42 Pl & Northern Blvd,40.75309,-73.9206,5829,0.866
 2026,Elmhurst Ave & Roosevelt Ave,40.74864,-73.87619,5819,0.817
-2026,St Ann's Ave & Bruckner Blvd,40.8034,-73.91976,5813,0.821
 2026,Albemarle Rd & McDonald Ave,40.64507,-73.97968,5813,0.831
+2026,St Ann's Ave & Bruckner Blvd,40.8034,-73.91976,5813,0.821
 2026,E Burnside Ave & Ryer Ave,40.85054,-73.90132,5800,0.84
 2026,Mets Plaza at Citi Field,40.75521,-73.84672,5782,0.673
 2026,E 20 St & Ave C,40.73349,-73.97617,5775,0.882
@@ -16353,8 +16353,8 @@ year,station_name,lat,lng,trips,member_share
 2026,Willis Ave & Bruckner Blvd,40.8057,-73.92518,5558,0.83
 2026,Charlton St & Hudson St,40.72739,-74.00748,5557,0.84
 2026,Metropolitan Ave & Stewart Ave,40.71401,-73.92793,5536,0.789
-2026,Fresh Pond Rd & 69 Ave,40.70311,-73.89547,5534,0.79
 2026,Ocean Pkwy & Church Ave,40.64472,-73.97451,5534,0.806
+2026,Fresh Pond Rd & 69 Ave,40.70311,-73.89547,5534,0.79
 2026,Grand Concourse & E 176 St,40.84761,-73.90745,5515,0.87
 2026,Pioneer St & Richards St,40.67777,-74.00946,5508,0.792
 2026,E 167 St & Clay Ave,40.83094,-73.91125,5502,0.813
@@ -16394,12 +16394,12 @@ year,station_name,lat,lng,trips,member_share
 2026,Central Park N & Adam Clayton Powell Blvd,40.79948,-73.95561,5230,0.614
 2026,85 St & Northern Blvd,40.75601,-73.88266,5229,0.746
 2026,E 157 St & River Ave,40.82574,-73.92731,5229,0.738
-2026,DeKalb Ave & Bedford Ave,40.69089,-73.9552,5214,0.834
 2026,Greenwood Ave & E 4 St,40.65074,-73.97774,5214,0.866
+2026,DeKalb Ave & Bedford Ave,40.69089,-73.9552,5214,0.834
 2026,E 138 St & Cypress Ave,40.80556,-73.91472,5213,0.777
 2026,Ogden Ave & W 164 St,40.83281,-73.92937,5192,0.824
-2026,Woodhaven Blvd & Hoffman Dr,40.73303,-73.871,5176,0.706
 2026,Amsterdam Ave & W 156 St,40.83208,-73.94239,5176,0.758
+2026,Woodhaven Blvd & Hoffman Dr,40.73303,-73.871,5176,0.706
 2026,46 St & 25 Ave,40.76575,-73.90676,5165,0.886
 2026,51 St & Hobart St,40.75767,-73.9077,5158,0.864
 2026,Amsterdam Ave & W 167 St,40.83944,-73.93704,5155,0.76
@@ -16452,8 +16452,8 @@ year,station_name,lat,lng,trips,member_share
 2026,43 St & Skillman Ave,40.74693,-73.92082,4712,0.865
 2026,Myrtle Ave & 65 St,40.70117,-73.8904,4701,0.75
 2026,Broadway & W 238 St,40.88524,-73.90077,4697,0.773
-2026,Beverley Rd & Nostrand Ave,40.64507,-73.9488,4671,0.714
 2026,35 St & 21 Ave,40.77674,-73.90656,4671,0.855
+2026,Beverley Rd & Nostrand Ave,40.64507,-73.9488,4671,0.714
 2026,College Ave & E 169 St,40.83512,-73.91197,4667,0.856
 2026,Jerome Ave & W 193 St,40.86659,-73.89794,4658,0.787
 2026,39 St & 2 Ave,40.6554,-74.01063,4611,0.831
@@ -16473,8 +16473,8 @@ year,station_name,lat,lng,trips,member_share
 2026,41 Ave & 80 St,40.74586,-73.88539,4465,0.795
 2026,Sherman Ave & E 166 St,40.83131,-73.91745,4460,0.881
 2026,33 St & 47 Ave,40.74283,-73.9321,4459,0.845
-2026,41 St & 4 Ave,40.65135,-74.00717,4455,0.819
 2026,7 Ave & 40 St,40.64817,-74.00006,4455,0.826
+2026,41 St & 4 Ave,40.65135,-74.00717,4455,0.819
 2026,E 158 St & Melrose Ave,40.82221,-73.91469,4452,0.813
 2026,Columbia St & Lorraine St,40.67471,-74.00756,4445,0.797
 2026,Forest Ave & Summerfield St,40.69922,-73.89795,4439,0.754
@@ -16534,9 +16534,9 @@ year,station_name,lat,lng,trips,member_share
 2026,47 Ave & 48 St,40.74086,-73.91708,4013,0.799
 2026,Forley St & Lamont Ave,40.74463,-73.87386,4010,0.836
 2026,Steinway St & 19 Ave,40.77809,-73.89956,4001,0.841
-2026,65 St & Roosevelt Ave,40.74589,-73.89915,3991,0.791
-2026,Longwood Ave & Southern Blvd,40.81634,-73.89645,3991,0.8
 2026,Queens Blvd S & 71 Ave,40.72146,-73.84431,3991,0.699
+2026,Longwood Ave & Southern Blvd,40.81634,-73.89645,3991,0.8
+2026,65 St & Roosevelt Ave,40.74589,-73.89915,3991,0.791
 2026,19 St & 8 Ave,40.65849,-73.98554,3982,0.854
 2026,11 Ave & W 30 St,40.75324,-74.004,3975,0.81
 2026,Broadway & Ellwood St,40.86206,-73.92972,3974,0.748
@@ -16583,11 +16583,11 @@ year,station_name,lat,lng,trips,member_share
 2026,Sedgwick Ave & W Tremont Ave,40.85304,-73.91831,3717,0.82
 2026,Park Pl & Thomas S. Boyland St,40.67154,-73.91433,3707,0.804
 2026,57 St & 43 Ave,40.74324,-73.908,3698,0.87
-2026,Somers St & Rockaway Ave,40.67872,-73.91105,3689,0.758
 2026,69 St & 43 Ave,40.74179,-73.89564,3689,0.74
+2026,Somers St & Rockaway Ave,40.67872,-73.91105,3689,0.758
 2026,E 171 St & Webster Ave,40.83838,-73.90584,3676,0.838
-2026,Harlem River Dr & W 155 St,40.83048,-73.93993,3665,0.752
 2026,32 Ave & 81 St,40.75763,-73.88682,3665,0.802
+2026,Harlem River Dr & W 155 St,40.83048,-73.93993,3665,0.752
 2026,Grand Ave & Remsen Pl,40.72353,-73.89967,3661,0.744
 2026,Walton Ave & E 176 St,40.84833,-73.90971,3660,0.841
 2026,Crotona Ave & E 179 St,40.84666,-73.88991,3655,0.716
@@ -16618,8 +16618,8 @@ year,station_name,lat,lng,trips,member_share
 2026,E Tremont Ave & Jerome Ave,40.85175,-73.90896,3469,0.802
 2026,E 165 St & Fox St,40.82394,-73.89402,3452,0.791
 2026,Park Pl & Buffalo Ave,40.67202,-73.92539,3450,0.737
-2026,49 St & 25 Ave,40.7645,-73.90463,3430,0.862
 2026,Featherbed Ln & Nelson Ave,40.84601,-73.91964,3430,0.845
+2026,49 St & 25 Ave,40.7645,-73.90463,3430,0.862
 2026,Jerome Ave & E Mosholu Pkwy S,40.87935,-73.88534,3420,0.723
 2026,Johnson Ave & W 235 St,40.88555,-73.9099,3414,0.738
 2026,Edgecombe Ave & W 167 St,40.83819,-73.93609,3400,0.749
@@ -16643,8 +16643,8 @@ year,station_name,lat,lng,trips,member_share
 2026,62 St & 43 Ave,40.74261,-73.903,3315,0.812
 2026,Paul Ave & W 205 St,40.87704,-73.88943,3311,0.853
 2026,Seaman Ave & Isham St,40.8699,-73.92076,3292,0.734
-2026,Brook Ave & E 141 St,40.80962,-73.91787,3277,0.827
 2026,Frederick Douglass Blvd & Harlem River Dr,40.8307,-73.93637,3277,0.792
+2026,Brook Ave & E 141 St,40.80962,-73.91787,3277,0.827
 2026,University Ave & W 168 St,40.83871,-73.92703,3274,0.849
 2026,Broadway & 49 St,40.75539,-73.91152,3273,0.8
 2026,95 St & 35 Ave,40.75301,-73.87266,3262,0.748
@@ -16655,8 +16655,8 @@ year,station_name,lat,lng,trips,member_share
 2026,3 Ave & 17 St,40.66617,-73.99555,3238,0.8
 2026,W 230 St & Marble Hill Ave,40.87807,-73.90796,3233,0.776
 2026,73 St & Ridge Blvd,40.63349,-74.02976,3223,0.751
-2026,E 163 St & Tiffany St,40.82108,-73.89507,3222,0.792
 2026,Columbus Pl & Atlantic Ave,40.67717,-73.92285,3222,0.739
+2026,E 163 St & Tiffany St,40.82108,-73.89507,3222,0.792
 2026,37 Ave & 63 St,40.74893,-73.89981,3216,0.818
 2026,Bergen St & Buffalo Ave,40.6747,-73.92512,3214,0.813
 2026,Rugby Rd & Beverley Rd,40.64435,-73.96591,3211,0.802
@@ -16664,8 +16664,8 @@ year,station_name,lat,lng,trips,member_share
 2026,90 St & 51 Ave,40.73937,-73.87411,3208,0.78
 2026,Park Ave & E 179 St,40.85014,-73.89818,3203,0.867
 2026,61 St & Laurel Hill Blvd,40.7388,-73.90338,3188,0.897
-2026,St Ann's Ave & Westchester Ave,40.81589,-73.91192,3186,0.835
 2026,48 Ave & 37 St,40.74035,-73.92886,3186,0.894
+2026,St Ann's Ave & Westchester Ave,40.81589,-73.91192,3186,0.835
 2026,Ditmas Ave & McDonald Ave,40.63548,-73.97825,3172,0.649
 2026,Winthrop St & Albany Ave,40.6577,-73.9398,3158,0.814
 2026,Rugby Rd & Albemarle Rd,40.64672,-73.96637,3155,0.788
@@ -16676,8 +16676,8 @@ year,station_name,lat,lng,trips,member_share
 2026,Sedgwick Ave & W 195 St,40.87049,-73.90287,3142,0.788
 2026,48 St & Barnett Ave,40.75002,-73.91541,3127,0.86
 2026,2 Ave & 36 St,40.65709,-74.0087,3111,0.805
-2026,Grand Ave & 55 St,40.71888,-73.91427,3104,0.68
 2026,31 Pl & Hunters Point Ave,40.74021,-73.93537,3104,0.88
+2026,Grand Ave & 55 St,40.71888,-73.91427,3104,0.68
 2026,77 St & 24 Ave,40.76428,-73.89156,3102,0.83
 2026,Seaman Ave & Beak St,40.86751,-73.92636,3099,0.823
 2026,St Nicholas Ave & W 157 St,40.83231,-73.94102,3095,0.8
@@ -16712,8 +16712,8 @@ year,station_name,lat,lng,trips,member_share
 2026,Prospect Ave & E 151 St,40.81423,-73.90393,2930,0.766
 2026,20 Ave & 48 St,40.7729,-73.89685,2924,0.841
 2026,University Ave & Morton Pl,40.85118,-73.91465,2917,0.816
-2026,Crotona Pkwy & Elsmere Pl,40.84188,-73.8855,2913,0.749
 2026,Union St & Nevins St,40.67902,-73.98734,2913,0.835
+2026,Crotona Pkwy & Elsmere Pl,40.84188,-73.8855,2913,0.749
 2026,37 St & Fort Hamilton Pkwy,40.64417,-73.98923,2908,0.748
 2026,Southern Blvd & E 187 St,40.8535,-73.88177,2904,0.711
 2026,Southern Blvd & E 172 St,40.83412,-73.88955,2901,0.862
@@ -16737,8 +16737,8 @@ year,station_name,lat,lng,trips,member_share
 2026,Fort Washington Ave & W 190 St,40.85691,-73.93566,2834,0.85
 2026,6 Ave & W 9 St,40.73435,-73.99911,2833,0.805
 2026,72 St & 41 Ave,40.7448,-73.89377,2831,0.861
-2026,Crotona Ave & Crotona Park N,40.84234,-73.89409,2830,0.811
 2026,W Tremont Ave & Grand Ave,40.85004,-73.91278,2830,0.798
+2026,Crotona Ave & Crotona Park N,40.84234,-73.89409,2830,0.811
 2026,Walton Ave & E 183 St,40.85847,-73.90266,2823,0.824
 2026,Vesey St & Greenwich St,40.71255,-74.01113,2817,0.917
 2026,39 Ave & 99 St,40.74962,-73.86677,2809,0.701
@@ -16750,8 +16750,8 @@ year,station_name,lat,lng,trips,member_share
 2026,E 165 St & Jerome Ave,40.83263,-73.9251,2771,0.794
 2026,Sheridan Ave & E 172 St,40.84049,-73.91148,2766,0.79
 2026,99 St & Astoria Blvd,40.76196,-73.87042,2763,0.796
-2026,111 St & 53 Ave,40.74336,-73.85129,2748,0.575
 2026,Metropolitan Ave & Vandervoort Ave,40.71429,-73.93323,2748,0.779
+2026,111 St & 53 Ave,40.74336,-73.85129,2748,0.575
 2026,Goulden Ave & W 197 St,40.87156,-73.89714,2747,0.788
 2026,87 St & Roosevelt Ave,40.74825,-73.87936,2736,0.765
 2026,Townsend Ave & E 175 St,40.84741,-73.91136,2727,0.863
@@ -16768,8 +16768,8 @@ year,station_name,lat,lng,trips,member_share
 2026,Hazen St & 20 Ave,40.77209,-73.89517,2691,0.85
 2026,W 218 St & Indian Rd,40.87305,-73.91837,2685,0.787
 2026,Andrew Ave N & Hall of Fame Tce,40.85834,-73.91008,2681,0.808
-2026,53 St & 2 Ave,40.64744,-74.01885,2680,0.768
 2026,Ogden Ave & Merriam Ave,40.83914,-73.92596,2680,0.834
+2026,53 St & 2 Ave,40.64744,-74.01885,2680,0.768
 2026,Clay Ave & E 173 St,40.84326,-73.90487,2677,0.787
 2026,Fulton St & Williams Ave,40.67709,-73.9008,2674,0.707
 2026,8 Ave & 11 St,40.66451,-73.98035,2668,0.796
@@ -16826,8 +16826,8 @@ year,station_name,lat,lng,trips,member_share
 2026,36 St & Hunters Point Ave,40.73782,-73.93024,2455,0.828
 2026,31 Ave & 86 St,40.75958,-73.88219,2453,0.805
 2026,Roosevelt Ave & 104 St,40.74984,-73.86156,2451,0.688
-2026,Stratford Rd & Beverley Rd,40.64378,-73.96867,2447,0.82
 2026,20 Ave & 31 St,40.78001,-73.90668,2447,0.774
+2026,Stratford Rd & Beverley Rd,40.64378,-73.96867,2447,0.82
 2026,Sedgwick Ave & Giles Pl,40.88111,-73.8965,2443,0.802
 2026,54 St & 37 Ave,40.75098,-73.90799,2435,0.812
 2026,Intervale Ave & Kelly St,40.8273,-73.89637,2427,0.86
@@ -16857,16 +16857,16 @@ year,station_name,lat,lng,trips,member_share
 2026,E 3 St & Cortelyou Rd,40.63828,-73.9765,2363,0.817
 2026,Eames Pl & Claflin Ave,40.8692,-73.90121,2362,0.776
 2026,Marcy Ave & Rutledge St,40.70368,-73.95427,2344,0.818
-2026,Featherbed Ln & Jerome Ave,40.84551,-73.91431,2342,0.844
 2026,Bronx Park S & Bryant Ave,40.84437,-73.87796,2342,0.736
+2026,Featherbed Ln & Jerome Ave,40.84551,-73.91431,2342,0.844
 2026,82 St & 30 Ave,40.76109,-73.88632,2342,0.813
 2026,Bay Ridge Pkwy & 5 Ave,40.62967,-74.02275,2326,0.711
 2026,Ditmars Blvd & 102 St,40.76894,-73.86832,2325,0.639
 2026,Rutland Rd & E 45 St,40.66034,-73.93618,2324,0.828
 2026,Southern Blvd & Tiffany St,40.81818,-73.89414,2320,0.762
 2026,Jerome Ave & Ogden Ave,40.8298,-73.93102,2319,0.807
-2026,87 St & 30 Ave,40.76156,-73.88167,2308,0.826
 2026,92 St & 37 Ave,40.75085,-73.87509,2308,0.742
+2026,87 St & 30 Ave,40.76156,-73.88167,2308,0.826
 2026,Macombs Rd & Featherbed Ln,40.84552,-73.91722,2303,0.816
 2026,23 St & 3 Ave,40.66261,-73.99862,2302,0.707
 2026,97 St & 57 Ave,40.73727,-73.86415,2294,0.709
@@ -16875,9 +16875,9 @@ year,station_name,lat,lng,trips,member_share
 2026,Seneca Ave & Irvine St,40.81873,-73.88862,2291,0.821
 2026,47 Ave & Skillman Ave,40.74375,-73.94176,2289,0.793
 2026,W 159 St & Edgecombe Ave,40.8333,-73.93933,2287,0.798
-2026,65 Pl & Woodside Ave,40.74334,-73.89903,2285,0.818
 2026,Loring Pl North & W 183 St,40.86042,-73.90934,2285,0.837
 2026,Jerome Ave & E 198 St,40.87145,-73.8929,2285,0.76
+2026,65 Pl & Woodside Ave,40.74334,-73.89903,2285,0.818
 2026,55 St & 5 Ave,40.64241,-74.01332,2283,0.781
 2026,Lorimer St & Harrison Ave,40.70273,-73.94984,2282,0.804
 2026,Anthony Ave & E 175 St,40.84647,-73.90387,2275,0.817
@@ -16886,24 +16886,24 @@ year,station_name,lat,lng,trips,member_share
 2026,49 Ave & 27 St,40.74113,-73.94252,2265,0.799
 2026,6 Ave & 74 St,40.62923,-74.01986,2252,0.74
 2026,Colonial Rd & 71 St,40.63537,-74.03202,2245,0.727
-2026,Waldo Ave & Manhattan College Pkwy,40.88902,-73.90288,2240,0.744
 2026,Claflin Ave & Reservoir Ave,40.87398,-73.89943,2240,0.842
+2026,Waldo Ave & Manhattan College Pkwy,40.88902,-73.90288,2240,0.744
 2026,72 St & Woodside Ave,40.74288,-73.89283,2228,0.804
 2026,92 St & 35 Ave,40.7529,-73.87536,2209,0.758
 2026,103 St & Martense Ave,40.74046,-73.8565,2207,0.701
 2026,Walton Ave & E 153 St,40.82235,-73.92691,2200,0.795
 2026,52 St & 6 Ave,40.6427,-74.00944,2198,0.803
 2026,Sedgwick Ave & Hillman Ave,40.88224,-73.89136,2197,0.756
-2026,Skillman Ave & Honeywell St,40.74715,-73.92902,2196,0.892
 2026,4 Ave & 76 St,40.63005,-74.0255,2196,0.739
+2026,Skillman Ave & Honeywell St,40.74715,-73.92902,2196,0.892
 2026,Mount Eden Pkwy & Eastburn Ave,40.84267,-73.90854,2192,0.747
 2026,Valentine Ave & E 198 St,40.86941,-73.88994,2190,0.797
 2026,Clarkson Ave & Troy Ave,40.6563,-73.93648,2188,0.879
 2026,37 Ave & 106 St,40.75397,-73.862,2179,0.709
 2026,W 163 St & Edgecombe Ave,40.8358,-73.9375,2173,0.818
 2026,104 St & 32 Ave,40.75951,-73.86491,2166,0.712
-2026,Sedgwick Ave & W Burnside Ave,40.85495,-73.91666,2158,0.822
 2026,Herkimer St & Eastern Pkwy,40.67738,-73.90829,2158,0.667
+2026,Sedgwick Ave & W Burnside Ave,40.85495,-73.91666,2158,0.822
 2026,Ditmars Blvd & 79 St,40.76873,-73.89074,2155,0.824
 2026,St Johns Pl & Howard Ave,40.66992,-73.92002,2154,0.727
 2026,62 St & 4 Ave,40.63986,-74.01978,2151,0.748
@@ -16914,8 +16914,8 @@ year,station_name,lat,lng,trips,member_share
 2026,E 160 St & Tinton Ave,40.8203,-73.90394,2138,0.832
 2026,Eastern Pkwy & Ralph Ave,40.66852,-73.92284,2126,0.679
 2026,Eastern Pkwy & St Marks Ave,40.67319,-73.91083,2108,0.73
-2026,23 Ave & 83 St,40.76646,-73.88674,2102,0.809
 2026,Cabrini Blvd & W 177 St,40.84828,-73.94134,2102,0.771
+2026,23 Ave & 83 St,40.76646,-73.88674,2102,0.809
 2026,Giles Pl & Fort Independence St,40.87869,-73.89862,2102,0.692
 2026,39 Ave & 54 St,40.74891,-73.90899,2100,0.853
 2026,Fulton Ave & E 168 St,40.83047,-73.90456,2099,0.775
@@ -16929,15 +16929,15 @@ year,station_name,lat,lng,trips,member_share
 2026,E 155 St & Courtlandt Ave,40.82057,-73.91758,2048,0.851
 2026,65 Ln & Metropolitan Ave,40.7123,-73.89397,2039,0.769
 2026,E Gun Hill Rd & Tryon Ave,40.8802,-73.87697,2035,0.732
-2026,59 St & 5 Ave,40.64012,-74.01573,2033,0.813
 2026,92 St & Astoria Blvd,40.76313,-73.8772,2033,0.728
+2026,59 St & 5 Ave,40.64012,-74.01573,2033,0.813
 2026,6 Ave & 55 St,40.64083,-74.011,2032,0.841
 2026,Perry Ave & E 204 St,40.87318,-73.87856,2032,0.77
 2026,Strong St & University Ave,40.87119,-73.89918,2025,0.65
 2026,42 St & 1 Ave,40.6548,-74.01437,2023,0.76
+2026,Prospect Pl & Howard Ave,40.67261,-73.91977,2021,0.625
 2026,Bailey Ave & W 238 St,40.88394,-73.89824,2021,0.682
 2026,Stephen St & Seneca Ave,40.6988,-73.9007,2021,0.711
-2026,Prospect Pl & Howard Ave,40.67261,-73.91977,2021,0.625
 2026,Pacific St & Thomas S. Boyland St,40.67568,-73.91396,2017,0.637
 2026,Morris Ave & E 171 St,40.83899,-73.9109,2015,0.796
 2026,57 Ave & 98 Pl,40.73802,-73.86103,2014,0.657
@@ -16955,8 +16955,8 @@ year,station_name,lat,lng,trips,member_share
 2026,Webster Ave & E 166 St,40.82897,-73.91126,1973,0.804
 2026,Jackson Mill Rd & 24 Ave,40.76619,-73.87561,1972,0.755
 2026,Corona Ave & 90 St,40.74154,-73.87484,1971,0.703
-2026,E 167 St & Franklin Ave,40.82895,-73.90521,1966,0.714
 2026,68 St & 5 Ave,40.63416,-74.02058,1966,0.741
+2026,E 167 St & Franklin Ave,40.82895,-73.90521,1966,0.714
 2026,79 St & 5 Ave,40.62646,-74.02367,1962,0.71
 2026,Goulden Ave & Bedford Park Blvd,40.87387,-73.89533,1962,0.766
 2026,Vyse Ave & E 181 St,40.84463,-73.87988,1956,0.844
@@ -16968,14 +16968,14 @@ year,station_name,lat,lng,trips,member_share
 2026,62 Dr & 97 St,40.73236,-73.86256,1927,0.682
 2026,88 St & Astoria Blvd,40.76424,-73.8812,1926,0.773
 2026,Buffalo Ave & St John's Pl,40.67015,-73.92538,1921,0.689
-2026,108 St & 66 Rd,40.72951,-73.84794,1918,0.761
 2026,Crotona Park North & Prospect Ave,40.84109,-73.89232,1918,0.763
+2026,108 St & 66 Rd,40.72951,-73.84794,1918,0.761
 2026,W 238 St & Tibbett Ave,40.88602,-73.90232,1913,0.737
 2026,104 St & Northern Blvd,40.75755,-73.86454,1911,0.632
 2026,Botanical Sq & Webster Ave,40.86814,-73.88145,1908,0.714
 2026,Sterling Pl & Ralph Ave,40.67095,-73.92222,1905,0.719
-2026,Bailey Ave & Sedgwick Ave,40.86571,-73.90857,1896,0.781
 2026,Borden Ave & 25 St,40.73961,-73.94515,1896,0.751
+2026,Bailey Ave & Sedgwick Ave,40.86571,-73.90857,1896,0.781
 2026,Jerome Ave & W 177 St,40.85012,-73.91076,1895,0.771
 2026,Austin St & 66 Ave,40.72499,-73.85787,1894,0.705
 2026,56 St & Arnold Ave,40.71484,-73.909,1886,0.72
@@ -16983,11 +16983,11 @@ year,station_name,lat,lng,trips,member_share
 2026,Corona Ave & 102 St,40.74419,-73.8619,1883,0.643
 2026,E 34 St & Linden Blvd,40.65302,-73.94599,1878,0.789
 2026,Cortelyou Rd & E 34 St,40.64454,-73.94486,1878,0.681
-2026,New York Ave & Snyder Ave,40.64868,-73.94635,1874,0.767
 2026,46 Ave & Junction Blvd,40.74399,-73.86781,1874,0.56
+2026,New York Ave & Snyder Ave,40.64868,-73.94635,1874,0.767
 2026,67 St & Erik Pl,40.63338,-74.01656,1868,0.744
-2026,E 167 St & Bryant Ave,40.82675,-73.88872,1866,0.703
 2026,Freeman St & Reverend James A Polite Ave,40.83053,-73.89472,1866,0.868
+2026,E 167 St & Bryant Ave,40.82675,-73.88872,1866,0.703
 2026,Amsterdam Ave & W 189 St,40.85319,-73.92716,1862,0.807
 2026,Aqueduct Ave & North St,40.86048,-73.90572,1854,0.83
 2026,52 St & 1 Ave,40.64929,-74.02011,1854,0.748
@@ -17004,8 +17004,8 @@ year,station_name,lat,lng,trips,member_share
 2026,93 St & Northern Blvd,40.7564,-73.87504,1795,0.84
 2026,Irwin Ave & W 232 St,40.88227,-73.90809,1792,0.814
 2026,Barry St & Tiffany St,40.81613,-73.89156,1788,0.781
-2026,43 St & 37 Ave,40.75018,-73.92,1787,0.845
 2026,E 176 St & Clinton Ave,40.84311,-73.89149,1787,0.74
+2026,43 St & 37 Ave,40.75018,-73.92,1787,0.845
 2026,Academy St & Nagle Ave,40.86256,-73.92266,1784,0.777
 2026,64 St & 53 Dr,40.72897,-73.90115,1781,0.807
 2026,College Ave & E 170 St,40.83758,-73.91049,1779,0.832
@@ -17043,8 +17043,8 @@ year,station_name,lat,lng,trips,member_share
 2026,Jerome Ave & Bainbridge Ave,40.88644,-73.87832,1634,0.759
 2026,32 Ave & 84 St,40.75793,-73.88401,1630,0.7
 2026,Palmetto St & Traffic Ave,40.70929,-73.89441,1628,0.717
-2026,Dean St & Rockaway Ave,40.67486,-73.91123,1626,0.738
 2026,Garrison Ave & Manida St,40.81874,-73.89025,1626,0.743
+2026,Dean St & Rockaway Ave,40.67486,-73.91123,1626,0.738
 2026,Marcy Ave & Lynch St,40.70275,-73.95317,1624,0.794
 2026,W 231 St & Tibbett Ave,40.88071,-73.90837,1612,0.717
 2026,99 St & 58 Ave,40.73761,-73.85959,1599,0.675
@@ -17054,8 +17054,8 @@ year,station_name,lat,lng,trips,member_share
 2026,6 Ave & 60 St,40.6382,-74.01382,1575,0.822
 2026,Steuben Ave & E 210 St,40.87985,-73.88083,1573,0.873
 2026,National St & 45 Ave,40.74582,-73.86433,1571,0.614
-2026,99 St & 32 Ave,40.75896,-73.86976,1570,0.76
 2026,Bainbridge Ave & E 198 St,40.86849,-73.88846,1570,0.724
+2026,99 St & 32 Ave,40.75896,-73.86976,1570,0.76
 2026,Tyler Ave & Maurice Ave,40.73394,-73.90128,1567,0.863
 2026,Clay St & Commercial St,40.73627,-73.95818,1566,0.897
 2026,Gleane St & Britton Ave,40.74646,-73.87996,1561,0.757
@@ -17065,8 +17065,8 @@ year,station_name,lat,lng,trips,member_share
 2026,56 Dr & 61 St,40.72368,-73.90458,1542,0.677
 2026,E 169 St & Fox St,40.82718,-73.89372,1541,0.77
 2026,E 49 St & Church Ave,40.65182,-73.93135,1533,0.656
-2026,Broadway & W 220 St,40.87241,-73.91281,1531,0.766
 2026,Beverley Rd & E 49 St,40.64621,-73.93067,1531,0.695
+2026,Broadway & W 220 St,40.87241,-73.91281,1531,0.766
 2026,4 Ave & 81 St,40.62643,-74.02707,1526,0.748
 2026,Fresh Pond Rd & Flushing Ave,40.72155,-73.90295,1525,0.578
 2026,57 St & Grand Ave,40.71921,-73.9124,1522,0.65
@@ -17122,11 +17122,11 @@ year,station_name,lat,lng,trips,member_share
 2026,43 Ave & 111 St,40.74955,-73.85464,1330,0.63
 2026,Naples Terrace & Godwin Terrace,40.87995,-73.90536,1321,0.709
 2026,Bailey Ave & W 234 St,40.88066,-73.90076,1318,0.715
-2026,10 Ave & W 204 St,40.86264,-73.92006,1317,0.73
 2026,Narrows Ave & MacKay Pl,40.63692,-74.03449,1317,0.724
+2026,10 Ave & W 204 St,40.86264,-73.92006,1317,0.73
 2026,Reservoir Oval E & Bainbridge Ave,40.87634,-73.87902,1313,0.701
-2026,Troy Ave & Linden Blvd,40.6533,-73.93644,1310,0.764
 2026,60 Pl & Flushing Ave,40.71988,-73.90556,1310,0.761
+2026,Troy Ave & Linden Blvd,40.6533,-73.93644,1310,0.764
 2026,4 Ave & Shore Road Dr,40.63703,-74.02214,1302,0.684
 2026,Grand Ave & 58 Ave,40.72098,-73.90701,1300,0.738
 2026,34 Ave & 113 St,40.75696,-73.85612,1299,0.574
@@ -17151,14 +17151,14 @@ year,station_name,lat,lng,trips,member_share
 2026,89 St & 3 Ave,40.62137,-74.03209,1231,0.725
 2026,Corona Ave & 98 St,40.74448,-73.86516,1227,0.655
 2026,41 St & 3 Ave,40.65251,-74.00891,1220,0.852
+2026,Dyckman St & 10 Ave,40.8589,-73.92309,1214,0.769
 2026,Ridge Blvd & 89 St,40.62194,-74.03477,1214,0.739
 2026,63 St & 59 Dr,40.71832,-73.90128,1214,0.685
-2026,Dyckman St & 10 Ave,40.8589,-73.92309,1214,0.769
 2026,99 St & 65 Rd,40.72903,-73.85536,1212,0.747
 2026,E 38 St & Church Ave,40.65106,-73.94193,1200,0.661
 2026,63 St & Borden Ave,40.72655,-73.90321,1198,0.629
-2026,E 133 St & Cypress Pl,40.80262,-73.9174,1189,0.839
 2026,Utica Ave & E New York Ave,40.66304,-73.93141,1189,0.737
+2026,E 133 St & Cypress Pl,40.80262,-73.9174,1189,0.839
 2026,110 St & 66 Rd,40.73017,-73.84568,1179,0.634
 2026,Prospect Ave & Jennings St,40.83176,-73.89685,1171,0.812
 2026,63 Dr & 102 St,40.73244,-73.85404,1168,0.755
@@ -17172,8 +17172,8 @@ year,station_name,lat,lng,trips,member_share
 2026,20 Ave & 21 St,40.784,-73.9123,1145,0.873
 2026,69 Ave & Queens Blvd N,40.72398,-73.84872,1137,0.646
 2026,Church Ave & E 45 St,40.65159,-73.93535,1131,0.726
-2026,Decatur Ave & E 197 St,40.86557,-73.88807,1125,0.8
 2026,100 St & Lewis Ave,40.73988,-73.86012,1125,0.661
+2026,Decatur Ave & E 197 St,40.86557,-73.88807,1125,0.8
 2026,Colonial Rd & Wakeman Pl,40.64067,-74.0294,1119,0.696
 2026,Yellowstone Blvd & 67 Rd,40.72782,-73.84924,1112,0.735
 2026,West Farms Rd & Boone Ave,40.83013,-73.8863,1111,0.676
@@ -17190,8 +17190,8 @@ year,station_name,lat,lng,trips,member_share
 2026,63 Dr & Booth St,40.72857,-73.86342,1059,0.686
 2026,W 237 St & Hudson Manor Terrace,40.88838,-73.91546,1055,0.851
 2026,60 Ave & Otis Ave,40.73715,-73.85614,1053,0.596
-2026,Cortelyou Rd & Albany Ave,40.64483,-73.93853,1051,0.693
 2026,E 19 St & Cortelyou Rd,40.64267,-73.96089,1051,0.822
+2026,Cortelyou Rd & Albany Ave,40.64483,-73.93853,1051,0.693
 2026,Yellowstone Blvd & 65 Ave,40.73103,-73.85128,1047,0.712
 2026,Shore Rd & 86 St,40.62561,-74.04079,1039,0.669
 2026,96 St & Marine Ave,40.61699,-74.03568,1035,0.685
@@ -17223,8 +17223,8 @@ year,station_name,lat,lng,trips,member_share
 2026,Bainbridge Ave & E 211 St,40.88206,-73.87808,915,0.76
 2026,112 St & Northern Blvd,40.75788,-73.85763,913,0.552
 2026,47 Ave & 109 St,40.74713,-73.85502,894,0.66
-2026,37 Ave & 113 St,40.75475,-73.8549,884,0.49
 2026,40 St & 3 Ave,40.6535,-74.00902,884,0.784
+2026,37 Ave & 113 St,40.75475,-73.8549,884,0.49
 2026,W Mosholu Pkwy S & Sedgwick Ave,40.88226,-73.88702,879,0.732
 2026,111 St & 37 Ave,40.75397,-73.85748,877,0.513
 2026,98 St & 64 Rd,40.72973,-73.85817,852,0.67
@@ -17233,8 +17233,8 @@ year,station_name,lat,lng,trips,member_share
 2026,64 Rd & Grand Central Pkwy,40.73362,-73.84494,833,0.605
 2026,99 St & 3 Ave,40.61451,-74.03502,824,0.592
 2026,Kings Hwy & E 94 St,40.65831,-73.92037,822,0.787
-2026,98 St & 25 Ave,40.76454,-73.87171,819,0.709
 2026,Yellowstone Blvd & 68 Ave,40.7263,-73.84841,819,0.559
+2026,98 St & 25 Ave,40.76454,-73.87171,819,0.709
 2026,Ditmars Blvd & 31 Dr,40.76138,-73.86035,817,0.568
 2026,Brooklyn Ave & Tilden Ave,40.64725,-73.94352,815,0.73
 2026,71 Ave & 110 St,40.72232,-73.8417,813,0.825
@@ -17247,8 +17247,8 @@ year,station_name,lat,lng,trips,member_share
 2026,W 233 St & Albany Crescent,40.87979,-73.90164,757,0.664
 2026,E 116 St & 2 Ave,40.79688,-73.93726,733,0.88
 2026,24 Ave & 92 St,40.76589,-73.87789,725,0.737
-2026,77 St & Colonial Rd,40.63121,-74.03318,723,0.645
 2026,Maurice Ave & 53 Dr,40.73028,-73.90421,723,0.638
+2026,77 St & Colonial Rd,40.63121,-74.03318,723,0.645
 2026,Decatur Ave & Oliver Pl,40.867,-73.88578,719,0.695
 2026,E 48 St & Tilden Ave,40.64795,-73.93182,716,0.656
 2026,David Sheridan Plaza & Broadway,40.90501,-73.89663,704,0.599
@@ -17259,13 +17259,13 @@ year,station_name,lat,lng,trips,member_share
 2026,91 St & 23 Ave,40.76768,-73.87899,681,0.715
 2026,Fieldston Rd & Mosholu Ave,40.90524,-73.90054,672,0.707
 2026,Highland Blvd & Bulwer Pl,40.68243,-73.89272,666,0.79
-2026,Ridge Blvd & 82 St,40.62711,-74.0326,663,0.443
 2026,E 52 St & Winthrop St,40.65831,-73.92919,663,0.575
+2026,Ridge Blvd & 82 St,40.62711,-74.0326,663,0.443
 2026,Faile St & Garrison Ave,40.82058,-73.88827,659,0.742
 2026,E 92 St & Rutland Rd,40.66204,-73.92763,656,0.616
 2026,48 St & 2 Ave,40.65018,-74.01561,649,0.786
-2026,Butler St & Nevins St,40.68159,-73.98551,637,0.86
 2026,West St & Chambers St,40.71755,-74.01322,637,0.9
+2026,Butler St & Nevins St,40.68159,-73.98551,637,0.86
 2026,Fort Hamilton Pkwy & 95 St,40.61466,-74.02946,633,0.618
 2026,55 Ave & 97 Pl,40.73892,-73.86367,632,0.736
 2026,Rockaway Pkwy & Winthrop St,40.66274,-73.92174,629,0.733

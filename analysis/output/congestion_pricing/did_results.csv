@@ -4,24 +4,24 @@ pickups,yellow_taxi,manhattan_north,2022-2026 + zone-group trend,38,19,-7.398,-1
 pickups,yellow_taxi,manhattan_north,2023-2025 + area seasonality,38,19,-2.996,-10.576,5.228,0.464
 pickups,yellow_taxi,outer,2023-2025,38,155,-64.032,-72.505,-52.948,0.0
 pickups,yellow_taxi,outer,2022-2026 + zone-group trend,38,155,-51.213,-59.418,-41.349,0.0
-pickups,yellow_taxi,outer,2023-2025 + area seasonality,38,155,-63.987,-72.485,-52.864,0.0
+pickups,yellow_taxi,outer,2023-2025 + area seasonality,38,155,-63.987,-72.474,-52.883,0.0
 pickups,app_rides,manhattan_north,2023-2025,38,21,-4.485,-6.81,-2.102,0.0
-pickups,app_rides,manhattan_north,2022-2026 + zone-group trend,38,21,-0.549,-2.064,0.99,0.482
+pickups,app_rides,manhattan_north,2022-2026 + zone-group trend,38,21,1.72,0.102,3.364,0.037
 pickups,app_rides,manhattan_north,2023-2025 + area seasonality,38,21,-4.471,-6.815,-2.069,0.0
 pickups,app_rides,outer,2023-2025,38,169,-12.003,-13.239,-10.75,0.0
-pickups,app_rides,outer,2022-2026 + zone-group trend,38,169,-4.946,-5.973,-3.907,0.0
-pickups,app_rides,outer,2023-2025 + area seasonality,38,169,-11.994,-13.229,-10.741,0.0
+pickups,app_rides,outer,2022-2026 + zone-group trend,38,169,-2.712,-3.842,-1.569,0.0
+pickups,app_rides,outer,2023-2025 + area seasonality,38,169,-11.994,-13.229,-10.74,0.0
 pickups,citi_bike,manhattan_north,2023-2025,39,21,9.814,6.711,13.008,0.0
 pickups,citi_bike,manhattan_north,2022-2026 + zone-group trend,39,21,8.217,4.874,11.666,0.0
 pickups,citi_bike,manhattan_north,2023-2025 + area seasonality,39,21,9.926,6.766,13.18,0.0
 pickups,citi_bike,outer,2023-2025,39,81,-7.589,-11.081,-3.96,0.0
 pickups,citi_bike,outer,2022-2026 + zone-group trend,39,81,15.457,10.574,20.557,0.0
-pickups,citi_bike,outer,2023-2025 + area seasonality,39,81,-7.629,-11.159,-3.959,0.0
+pickups,citi_bike,outer,2023-2025 + area seasonality,39,81,-7.628,-11.108,-4.012,0.0
 speed_mph,taxi_and_app,manhattan_north,2023-2025,1403,403,1.803,1.429,2.178,0.0
-speed_mph,taxi_and_app,manhattan_north,2022-2026 + zone-group trend,1403,403,10.695,10.108,11.285,0.0
+speed_mph,taxi_and_app,manhattan_north,2022-2026 + zone-group trend,1403,403,10.301,9.757,10.846,0.0
 speed_mph,taxi_and_app,manhattan_north,2023-2025 + area seasonality,1403,403,1.834,1.461,2.208,0.0
-speed_mph,taxi_and_app,manhattan_north,2022-2026 + area seasonality + trend,1403,403,7.065,6.627,7.504,0.0
+speed_mph,taxi_and_app,manhattan_north,2022-2026 + area seasonality + trend,1403,403,7.067,6.648,7.487,0.0
 speed_mph,taxi_and_app,outer,2023-2025,1403,19773,1.352,1.183,1.52,0.0
-speed_mph,taxi_and_app,outer,2022-2026 + zone-group trend,1403,20335,8.795,8.33,9.261,0.0
+speed_mph,taxi_and_app,outer,2022-2026 + zone-group trend,1403,20278,7.876,7.486,8.267,0.0
 speed_mph,taxi_and_app,outer,2023-2025 + area seasonality,1403,19773,1.368,1.2,1.536,0.0
-speed_mph,taxi_and_app,outer,2022-2026 + area seasonality + trend,1403,20335,5.208,4.903,5.514,0.0
+speed_mph,taxi_and_app,outer,2022-2026 + area seasonality + trend,1403,20278,4.939,4.667,5.212,0.0
